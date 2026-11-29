@@ -14,7 +14,7 @@ This reading list asks a concrete question: given context and a set of options, 
 | ---: | ---: | ---: | ---: | ---: |
 | **481** | 282 | 195 | 4 | 169 |
 
-Updated **2026-11-28** · Main window **2025-10-16–2026-11-25** (first submission)
+Updated **2026-11-29** · Main window **2025-10-16–2026-11-25** (first submission)
 
 [Start with ten papers](#recommended-reading) · [Browse by question](#category-index) · [Foundations](#foundations) · [Data and maintenance](#reuse-and-updates)
 
@@ -3958,7 +3958,7 @@ Earlier work on calibration, rejection, cascades, and generalist classification.
 | --- | --- |
 | Download and cite | [JSON](data/papers.json) · [BibTeX](references.bib) |
 | Check inclusion evidence | [Evidence ledger](docs/EVIDENCE.md) · [Selection rules](docs/METHODOLOGY.md) |
-| Understand search coverage | [Search log](docs/SEARCH_LOG.md) · [X and CN-platform search (11-26)](docs/SOCIAL_SEARCH_2026-11-28.md) · [arXiv search (+5 papers)](docs/ARXIV_SEARCH_2026-11-28.md) |
+| Understand search coverage | [Search log](docs/SEARCH_LOG.md) · [X and CN-platform search (11-29)](docs/SOCIAL_SEARCH_2026-11-29.md) · [arXiv search (11-29 re-sweep)](docs/ARXIV_SEARCH_2026-11-29.md) |
 | Inspect screening | [Screening ledger](data/screening.json) · [Pending](docs/PENDING.md) |
 | Contribute | [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) |
 

@@ -14,7 +14,7 @@
 | ---: | ---: | ---: | ---: | ---: |
 | **481** | 282 | 195 | 4 | 169 |
 
-更新于 **2026-11-28** · 主要收录窗口 **2025-10-16—2026-11-25**（首次提交日期）
+更新于 **2026-11-29** · 主要收录窗口 **2025-10-16—2026-11-25**（首次提交日期）
 
 [十篇入门](#recommended-reading) · [按问题选文](#category-index) · [基础背景](#foundations) · [数据与维护](#reuse-and-updates)
 
@@ -3958,7 +3958,7 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 | --- | --- |
 | 下载与引用 | [结构化 JSON](data/papers.json) · [BibTeX](references.bib) |
 | 核实收录依据 | [证据台账](docs/EVIDENCE.md) · [收录规则](docs/METHODOLOGY.md) |
-| 了解检索覆盖 | [检索记录](docs/SEARCH_LOG.md) · [X 与中文平台检索（11-26）](docs/SOCIAL_SEARCH_2026-11-28.md) · [arXiv 检索（11-28 新增 5 篇）](docs/ARXIV_SEARCH_2026-11-28.md) |
+| 了解检索覆盖 | [检索记录](docs/SEARCH_LOG.md) · [X 与中文平台检索（11-29）](docs/SOCIAL_SEARCH_2026-11-29.md) · [arXiv 检索（11-29 复核）](docs/ARXIV_SEARCH_2026-11-29.md) |
 | 查看筛选过程 | [筛选台账](data/screening.json) · [待核实](docs/PENDING.md) |
 | 参与维护 | [贡献指南](CONTRIBUTING.md) · [更新记录](CHANGELOG.md) |
 

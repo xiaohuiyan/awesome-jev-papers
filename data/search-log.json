@@ -2127,6 +2127,84 @@
       "round": 24,
       "query": "(cat:cs.AI OR ... 37 catalogue categories) AND submittedDate:[202611220000 TO 202611282359] API-side listing net - uncapped (no truncation this round), 3,068 records (11-22: 398, 11-23: 937, 11-24: 971, 11-25: 762; nothing from 11-26..11-28 - Saturday, no announcement since Thursday 20:00 ET), title/author grep for fused Jev compounds and standing-token variants (token set extended with decision-encoder phrasings) - 27 hits: 25 catalogued plus the two known surname false positives (2611.32823 Spasojevic, 2611.34825 Gjorgjevikj) re-sighted in-window, verified token-free in round 23; 0 new candidates",
       "count": 3068
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 25,
+      "query": "all:\"language model\" AND submittedDate:[202611230000 TO 202611292359] (sanity probe; search index parked at 11-25 - Sunday, next announcement window Sunday 20:00 ET; all 50 read entries published 11-25)",
+      "count": 536
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 25,
+      "query": "fresh window, four standing queries plus six token variants (decision encoder promoted to the variant set) AND submittedDate:[202611230000 TO 202611292359] (28 unique records; same-window re-check of 11-23..11-25, 11-26..11-29 unannounced)",
+      "count": 28
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 25,
+      "query": "all:\"Jev\" AND submittedDate:[202609150000 TO 202611292359] (uncapped whole-window re-run; unchanged vs round-24 close)",
+      "count": 275
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 25,
+      "query": "all:\"System One\" AND submittedDate:[202609150000 TO 202611292359] (uncapped whole-window re-run; unchanged)",
+      "count": 130
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 25,
+      "query": "all:\"typed decision\" AND submittedDate:[202609150000 TO 202611292359] (uncapped whole-window re-run; unchanged)",
+      "count": 91
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 25,
+      "query": "all:\"decision model\" AND submittedDate:[202609150000 TO 202611292359] (uncapped whole-window re-run; unchanged)",
+      "count": 315
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 25,
+      "query": "all:\"decision models\" AND submittedDate:[202609150000 TO 202611292359] (uncapped whole-window re-run; unchanged)",
+      "count": 316
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 25,
+      "query": "all:\"System 1\" AND submittedDate:[202609150000 TO 202611292359] (uncapped whole-window re-run; unchanged)",
+      "count": 73
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 25,
+      "query": "all:\"System-One\" AND submittedDate:[202609150000 TO 202611292359] (uncapped whole-window re-run; unchanged)",
+      "count": 130
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 25,
+      "query": "all:MedJev AND submittedDate:[202609150000 TO 202611292359] (whole-window re-run; unchanged)",
+      "count": 2
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 25,
+      "query": "all:JevBench AND submittedDate:[202609150000 TO 202611292359] (whole-window re-run; unchanged)",
+      "count": 10
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 25,
+      "query": "all:\"decision encoder\" AND submittedDate:[202609150000 TO 202611292359] (first regular whole-window run since adoption in round 24; 8 records, all catalogued)",
+      "count": 8
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 25,
+      "query": "(37 catalogue categories) AND submittedDate:[202611230000 TO 202611292359] API-side listing net - day-x-category slices (259 slices, uncapped, no truncation; fetched direct via http.client with Accept-Encoding: identity after large single responses hit repeated SSL EOF), 2669 records (11-23: 936, 11-24: 971, 11-25: 762; 11-26..11-29 zero records - Sunday, nothing announced), title/author grep for fused Jev compounds and standing-token variants - 24 hits: 22 catalogued plus the two known surname false positives (2611.32823 Spasojevic, 2611.34825 Gjorgjevikj) re-sighted in-window; 0 new candidates",
+      "count": 2669
     }
   ],
   "web_discovery_queries": [
@@ -3117,7 +3195,7 @@
     "Broad discovery ends on 2026-10-16. Later targeted additions are logged separately and do not imply a fresh search or re-verification of the entire corpus.",
     "2026-10-27 round: Zhihu and Weibo returned no usable public search results (403 or ignored site filters); WeChat coverage relied on the Sogou public index."
   ],
-  "updated_on": "2026-11-28",
+  "updated_on": "2026-11-29",
   "targeted_additions": [
     {
       "reviewed_on": "2026-10-17",

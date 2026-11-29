@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "searched_on": "2026-11-29",
+  "time_zone": "UTC",
+  "purpose": "Four-platform social discovery round (WeChat, Zhihu, Sina Weibo, X/Twitter cross-check) plus the Jev Daily aggregator and the four-list external awesome diff, run alongside the round-25 arXiv sweep; window 2026-11-23 through 2026-11-29, with older-lead resolution from the preceding two weeks' posts.",
+  "recency": "posts and articles dated 2026-11-23 through 2026-11-29 (plus lead resolution for posts dated 11-03..11-28); arXiv first-submission dates kept authoritative and separate",
+  "queries": [
+    {
+      "platform": "WeChat 公众号",
+      "query": "Jev 决策模型 论文 微信公众号 2026年11月",
+      "hits": "no new mp.weixin.qq.com November paper leads; returned items are the known Sept-Oct launch explainers plus the ModelScope JEV-27B-VL post (autotrust watch lead, already tracked); the 连享会 econometrics tutorial '文本分类与标注：Laya 与 Jev 两类决策模型怎么选' (lianxh.cn/details/1992) is a course/tutorial with no arXiv ID; JevLite fraud-call-screening posts (Zhihu column + CSDN series, 41 held-out samples, 64.5 ms) resolve to the catalogued CallScreenBench paper 2609.23959 whose model is named JevLite"
+    },
+    {
+      "platform": "Zhihu",
+      "query": "site:zhuanlan.zhihu.com Jev 论文 2026年11月; targeted probes (SO-Arena 2919题, JevLite Qwen3-4B 64.5ms, 3.7万token/s 家庭仿真)",
+      "hits": "all resolvable: SO-Arena -> catalogued 2611.15777; JevLite -> catalogued 2609.23959 (CallScreenBench); 家庭消费仿真 (S$^2$-MAS, 3.7万token/s) -> catalogued 2610.27746; remaining results are the known Sept-Oct explainers and November ecosystem columns already logged in rounds 21-24; no new paper leads"
+    },
+    {
+      "platform": "Sina Weibo",
+      "query": "微博 Jev 决策模型 开源 论文 site:weibo.com 2026年11月",
+      "hits": "no weibo.com November results; only the known Sept ttarticle explainer; no new paper leads"
+    },
+    {
+      "platform": "X / Twitter",
+      "query": "Jev decision model paper November 27-29 2026 arxiv; 48h-targeted window probes; watch-lead probes (Sarvam Prism / HeyGen Decision 1 / Microsoft-Decision-1.1 / Intern-Decision / JEV-27B-VL / preprints.org survey); Guth-Labs/Grafy 'decision models as teachers' coverage",
+      "hits": "all paper leads resolve to catalogued papers (phishing JEV-vs-LLMs 2611.23683, ordinal-scale bias 2609.38827, fine-tuned-classifier swap 2611.20191, Arabic Jev eval 2611.10802, Actor-Judge-Teacher 2611.17167 via Guth Labs/Grafy news coverage, JevRec 2610.36937 CIKM); ecosystem note: X posts and the awesome-jev-security list now reference hosted Jev 1.14 (jev-1.14.0 tested by VisualJevBench 2611.25435, S1-Evo 2611.16937, policy gates 2611.02155) - a model version, not a paper; watch leads unchanged"
+    },
+    {
+      "platform": "Jev Daily",
+      "query": "jevdaily.com/issues/2026-11-28 and 2026-11-29",
+      "hits": "11-28 published (was 404 at the round-24 check): ecosystem-only - Matt Van Horn routing around an Opus 5.5 refusal with an abliterated local model, and John Yeo's chatbot rental-form complaint; no arXiv IDs, no accuracy or latency figures; 11-29 issue 404 at the ~01:45 UTC check time (publication typically ~17:00 UTC); no paper leads"
+    },
+    {
+      "platform": "external awesome-lists",
+      "query": "four-list raw README diff (Promethe-us/awesome-jev, andyrewlee/awesome-system-one, AnotiaWang/awesome-decision-models, Sarim-MBZUAI/awesome-jev-security), scripted (_diff_round25.py)",
+      "hits": "clean for the sixth consecutive round: 128 unique arXiv IDs across the four lists; the 10 outside catalogue+ledger are all pre-window 2023-2025 background IDs (RLCD 2307.12950, System-2 Attention 2311.11829, 2403.12031, Distilling System 2 into System 1 2407.06023, BRIGHT 2407.12883, System-1.x 2407.14414, Talker-Reasoner 2410.08328, LLaDA 2502.09992, RouteArena 2503.10657, SalesRLAgent 2503.23303) - no in-window new leads; AnotiaWang and Sarim lists are 100% catalogued"
+    }
+  ],
+  "paper_leads": [
+    {
+      "item": "Ordinal-Scale Bias in JEV-like Direct-Decision Models (X/arXiv pastweek listing cross-link)",
+      "resolution": "resolved to catalogued 2609.38827 ('More Choices, Fewer Decisions', first submitted 09-25); no action"
+    },
+    {
+      "item": "Actor, Judge, or Teacher? (Guth Labs / Grafy / i10x news coverage of 'decision models can be better teachers than actors')",
+      "resolution": "resolved to catalogued 2611.17167 (Zhejiang University; first submitted 11-19, round-22 batch); no action"
+    },
+    {
+      "item": "JevLite (Zhihu column + CSDN series: Qwen3-4B distillation, 64.5 ms/decision, fraud-call screening)",
+      "resolution": "the model is the JevLite of catalogued 2609.23959 (Open-Jev Judgments on CallScreenBench); blog/CSDN posts are the author's companion write-ups with no separate arXiv ID; no action"
+    }
+  ],
+  "non_paper_leads": [
+    {
+      "item": "连享会 '文本分类与标注：Laya 与 Jev 两类决策模型怎么选?' (lianxh.cn 1992, ~11-2x)",
+      "resolution": "econometrics-community tutorial comparing Laya and Jev on classification/labelling tasks (annual-report example, probability thresholds, Chinese fine-tuning); no arXiv ID; ecosystem item only"
+    },
+    {
+      "item": "Jev Daily 11-28 (Opus 5.5 refusal routed around; chatbot rental-form complaint)",
+      "resolution": "anecdote posts, no papers, no figures; ecosystem item only"
+    },
+    {
+      "item": "hosted Jev 1.14 (jev-1.14.0)",
+      "resolution": "model version now referenced across X posts, VisualJevBench/S1-Evo/policy-gate papers and the OpenRouter ecosystem; not a paper; catalogue pins per-paper versions and needs no action"
+    },
+    {
+      "item": "Sarvam Prism",
+      "resolution": "still model-card/blog only (open weights on 105B base, ~44 ms claim); no arXiv report of its own; the related Prism-1 paper 2610.22066 is already catalogued; watch lead unchanged"
+    },
+    {
+      "item": "Microsoft-Decision-1.1",
+      "resolution": "Foundry/OpenRouter/Vercel GA coverage only ('2x faster, better calibrated' press claims); no standalone report; watch lead unchanged"
+    },
+    {
+      "item": "HeyGen Decision 1",
+      "resolution": "research page + docs + OpenRouter listing only; no arXiv report; watch lead unchanged"
+    },
+    {
+      "item": "Intern-Decision (书生 line)",
+      "resolution": "GitHub/HF model pages only (0.8B/2B/4B, fine-tuned from Qwen3.5, frozen vision tower); no arXiv report; watch lead unchanged"
+    },
+    {
+      "item": "JEV-27B-VL (ModelScope/魔搭 post)",
+      "resolution": "open multimodal decision model from AutoTrust AI Lab; tracked watch lead; related RoboJev 2610.33718 and multimodal-reranking 2610.28435 already catalogued; no standalone arXiv report surfaced this round"
+    },
+    {
+      "item": "preprints.org survey 'Jev-Like Models and Decision Systems' (202611.2129)",
+      "resolution": "still not on arXiv; out of catalogue scope; watch item carried from round 24"
+    },
+    {
+      "item": "Jev Daily 11-29 gap",
+      "resolution": "issue 404 at ~01:45 UTC check time (publication typically ~17:00 UTC); no paper content missed"
+    }
+  ],
+  "added_papers": 0,
+  "note": "A quiet social round: every resolvable lead lands on catalogued papers (this round's X probes cross-checked the pastweek listing surfaces directly and the Guth-Labs/Grafy news coverage of the teachers-vs-actors study). The strongest near-miss items are all non-arXiv: the 连享会 Laya-vs-Jev tutorial, the JevLite blog series (its paper is catalogued), and unchanged model-card-only watch leads (Sarvam Prism, HeyGen Decision 1, Microsoft-Decision-1.1, Intern-Decision, JEV-27B-VL). The four-list diff ran scripted this round and is clean for the sixth consecutive round."
+}
