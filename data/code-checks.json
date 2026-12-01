@@ -1857,5 +1857,104 @@
     "canonical_url": "https://github.com/Seffi-Robust-AI-Lab/DecisionReplay",
     "description": "DecisionReplay: recorded outputs of 17 decision models (incl. hosted jev-1.13/jev-1.14) on 35 benchmarks, with an offline deterministic simulator for ensemble/router/cascade policies.",
     "private": false
+  },
+  {
+    "arxiv_id": "2611.37664",
+    "url": "https://github.com/alirezamirrokni/JevRerank",
+    "source_url": "https://arxiv.org/abs/2611.37664v1",
+    "source_location": "paper full text (abstract and contribution list, 'We release all code, prompts, and run files')",
+    "checked_on": "2026-12-01",
+    "status": "verified",
+    "canonical_url": "https://github.com/alirezamirrokni/JevRerank",
+    "description": null,
+    "private": false
+  },
+  {
+    "arxiv_id": "2611.37375",
+    "url": "https://github.com/LightDecision/lightdecision-1",
+    "source_url": "https://arxiv.org/abs/2611.37375v1",
+    "source_location": "paper full text (resources block, GitHub link)",
+    "checked_on": "2026-12-01",
+    "status": "verified",
+    "canonical_url": "https://github.com/LightDecision/lightdecision-1",
+    "description": "An Open-Vocabulary Probabilistic Multimodal Decision Model.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2611.35786",
+    "url": "https://github.com/XD111ds/GUI-JEV-REPO",
+    "source_url": "https://arxiv.org/abs/2611.35786v1",
+    "source_location": "paper full text (resources block, Code link)",
+    "checked_on": "2026-12-01",
+    "status": "verified",
+    "canonical_url": "https://github.com/XD111ds/GUI-JEV-REPO",
+    "description": null,
+    "private": false
+  },
+  {
+    "arxiv_id": "2606.30531",
+    "url": "https://github.com/R-Suresh/EntityBindingFailures",
+    "source_url": "https://arxiv.org/abs/2606.30531v1",
+    "source_location": "paper full text (reproducibility statement, 'publicly available at')",
+    "checked_on": "2026-12-01",
+    "status": "verified",
+    "canonical_url": "https://github.com/R-Suresh/EntityBindingFailures",
+    "description": "Diagnostic benchmark for right-tool, wrong-entity failures in tool-augmented LLM agents.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2608.06571",
+    "url": "https://github.com/Ledengary/vlm-confidence-attacks",
+    "source_url": "https://arxiv.org/abs/2608.06571v2",
+    "source_location": "paper full text (Code: line under the abstract)",
+    "checked_on": "2026-12-01",
+    "status": "verified",
+    "canonical_url": "https://github.com/Ledengary/vlm-confidence-attacks",
+    "description": null,
+    "private": false
+  },
+  {
+    "arxiv_id": "2608.08254",
+    "url": "https://github.com/alina-lin-phd/prompt-placement-eval",
+    "source_url": "https://arxiv.org/abs/2608.08254v1",
+    "source_location": "paper full text (release statement before references)",
+    "checked_on": "2026-12-01",
+    "status": "verified",
+    "canonical_url": "https://github.com/alina-lin-phd/prompt-placement-eval",
+    "description": "Prompt Placement Effect Evaluation.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2609.04445",
+    "url": "https://github.com/yibo-hu-lab/conformity-breaks-conformal",
+    "source_url": "https://arxiv.org/abs/2609.04445v1",
+    "source_location": "paper full text (footnote, 'Code and data:')",
+    "checked_on": "2026-12-01",
+    "status": "verified",
+    "canonical_url": "https://github.com/yibo-hu-lab/conformity-breaks-conformal",
+    "description": null,
+    "private": false
+  },
+  {
+    "arxiv_id": "2609.13288",
+    "url": "https://github.com/sydney-machine-learning/video-hallucination-diagnosis",
+    "source_url": "https://arxiv.org/abs/2609.13288v2",
+    "source_location": "paper full text (reproducibility footnotes, 'available in the project repository')",
+    "checked_on": "2026-12-01",
+    "status": "verified",
+    "canonical_url": "https://github.com/sydney-machine-learning/video-hallucination-diagnosis",
+    "description": "VHD-Probe: video hallucination diagnosis.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2610.07019",
+    "url": "https://github.com/johann-e-li/fiorillo",
+    "source_url": "https://arxiv.org/abs/2610.07019v2",
+    "source_location": "paper full text (release note, 'The code, the results files and this paper's sources:')",
+    "checked_on": "2026-12-01",
+    "status": "verified",
+    "canonical_url": "https://github.com/johann-e-li/fiorillo",
+    "description": "Code, results files and paper sources for Fiorillo v0.5, an open model that gives calibrated answers.",
+    "private": false
   }
 ]

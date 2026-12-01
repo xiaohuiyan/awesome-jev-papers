@@ -3,6 +3,174 @@
 
 Short excerpts support relevance decisions, not paper quality or reproducibility. Scores measure topic fit and substantive contribution only. Abstract-level review is the default; targeted full-text checks are marked. 引文用于核实相关性，不是论文质量或模型性能评分。
 
+<a id="evidence-2611-37664"></a>
+## 2611.37664 — A Comparative Reproducibility Study of Jev and Leading Reranking Models
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-01
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “we use jev-1.13.0 and verify the returned model ID on every API call” — [paper full text (implementation details)](https://arxiv.org/html/2611.37664v1)
+- **contribution**: “up to a 28$\times$ speedup and an 80% cost reduction” — [Abstract](https://arxiv.org/abs/2611.37664v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2611.37664v1); first submitted 2026-11-27; updated 2026-11-27. Full authors: Sajad Ebrahimi; Alireza Mirrokni; Negar Arabzadeh; Ebrahim Bagheri.
+
+<a id="evidence-2611-37474"></a>
+## 2611.37474 — JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “map an input and a predefined set of options to a probability distribution” — [Abstract](https://arxiv.org/abs/2611.37474v1)
+- **contribution**: “raising the average score from 51.9% for LLM2Jev to 60.0%” — [Abstract](https://arxiv.org/abs/2611.37474v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2611.37474v1); first submitted 2026-11-27; updated 2026-11-27. Full authors: Hu Tu; Zhen Zhao; Linjian Meng; Yuqi Fang.
+
+<a id="evidence-2611-37375"></a>
+## 2611.37375 — LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “open-vocabulary multimodal System-1 decision models” — [Abstract](https://arxiv.org/abs/2611.37375v1)
+- **contribution**: “41.33% progress on GameWorld and 48.67% success on EmbodiedBench-Habitat” — [Abstract](https://arxiv.org/abs/2611.37375v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2611.37375v1); first submitted 2026-11-27; updated 2026-11-27. Full authors: LightDecision-1 Team;  :; Junhao Shen; Mingqi Gao; Zishan Xu; Enjun Du; Zirong Chen; Xinye Li; Jinyang Huang; Zhanqiu Zhang; Yiwen Guo; Hong Cheng.
+
+<a id="evidence-2611-37204"></a>
+## 2611.37204 — Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-01
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “We propose a third option and delegate the choices to a decision model” — [Abstract](https://arxiv.org/abs/2611.37204v1)
+- **contribution**: “its LLM reads 4 to 6 times fewer tokens” — [Abstract](https://arxiv.org/abs/2611.37204v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2611.37204v1); first submitted 2026-11-27; updated 2026-11-27. Full authors: Riccardo Terrenzi.
+
+<a id="evidence-2611-36690"></a>
+## 2611.36690 — Resolving Multi-Goal Trade-Offs in Single-Pass Decision Models: Selten's Aspiration Adaptation and the Bartleby Refusal
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “typed readout heads (choice, noul, score)” — [Abstract](https://arxiv.org/abs/2611.36690v1)
+- **contribution**: “forces execution of the lesser evil when every option is destructive” — [Abstract](https://arxiv.org/abs/2611.36690v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2611.36690v1); first submitted 2026-11-26; updated 2026-11-26. Full authors: Simon Hegelich; Habiba Sarhan; Morteza Shahrezaye; Kolja Hegelich; Ralf Schneider.
+
+<a id="evidence-2611-36493"></a>
+## 2611.36493 — Jevidence: Evidence for System One Model Decisions
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “System One models (such as Jev) are emerging” — [Abstract](https://arxiv.org/abs/2611.36493v1)
+- **contribution**: “evidence for System One model outputs in a single forward pass” — [Abstract](https://arxiv.org/abs/2611.36493v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2611.36493v1); first submitted 2026-11-26; updated 2026-11-26. Full authors: Andrew Cheng; Jonathan Geuter; David Alvarez-Melis; Adityanarayanan Radhakrishnan.
+
+<a id="evidence-2611-35810"></a>
+## 2611.35810 — Detecting Churn Intent in Customer Chatbots: Typed Decision Models Compared with Language Models and Trained Classifiers
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-01
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “Typed decision models Model Vendor Weights Jev 1.14 TypeSafe API” — [PDF full text (evaluated systems table)](https://arxiv.org/abs/2611.35810v1)
+- **contribution**: “at a guaranteed error rate of 5%, Jev could decide 53% of the intent queries” — [PDF full text (results)](https://arxiv.org/abs/2611.35810v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2611.35810v1); first submitted 2026-11-26; updated 2026-11-26. Full authors: Christoph Weisser; Fabian Lukassen.
+
+<a id="evidence-2611-35786"></a>
+## 2611.35786 — GUI-JEV: Grounded Action Selection for Fast GUI Automation
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “makes type-free GUI control a natural fit for Jev's single-pass typed decisions” — [paper full text (introduction)](https://arxiv.org/html/2611.35786v1)
+- **contribution**: “it reaches 48.84 at 1.65 s per step, exceeding Qwen-CUA by 5.44 points” — [paper full text (results)](https://arxiv.org/html/2611.35786v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2611.35786v1); first submitted 2026-11-26; updated 2026-11-26. Full authors: Shuai Dong; Ziyue Wang; Ji Zhao; Yongfu Zhu; Wenzheng Chang; Caoyuan Ma; Haiyuan Wan; Taiqiang Wu; Xuehui Wang; Kanghui Tian; Xiangnan Wu; Congcong Wang; Kaiwen Tuo; Hongrui Wu; Siyuan Wang; Wenqi Shao; Zhongyu Wei; Jiaqi Wang.
+
+<a id="evidence-2611-35688"></a>
+## 2611.35688 — MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “built on an open-source vision-language variant of Jev” — [Abstract](https://arxiv.org/abs/2611.35688v1)
+- **contribution**: “scores candidate subgoals and objects in a single forward pass” — [Abstract](https://arxiv.org/abs/2611.35688v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2611.35688v1); first submitted 2026-11-26; updated 2026-11-26. Full authors: Jangho Park; Beomsu Kim; Gihyun Kwon; Jong Chul Ye.
+
+<a id="evidence-2611-35673"></a>
+## 2611.35673 — Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-01
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “Jev 1.13 0.389 0.850 0.927 0.733 Jev 1.14 0.389” — [paper full text (evaluated monitors table)](https://arxiv.org/html/2611.35673v1)
+- **contribution**: “0.951 against 0.942 mean pAUROC@20” — [Abstract](https://arxiv.org/abs/2611.35673v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2611.35673v1); first submitted 2026-11-26; updated 2026-11-26. Full authors: Jeremias Ferrao; Abhinav Rajeev Kumar.
+
+<a id="evidence-2611-35411"></a>
+## 2611.35411 — Bayesian Language Decision: Looking Back and Planning Ahead
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-01
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “We evaluate Jev (configured as jev-1.13.0 ), d3” — [paper full text (experimental setup)](https://arxiv.org/html/2611.35411v1)
+- **contribution**: “raising average success from 14.76% to 40.38% at w=2” — [Abstract](https://arxiv.org/abs/2611.35411v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2611.35411v1); first submitted 2026-11-26; updated 2026-11-26. Full authors: Haicheng Huang; Lang Lin; Xinyang Liu; Yanbo Wang; Tianyu Chen; Ruyi An; Mingyuan Zhou.
+
+<a id="evidence-2611-35121"></a>
+## 2611.35121 — Decision Models as Rerankers: Matching Commercial Rerank APIs at a Fraction of the Cost
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-01
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “Jev 1.13 became the first decision model on OpenRouter three days later” — [paper full text (background, OpenRouter decision-model pool)](https://arxiv.org/html/2611.35121v1)
+- **contribution**: “at 20 to 45% of their cost” — [Abstract](https://arxiv.org/abs/2611.35121v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2611.35121v1); first submitted 2026-11-25; updated 2026-11-25. Full authors: Jakob Gruber.
+
 <a id="evidence-2611-34627"></a>
 ## 2611.34627 — DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models
 
@@ -408,6 +576,20 @@ A closely related decision model or method; no claim of reproducing proprietary 
 - **contribution**: “incorporates these distinctions into computation and supervision” — [Abstract](https://arxiv.org/abs/2611.29340v1)
 
 Metadata: [reviewed v1](https://arxiv.org/abs/2611.29340v1); first submitted 2026-11-22; updated 2026-11-22. Full authors: Qiuyu Tian; Haojie Yin; Yingce Xia; Youyong Kong; Zequn Liu.
+
+<a id="evidence-2611-37999"></a>
+## 2611.37999 — Option Order and Labels in Jev-Style Visual Decisions: What Training-Free Debiasing Transfers from Text to Vision
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “Jev-style decision models (typed system-1 interfaces)” — [Abstract](https://arxiv.org/abs/2611.37999v1)
+- **contribution**: “reversing the list changes 3.5--36% of answers” — [Abstract](https://arxiv.org/abs/2611.37999v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2611.37999v1); first submitted 2026-11-21; updated 2026-11-21. Full authors: Youzhi Zhang.
 
 <a id="evidence-2611-28965"></a>
 ## 2611.28965 — MolReJev: Decision Models Are In-Context Molecular Predictors
@@ -4189,6 +4371,20 @@ Hosted Jev is used, evaluated, or substantively reviewed; see the cited evidence
 
 Metadata: [reviewed v1](https://arxiv.org/abs/2610.20665v1); first submitted 2026-10-14; updated 2026-10-14. Full authors: Ningxin Pan; Hanyu Li; Yeqing Shen; Ning Ding; Yehui Tang; Wentao Zhang.
 
+<a id="evidence-2610-20107"></a>
+## 2610.20107 — Why Generate a Click? Plug-in Decision Heads for Web Agents
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “encodes a choice among a few action types” — [Abstract](https://arxiv.org/abs/2610.20107v1)
+- **contribution**: “the heads decide 12 to 64% of the steps” — [Abstract](https://arxiv.org/abs/2610.20107v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2610.20107v1); first submitted 2026-10-14; updated 2026-10-14. Full authors: Chengguang Gan; Yunhao Liang; Hanjun Wei; Qinghao Zhang; Zhixi Cai; Shiwen Ni.
+
 <a id="evidence-2610-19971"></a>
 ## 2610.19971 — Diagnose Before You Refine: Multi-Dimensional Judge Feedback for Query-Efficient Jailbreak Attacks
 
@@ -4777,6 +4973,20 @@ Hosted Jev is used, evaluated, or substantively reviewed; see the cited evidence
 
 Metadata: [reviewed v1](https://arxiv.org/abs/2610.14912v1); first submitted 2026-10-10; updated 2026-10-10. Full authors: Mantas Lukauskas; Viktorija Šarkauskaitė.
 
+<a id="evidence-2610-14835"></a>
+## 2610.14835 — Sequence-Structured Decision Learning for Branch-and-Bound in Mixed-Integer Linear Programming
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “context-conditioned decision heads score branching variables and open nodes” — [Abstract](https://arxiv.org/abs/2610.14835v1)
+- **contribution**: “processes fewer BnB nodes than heuristic and learning-based baselines” — [Abstract](https://arxiv.org/abs/2610.14835v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2610.14835v1); first submitted 2026-10-10; updated 2026-10-10. Full authors: Tengfei Liu; Jinrun Liu; Bai Yan; Yuhui Shi; Qi Zhao.
+
 <a id="evidence-2610-14631"></a>
 ## 2610.14631 — The Company a Question Keeps: Auditing Open Jev-Style Models for Retrieval
 
@@ -5280,6 +5490,34 @@ A closely related decision model or method; no claim of reproducing proprietary 
 - **contribution**: “We introduce GraphDecisionBench, a model-independent benchmark that combines” — [Abstract](https://arxiv.org/abs/2610.06354v3)
 
 Metadata: [reviewed v3](https://arxiv.org/abs/2610.06354v3); first submitted 2026-10-05; updated 2026-10-12. Full authors: Xianliang Yang; Yapu Zhang; Li Zhao.
+
+<a id="evidence-2610-07019"></a>
+## 2610.07019 — Calibrated Evidence Inference With a Small, Permissively Licensed Open Model
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “its stated probabilities match how often it is right” — [Abstract](https://arxiv.org/abs/2610.07019v2)
+- **contribution**: “its expected calibration error is 0.017” — [Abstract](https://arxiv.org/abs/2610.07019v2)
+
+Metadata: [reviewed v2](https://arxiv.org/abs/2610.07019v2); first submitted 2026-10-04; updated 2026-10-15. Full authors: Johann Emmanuel Li.
+
+<a id="evidence-2610-06985"></a>
+## 2610.06985 — CrystalJev: calibrated foundation-model probabilities decide what to compute next in materials discovery
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “returns calibrated probabilities, conformal guarantees” — [Abstract](https://arxiv.org/abs/2610.06985v2)
+- **contribution**: “ordering slower computation by its value for the decision” — [Abstract](https://arxiv.org/abs/2610.06985v2)
+
+Metadata: [reviewed v2](https://arxiv.org/abs/2610.06985v2); first submitted 2026-10-04; updated 2026-10-12. Full authors: Peng Kang; Yaxuan Sun; Zhen Li; Yu Liu; Lei Zheng; Huibin Xu.
 
 <a id="evidence-2610-05107"></a>
 ## 2610.05107 — SearchJev: A Fast and Calibrated System-1 Model for Search Agents
@@ -5883,6 +6121,20 @@ Hosted Jev is used, evaluated, or substantively reviewed; see the cited evidence
 
 Metadata: [reviewed v1](https://arxiv.org/abs/2609.35286v1); first submitted 2026-09-28; updated 2026-09-28. Full authors: Michele Loi.
 
+<a id="evidence-2609-35039"></a>
+## 2609.35039 — Do Not Cut When Uncertain: Rejectable and Calibrated Decision Heads for VLA Policies in Robotic Harvesting
+
+**related** · Relevance 0.85 · abstract · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “determined not by backbone scale but by its output interface” — [Abstract](https://arxiv.org/abs/2609.35039v1)
+- **contribution**: “restores out-of-distribution usability under occlusion” — [Abstract](https://arxiv.org/abs/2609.35039v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2609.35039v1); first submitted 2026-09-28; updated 2026-09-28. Full authors: Heng Zhang.
+
 <a id="evidence-2609-34969"></a>
 ## 2609.34969 — NavJev: Efficient Vision-Language Navigation via Action-Centric Visual Compression and Discriminative Action-Semantic Memory
 
@@ -6022,6 +6274,20 @@ Hosted Jev is used, evaluated, or substantively reviewed; see the cited evidence
 - **contribution**: “We evaluated Jev 1.13 on four medical benchmarks: MetaMedQA, PubMedQA,” — [Abstract](https://arxiv.org/abs/2609.34024v4)
 
 Metadata: [reviewed v4](https://arxiv.org/abs/2609.34024v4); first submitted 2026-09-27; updated 2026-10-10. Full authors: Alfredo Madrid-García; Beatriz Merino-Barbancho.
+
+<a id="evidence-2609-33992"></a>
+## 2609.33992 — GateDrain: Availability Attacks and Admission-Side Defense for Confidence-Gated Edge-Cloud Inference
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “lower calibrated confidence and redirect requests” — [Abstract](https://arxiv.org/abs/2609.33992v1)
+- **contribution**: “across a queueing knee, causing disproportionate tail-latency degradation” — [Abstract](https://arxiv.org/abs/2609.33992v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2609.33992v1); first submitted 2026-09-27; updated 2026-09-27. Full authors: Zonghua Gu; Julian Singh-Smith; Junlin Liao; Di Liu.
 
 <a id="evidence-2609-33971"></a>
 ## 2609.33971 — Do System One Decisions Add Up? A Study of Probabilistic Coherence
@@ -6653,6 +6919,34 @@ Hosted Jev is used, evaluated, or substantively reviewed; see the cited evidence
 
 Metadata: [reviewed v4](https://arxiv.org/abs/2609.17989v4); first submitted 2026-09-16; updated 2026-11-08. Full authors: Davood Wadi; Yu Ma.
 
+<a id="evidence-2609-17977"></a>
+## 2609.17977 — When to Call an LLM: A Confidence-Gated Hybrid for Cost-Effective Emotion Recognition in Conversational AI
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “a confidence-gated hybrid that escalates only” — [Abstract](https://arxiv.org/abs/2609.17977v1)
+- **contribution**: “0.595 vs. 0.460-0.536 weighted F1” — [Abstract](https://arxiv.org/abs/2609.17977v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2609.17977v1); first submitted 2026-09-16; updated 2026-09-16. Full authors: Sai Babu Udayagiri; Arjun Chouhan; Ravisekhar Kanagala; Trishala Pavagada.
+
+<a id="evidence-2609-13288"></a>
+## 2609.13288 — Hallucination Risk Evaluation Framework for Question-Answering in Video-Language Models
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “limiting the deployment of selective video question answering” — [Abstract](https://arxiv.org/abs/2609.13288v2)
+- **contribution**: “reduces mean model-specific area under the risk-coverage curve (AURC) by 16.64%” — [Abstract](https://arxiv.org/abs/2609.13288v2)
+
+Metadata: [reviewed v2](https://arxiv.org/abs/2609.13288v2); first submitted 2026-09-09; updated 2026-11-26. Full authors: Guoxiang Ren; Rohitash Chandra.
+
 <a id="evidence-2609-08183"></a>
 ## 2609.08183 — NeoHorse-1: Towards Recursive Self-Improvement via Agentic Post-Training with Routing Harness
 
@@ -6667,6 +6961,118 @@ A closely related decision model or method; no claim of reproducing proprietary 
 
 Metadata: [reviewed v2](https://arxiv.org/abs/2609.08183v2); first submitted 2026-09-08; updated 2026-10-14. Full authors:  NeoHorse Team; Guoliang Cao; Guohao Dai; Tianyu Guo; Kai Han; Hailin Hu; Zihan Jiang; Xiang Kuang; Boxun Li; Yulong Li; Zehua Pei; Yuchuan Tian; Jiamin Wang; Yu Wang; Yunhe Wang; Yihong Wu; Haiyang Xu; Shuo Zhang; Hang Zhou; Siyang Cheng; Jiayu Fan; Wei He; Qingrui Jiao; Hongguang Li; Zhiyuan Li; Runke Liu; Xi Liu; Xinchen Liu; Sinno Jialin Pan; Yi Ren; Liuyang Song; Chenyu Wang; Bei Yu; Quanlu Zhang; Xiangyu Zhang; Mengyu Zheng; Yingjie Zong.
 
+<a id="evidence-2609-07305"></a>
+## 2609.07305 — Marginal Fidelity Does Not Establish User Simulation in Demographic Synthetic Survey Panels: Response Contracts, Support Collapse and Conditioning Failure
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “The response contract dominates measured fidelity” — [Abstract](https://arxiv.org/abs/2609.07305v1)
+- **contribution**: “committed sets leave 66 of 128 model-battery option slots empty” — [Abstract](https://arxiv.org/abs/2609.07305v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2609.07305v1); first submitted 2026-09-07; updated 2026-09-07. Full authors: Alexander Doudkin.
+
+<a id="evidence-2609-04445"></a>
+## 2609.04445 — Conformity Breaks Conformal Prediction
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “the model's score for the correct answer changes” — [Abstract](https://arxiv.org/abs/2609.04445v1)
+- **contribution**: “coverage falls from a calibrated 90% to 74%” — [Abstract](https://arxiv.org/abs/2609.04445v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2609.04445v1); first submitted 2026-09-03; updated 2026-09-03. Full authors: Yibo Hu; Hanyu Su.
+
+<a id="evidence-2608-19558"></a>
+## 2608.19558 — Reliable Financial Named Entity Recognition Under Domain Shift: Confidence Estimation and Selective Prediction
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “Confidence rankings themselves change under shift” — [Abstract](https://arxiv.org/abs/2608.19558v2)
+- **contribution**: “Abstention reduces sentence error from 34.3% to below 2%” — [Abstract](https://arxiv.org/abs/2608.19558v2)
+
+Metadata: [reviewed v2](https://arxiv.org/abs/2608.19558v2); first submitted 2026-08-20; updated 2026-08-26. Full authors: Zihao Zheng; Baichuan Li; Junyi Yao; Jiayu Long.
+
+<a id="evidence-2608-08254"></a>
+## 2608.08254 — Your Prompt Is Not the Only Prompt: How Much Do LLMs Weight Structured-Output Schema Descriptions?
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “a single-field classification task with nonce labels” — [Abstract](https://arxiv.org/abs/2608.08254v1)
+- **contribution**: “incorrect schema instructions caused accuracy drops of 5-45 points” — [Abstract](https://arxiv.org/abs/2608.08254v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2608.08254v1); first submitted 2026-08-08; updated 2026-08-08. Full authors: Sin-Ying Lin.
+
+<a id="evidence-2608-06571"></a>
+## 2608.06571 — Vision-Language Model Confidence Is Not a Property of the Answer
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “A gate reading it is turned against itself” — [Abstract](https://arxiv.org/abs/2608.06571v2)
+- **contribution**: “drives the model-internal readouts below chance” — [Abstract](https://arxiv.org/abs/2608.06571v2)
+
+Metadata: [reviewed v2](https://arxiv.org/abs/2608.06571v2); first submitted 2026-08-06; updated 2026-10-05. Full authors: Reza Khanmohammadi; Erfan Miahi; Ivan Brugere; Simerjot Kaur; Charese H. Smiley; Kundan Thind; Mohammad M. Ghassemi.
+
+<a id="evidence-2608-04355"></a>
+## 2608.04355 — The Calibration Floor: Format Repair Can Masquerade as Self-Correction at Small-to-Mid Scale
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “format effects exceed content effects” — [Abstract](https://arxiv.org/abs/2608.04355v1)
+- **contribution**: “grammar-constrained decoding so every answer is parseable by construction” — [Abstract](https://arxiv.org/abs/2608.04355v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2608.04355v1); first submitted 2026-08-05; updated 2026-08-05. Full authors: Mingguang Chen; Bo Qu; Licheng Wang.
+
+<a id="evidence-2606-30531"></a>
+## 2606.30531 — Entity Binding Failures in Tool-Augmented Agents
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “act on the wrong external entity” — [Abstract](https://arxiv.org/abs/2606.30531v1)
+- **contribution**: “confidence-gated binding, clarification under ambiguity” — [Abstract](https://arxiv.org/abs/2606.30531v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2606.30531v1); first submitted 2026-06-29; updated 2026-06-29. Full authors: Rahul Suresh Babu; Shashank Indukuri.
+
+<a id="evidence-2607-20492"></a>
+## 2607.20492 — PhantomFill: When the Form Demands an Answer, Language Models Invent One
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “the form itself causes hallucination” — [Abstract](https://arxiv.org/abs/2607.20492v2)
+- **contribution**: “An explicit "insufficient evidence" option rescues only the frontier” — [Abstract](https://arxiv.org/abs/2607.20492v2)
+
+Metadata: [reviewed v2](https://arxiv.org/abs/2607.20492v2); first submitted 2026-06-11; updated 2026-07-27. Full authors: Rana Muhammad Usman.
+
 <a id="evidence-2605-29893"></a>
 ## 2605.29893 — Redundant or Necessary? A Benchmark for Detecting Redundant Steps in Agent Trajectories
 
@@ -6680,6 +7086,34 @@ Hosted Jev is used, evaluated, or substantively reviewed; see the cited evidence
 - **contribution**: “we propose and formulate a new research problem: \textbf{redundant step” — [Abstract](https://arxiv.org/abs/2605.29893v2)
 
 Metadata: [reviewed v2](https://arxiv.org/abs/2605.29893v2); first submitted 2026-05-28; updated 2026-10-14. Full authors: Liang Zhu; Bo Yang; Zhinuo Zhou; Jiachen Liang; Jiahao Guo; Yiyang Yin; Xiongwei Han; Minyang Hu.
+
+<a id="evidence-2601-13284"></a>
+## 2601.13284 — Balancing Classification and Calibration Performance in Decision-Making LLMs via Calibration Aware Reinforcement Learning
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “reliable confidence estimates are essential” — [Abstract](https://arxiv.org/abs/2601.13284v1)
+- **contribution**: “directly adjusts decision-token probabilities” — [Abstract](https://arxiv.org/abs/2601.13284v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2601.13284v1); first submitted 2026-01-19; updated 2026-01-19. Full authors: Duygu Nur Yaldiz; Evangelia Spiliopoulou; Zheng Qi; Siddharth Varia; Srikanth Doss; Nikolaos Pappas.
+
+<a id="evidence-2511-13699"></a>
+## 2511.13699 — Efficient Calibration for Decision Making
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-01
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “A decision-theoretic characterization of perfect calibration” — [Abstract](https://arxiv.org/abs/2511.13699v1)
+- **contribution**: “rigorous guarantees for some widely used recalibration procedures” — [Abstract](https://arxiv.org/abs/2511.13699v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2511.13699v1); first submitted 2025-11-17; updated 2025-11-17. Full authors: Parikshit Gopalan; Konstantinos Stavropoulos; Kunal Talwar; Pranay Tankala.
 
 <a id="evidence-2508-07662"></a>
 ## 2508.07662 — GLiClass: Generalist Lightweight Model for Sequence Classification Tasks

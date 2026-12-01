@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "searched_on": "2026-12-01",
+  "time_zone": "UTC",
+  "purpose": "Four-platform social discovery round (WeChat, Zhihu, Sina Weibo, X/Twitter cross-check) plus the Jev Daily aggregator, a sweep of newly surfaced awesome-jev GitHub lists, and the five-list external awesome diff, run alongside the round-26 arXiv sweep close; window 2026-11-23 through 2026-12-01, with lead resolution for older posts.",
+  "recency": "posts and articles dated 2026-11-23 through 2026-12-01 (plus lead resolution for older items); arXiv first-submission dates kept authoritative and separate",
+  "queries": [
+    {
+      "platform": "WeChat 公众号",
+      "query": "Jev 决策模型 论文 微信公众号 2026年11月 / 12月",
+      "hits": "no new mp.weixin.qq.com late-November/December paper leads; returned items are known Sep-Oct launch explainers, the ModelScope JEV-27B-VL post (autotrust watch lead, already tracked), the Datawhale Jev Cookbook, and Jev-DLC (2610.31521) / Jev-LiteMAS (2610.21411) - both catalogued; no new arXiv IDs"
+    },
+    {
+      "platform": "知乎",
+      "query": "site:zhuanlan.zhihu.com Jev 决策模型 论文 (+ targeted probes)",
+      "hits": "all resolvable leads already catalogued: REFLEX/LLM2Jev (2610.02076), Laya series, StartLux, JevLite -> 2609.23959, the '一周13篇论文' roundup; no new paper leads; no November/December exclusive content found"
+    },
+    {
+      "platform": "新浪微博",
+      "query": "微博 Jev 决策模型 System One 论文 site:weibo.com",
+      "hits": "one weibo.com hit, the known explainer头条文章 (Jev as a 'software part for judgment'); supplementary sources all known (Jev Cookbook, Jeva 2610.18773, Chinese-Jev 2609.36965, InfoQ, StartLux); no new paper leads"
+    },
+    {
+      "platform": "X / Twitter",
+      "query": "Jev decision model paper announcements, late-November/December window",
+      "hits": "no November/December 2026 paper announcements surfaced; ecosystem notes only (Jev 1.14 release recaps, LLM2Jev = catalogued 2610.02076); the search-index query surfaced the uncatalogued Jevidence paper (2611.36493), verified and added via the arXiv track"
+    },
+    {
+      "platform": "Jev Daily 聚合器",
+      "query": "jevdaily.com/issues/2026-11-30 and /2026-12-01",
+      "hits": "both 404 at check time (no issue published for those dates); last known issue 2026-11-28 was ecosystem-only"
+    },
+    {
+      "platform": "GitHub awesome 清单",
+      "query": "newly surfaced awesome-jev lists (yibie/awesome-jev, wh000wh000/awesome-jev-live, cobanov/awesome-jev, logicrw/awesome-jev-projects)",
+      "hits": "project/tool directories rather than paper lists; raw-README diff found 8 arXiv ids, 7 catalogued, 1 outside: 2610.13239 (Jag, box-regression grounding) - screened and excluded; plus the NEW fifth paper list Eurekaleo/awesome-jev-survey (see external diff in the round-26 arXiv report)"
+    }
+  ],
+  "paper_leads": [
+    {"lead": "Jevidence: Evidence for System One Model Decisions (2611.36493)", "resolution": "verified via arXiv Atom; first submitted 2026-11-26; added as related (evaluation) in the round-26 arXiv track"},
+    {"lead": "yibie/awesome-jev -> Jag (2610.13239)", "resolution": "abstract inspected: continuous box regression, no choice/typed readout; excluded and logged in the screening ledger"},
+    {"lead": "Eurekaleo/awesome-jev-survey in-window misses (18 ids)", "resolution": "16 added (mostly related; see ARXIV_SEARCH_2026-12-01.md), 2 excluded (2604.25359, 2608.20630 withdrawn)"}
+  ],
+  "non_paper_leads": [
+    {"lead": "Jev Cookbook (Datawhale) + feishu research report", "resolution": "community explainer material, no arXiv IDs beyond catalogued papers"},
+    {"lead": "ModelScope JEV-27B-VL post", "resolution": "autotrust watch lead unchanged; still no independent arXiv report"},
+    {"lead": "awesomejev.com / SkillsLLM awesome-jev-typesafe / wh000wh000 awesome-jev-live", "resolution": "ecosystem tool directories; no paper-level leads beyond catalogued ids"}
+  ],
+  "added_papers": [],
+  "note": "Silence on the four social platforms for the 11-23..12-01 window is consistent with the arXiv track: the late-landing Sunday batch was discovered through the arXiv API/listing net and the new external paper list, not through social posts. No new watch items; existing watch leads (Sarvam Prism, 书生·明决/Intern-Decision, Microsoft-Decision-1.1, HeyGen Decision 1, autotrust JEV-27B-VL, preprints.org Jev-Like Models survey) unchanged, all still without independent arXiv reports."
+}

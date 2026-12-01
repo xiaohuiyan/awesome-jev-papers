@@ -1,5 +1,5 @@
 {
-  "screened_on": "2026-11-26",
+  "screened_on": "2026-12-01",
   "candidates": [
     {
       "arxiv_id": "2610.22276",
@@ -5360,6 +5360,326 @@
       "status": "included",
       "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
       "screened_on": "2026-11-28"
+    },
+    {
+      "arxiv_id": "2611.37664",
+      "title": "A Comparative Reproducibility Study of Jev and Leading Reranking Models",
+      "source_url": "https://arxiv.org/abs/2611.37664v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.37204",
+      "title": "Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models",
+      "source_url": "https://arxiv.org/abs/2611.37204v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.35810",
+      "title": "Detecting Churn Intent in Customer Chatbots: Typed Decision Models Compared with Language Models and Trained Classifiers",
+      "source_url": "https://arxiv.org/abs/2611.35810v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.35411",
+      "title": "Bayesian Language Decision: Looking Back and Planning Ahead",
+      "source_url": "https://arxiv.org/abs/2611.35411v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.35121",
+      "title": "Decision Models as Rerankers: Matching Commercial Rerank APIs at a Fraction of the Cost",
+      "source_url": "https://arxiv.org/abs/2611.35121v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.35673",
+      "title": "Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass",
+      "source_url": "https://arxiv.org/abs/2611.35673v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.37474",
+      "title": "JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search",
+      "source_url": "https://arxiv.org/abs/2611.37474v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.37375",
+      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "source_url": "https://arxiv.org/abs/2611.37375v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.36690",
+      "title": "Resolving Multi-Goal Trade-Offs in Single-Pass Decision Models: Selten's Aspiration Adaptation and the Bartleby Refusal",
+      "source_url": "https://arxiv.org/abs/2611.36690v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.36493",
+      "title": "Jevidence: Evidence for System One Model Decisions",
+      "source_url": "https://arxiv.org/abs/2611.36493v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.35786",
+      "title": "GUI-JEV: Grounded Action Selection for Fast GUI Automation",
+      "source_url": "https://arxiv.org/abs/2611.35786v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.35688",
+      "title": "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
+      "source_url": "https://arxiv.org/abs/2611.35688v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2511.13699",
+      "title": "Efficient Calibration for Decision Making",
+      "source_url": "https://arxiv.org/abs/2511.13699v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2601.13284",
+      "title": "Balancing Classification and Calibration Performance in Decision-Making LLMs via Calibration Aware Reinforcement Learning",
+      "source_url": "https://arxiv.org/abs/2601.13284v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2606.30531",
+      "title": "Entity Binding Failures in Tool-Augmented Agents",
+      "source_url": "https://arxiv.org/abs/2606.30531v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2607.20492",
+      "title": "PhantomFill: When the Form Demands an Answer, Language Models Invent One",
+      "source_url": "https://arxiv.org/abs/2607.20492v2",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2608.04355",
+      "title": "The Calibration Floor: Format Repair Can Masquerade as Self-Correction at Small-to-Mid Scale",
+      "source_url": "https://arxiv.org/abs/2608.04355v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2608.06571",
+      "title": "Vision-Language Model Confidence Is Not a Property of the Answer",
+      "source_url": "https://arxiv.org/abs/2608.06571v2",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2608.08254",
+      "title": "Your Prompt Is Not the Only Prompt: How Much Do LLMs Weight Structured-Output Schema Descriptions?",
+      "source_url": "https://arxiv.org/abs/2608.08254v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2608.19558",
+      "title": "Reliable Financial Named Entity Recognition Under Domain Shift: Confidence Estimation and Selective Prediction",
+      "source_url": "https://arxiv.org/abs/2608.19558v2",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2609.04445",
+      "title": "Conformity Breaks Conformal Prediction",
+      "source_url": "https://arxiv.org/abs/2609.04445v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2609.07305",
+      "title": "Marginal Fidelity Does Not Establish User Simulation in Demographic Synthetic Survey Panels: Response Contracts, Support Collapse and Conditioning Failure",
+      "source_url": "https://arxiv.org/abs/2609.07305v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2609.13288",
+      "title": "Hallucination Risk Evaluation Framework for Question-Answering in Video-Language Models",
+      "source_url": "https://arxiv.org/abs/2609.13288v2",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2609.17977",
+      "title": "When to Call an LLM: A Confidence-Gated Hybrid for Cost-Effective Emotion Recognition in Conversational AI",
+      "source_url": "https://arxiv.org/abs/2609.17977v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2609.33992",
+      "title": "GateDrain: Availability Attacks and Admission-Side Defense for Confidence-Gated Edge-Cloud Inference",
+      "source_url": "https://arxiv.org/abs/2609.33992v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2609.35039",
+      "title": "Do Not Cut When Uncertain: Rejectable and Calibrated Decision Heads for VLA Policies in Robotic Harvesting",
+      "source_url": "https://arxiv.org/abs/2609.35039v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2610.06985",
+      "title": "CrystalJev: calibrated foundation-model probabilities decide what to compute next in materials discovery",
+      "source_url": "https://arxiv.org/abs/2610.06985v2",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2610.07019",
+      "title": "Calibrated Evidence Inference With a Small, Permissively Licensed Open Model",
+      "source_url": "https://arxiv.org/abs/2610.07019v2",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2610.14835",
+      "title": "Sequence-Structured Decision Learning for Branch-and-Bound in Mixed-Integer Linear Programming",
+      "source_url": "https://arxiv.org/abs/2610.14835v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2610.20107",
+      "title": "Why Generate a Click? Plug-in Decision Heads for Web Agents",
+      "source_url": "https://arxiv.org/abs/2610.20107v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2604.25359",
+      "title": "The Structured Output Benchmark: A Multi-Source Benchmark for Evaluating Structured Output Quality in Large Language Models",
+      "source_url": "https://arxiv.org/abs/2604.25359v1",
+      "status": "excluded",
+      "reason": "Multi-source structured-output generation benchmark; measures extraction quality and schema compliance, not choice readouts or the typed-decision interface.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2608.20630",
+      "title": "SAGE: A Unified Algebra and Self-Adaptive Execution for AI Functions in SQL",
+      "source_url": "https://arxiv.org/abs/2608.20630v1",
+      "status": "excluded",
+      "reason": "v1 withdrawn by the authors on 2026-08-21, one day after submission; no accessible full text. Confidence-gated AI-function execution in SQL stays a lead if resubmitted.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2610.13239",
+      "title": "Jag: Direct Box Prediction for Efficient Visual Grounding",
+      "source_url": "https://arxiv.org/abs/2610.13239v1",
+      "status": "excluded",
+      "reason": "Direct continuous box regression for visual grounding; no choice distribution, typed readout or decision interface (project-list discovery only).",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2610.07766",
+      "title": "OTel: Open Telco AI Datasets, Benchmarks, and Models",
+      "source_url": "https://arxiv.org/abs/2610.07766v6",
+      "status": "excluded",
+      "reason": "Telecom AI resource paper; the inspected v6 text contains no Jev, System One or decision-model framing (the JevBench and /v1/systemone claims live on project web pages, not in the paper).",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.35995",
+      "title": "CoE-Agent: Co-Evolving Patient-Doctor Agents via Interactive Policy Graph Optimization for Clinical Decision Making",
+      "source_url": "https://arxiv.org/abs/2611.35995v1",
+      "status": "excluded",
+      "reason": "'Decision models' denotes distilled RL policy planners for clinical agents; no typed decision readout or probability interface.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.36517",
+      "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+      "source_url": "https://arxiv.org/abs/2611.36517v1",
+      "status": "excluded",
+      "reason": "Dual-process (System 1/System 2) game-agent architecture with reactive control and deliberative reasoning; no typed decision-model interface.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.36834",
+      "title": "HoloNav-0: Specialist Foundation Models as Tools for Generalist Navigation",
+      "source_url": "https://arxiv.org/abs/2611.36834v1",
+      "status": "excluded",
+      "reason": "'Navigation decision model' is a generic policy term; no probabilities over options, typed readout or Jev-style interface in the inspected text.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.37999",
+      "title": "Option Order and Labels in Jev-Style Visual Decisions: What Training-Free Debiasing Transfers from Text to Vision",
+      "source_url": "https://arxiv.org/abs/2611.37999v1",
+      "status": "included",
+      "reason": "Meets the documented topic and substantive-contribution criteria; see papers.json.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.38236",
+      "title": "Can We Share Speech Data With Differential Privacy?",
+      "source_url": "https://arxiv.org/abs/2611.38236v1",
+      "status": "excluded",
+      "reason": "Adjacent-word 'System One' artefact - 'a zero-shot TTS system: one adds calibrated Laplace noise' (unpunctuated variant of the round-22 false-positive family); speech differential-privacy study, no decision-model content.",
+      "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.38234",
+      "title": "On the proof of the Diophantine singlefold-ness conjecture: Canonical Height",
+      "source_url": "https://arxiv.org/abs/2611.38234v1",
+      "status": "excluded",
+      "reason": "Adjacent-word 'System One' artefact - 'a supplied growth system. One shared cutoff suffices' (punctuated variant); Diophantine number theory, no decision-model content.",
+      "screened_on": "2026-12-01"
     }
   ]
 }

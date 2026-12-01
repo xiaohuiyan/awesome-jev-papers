@@ -12,9 +12,9 @@ This reading list asks a concrete question: given context and a set of options, 
 
 | Papers | Direct Jev | Related methods | Foundations | With verified code |
 | ---: | ---: | ---: | ---: | ---: |
-| **481** | 282 | 195 | 4 | 169 |
+| **512** | 288 | 220 | 4 | 178 |
 
-Updated **2026-11-29** · Main window **2025-10-16–2026-11-25** (first submission)
+Updated **2026-12-01** · Main window **2025-10-16–2026-11-27** (first submission)
 
 [Start with ten papers](#recommended-reading) · [Browse by question](#category-index) · [Foundations](#foundations) · [Data and maintenance](#reuse-and-updates)
 
@@ -50,14 +50,14 @@ Suggested path: **assess the evidence → compare capabilities → understand mo
 
 | Your question | Topic | Direct / related | Total |
 | --- | --- | ---: | ---: |
-| How do we train a model specifically to choose? | [Model architectures and training](#architecture) | 25 / 58 | 83 |
-| When are fast decisions good enough? | [Benchmarks and comparative evaluation](#evaluation) | 58 / 20 | 78 |
-| Can we trust the model's confidence? | [Calibration, reliability and selective decisions](#calibration) | 19 / 17 | 36 |
-| When should an agent search, use a tool, or delegate? | [Search, memory, tools and agent decisions](#agents) | 50 / 24 | 74 |
-| Can phrasing, option order, or attacks change the decision? | [Security, robustness and decision bias](#security) | 55 / 16 | 71 |
-| How do quality and speed trade off in real workflows? | [Domain applications and deployment efficiency](#applications) | 75 / 60 | 135 |
+| How do we train a model specifically to choose? | [Model architectures and training](#architecture) | 26 / 63 | 89 |
+| When are fast decisions good enough? | [Benchmarks and comparative evaluation](#evaluation) | 59 / 23 | 82 |
+| Can we trust the model's confidence? | [Calibration, reliability and selective decisions](#calibration) | 19 / 24 | 43 |
+| When should an agent search, use a tool, or delegate? | [Search, memory, tools and agent decisions](#agents) | 51 / 29 | 80 |
+| Can phrasing, option order, or attacks change the decision? | [Security, robustness and decision bias](#security) | 56 / 20 | 76 |
+| How do quality and speed trade off in real workflows? | [Domain applications and deployment efficiency](#applications) | 77 / 61 | 138 |
 
-Each paper has one primary category; 4 foundations are listed separately. Categories group direct Jev work before related methods, with newest first submissions first within each group. Entries keep published date, authors, affiliations, problem, and contribution; affiliations come from the papers themselves (HTML full text or PDF first page), and 27 papers that state none omit the field. Full author lists, tags, and verification records live in the [evidence ledger](docs/EVIDENCE.md) and [BibTeX](references.bib).
+Each paper has one primary category; 4 foundations are listed separately. Categories group direct Jev work before related methods, with newest first submissions first within each group. Entries keep published date, authors, affiliations, problem, and contribution; affiliations come from the papers themselves (HTML full text or PDF first page), and 31 papers that state none omit the field. Full author lists, tags, and verification records live in the [evidence ledger](docs/EVIDENCE.md) and [BibTeX](references.bib).
 
 <a id="architecture"></a>
 ## Model architectures and training
@@ -66,8 +66,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 25
+### Direct Jev · 26
 
+<a id="paper-2611-35411"></a>
+#### [Bayesian Language Decision: Looking Back and Planning Ahead](https://arxiv.org/abs/2611.35411v1) · [PDF](https://arxiv.org/pdf/2611.35411v1)
+- **📅 Published**: 2026-11-26 (v1)
+- **👥 Authors**: Haicheng Huang; Lang Lin; Xinyang Liu et al. (7 authors)
+- **🏢 Affiliations**: The University of Texas at Austin
+- **🎯 Problem**: How should a fast decision model weigh recent history against a long-horizon plan between planner calls?
+- **💡 Contribution**: BLaDe treats each decision between planner calls as Bayesian inference over actions: the frozen actor is queried under three contexts (observation alone, with recent history, with the planner's target) and the answers are combined through a single weight w that sets how far the plan may override the past. Training-free across three System I actors - hosted Jev (configured as jev-1.13.0), the 27B d3 model and Kev 27B - and four interactive benchmarks, it improves success over the actor alone in every actor-environment pair, raising average success from 14.76% to 40.38% at w=2 and cutting environment actions on ALFWorld household tasks by up to 52.5%, without updating the actor.
+---
 <a id="paper-2611-31174"></a>
 #### [Reducing Order Sensitivity in Decision Models](https://arxiv.org/abs/2611.31174v1) · [PDF](https://arxiv.org/pdf/2611.31174v1)
 - **📅 Published**: 2026-11-23 (v1)
@@ -268,8 +276,31 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: What does an open-weight decision foundation model family need to serve reusable software judgments?
 - **💡 Contribution**: An open-weight family of decision foundation models that turns a textual state and runtime-defined questions into typed probability distributions through a Choice, Noul and Score interface, so applications can specify outcomes at inference time and compose predictions into agents and workflows without autoregressive text generation. Six models cover bidirectional-encoder and causal-decoder architectures, including a workflow specialist; training draws on verifiable tasks, natural-language annotations and workflow adaptation. Against the official Jev 1.13.0 service, English and multilingual Laya, Decider, three Kev sizes and untuned Qwen3.5 references, Lux-9B reaches 84.17% on explicit decisions and 91.25% on inference with a weighted overall score of 77.22%. Jev 1.13.0 still leads overall and on composition, reading and transfer, and is better calibrated (ECE 3.35% against 5.56%); the authors also point to gaps in composition, transfer and probability calibration.
 ---
-### Related model / method · 58
+### Related model / method · 63
 
+<a id="paper-2611-37474"></a>
+#### [JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search](https://arxiv.org/abs/2611.37474v1) · [PDF](https://arxiv.org/pdf/2611.37474v1)
+- **📅 Published**: 2026-11-27 (v1)
+- **👥 Authors**: Hu Tu; Zhen Zhao; Linjian Meng; Yuqi Fang
+- **🏢 Affiliations**: Nanjing University; Shanghai AI Laboratory
+- **🎯 Problem**: Who optimizes the decision procedure of a training-free decision model?
+- **💡 Contribution**: JAMS treats the decision procedure itself - the middleware that turns an off-the-shelf language model into a decision model - as the object of optimization: a coding agent iteratively proposes and refines candidate procedures while an independent judge gates each change on held-out decision quality, since the choice of procedure alone substantially changes decision quality and cost. The procedure found on one model transfers unchanged to five open models and six unseen tasks, raising the average score from 51.9% for LLM2Jev to 60.0% while running 5.3x faster, and attains the highest average score among evaluated training-free methods on every model.
+---
+<a id="paper-2611-37375"></a>
+#### [LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model](https://arxiv.org/abs/2611.37375v1) · [PDF](https://arxiv.org/pdf/2611.37375v1) · [Code](https://github.com/LightDecision/lightdecision-1)
+- **📅 Published**: 2026-11-27 (v1)
+- **👥 Authors**: LightDecision-1 Team; :; Junhao Shen et al. (12 authors)
+- **🎯 Problem**: Can a multimodal decision model stay order-invariant over variable open-vocabulary option sets?
+- **💡 Contribution**: LightDecision-1 is a family of 4B and 27B open-vocabulary multimodal System-1 decision models that produce a probability distribution over a variable option set: the backbone encodes each option in a separate branch sharing the same multimodal state and query, and a permutation-equivariant attention head compares options jointly so that reordering the options preserves the probability assigned to each one. Post-training applies supervised fine-tuning on hard and soft labels, then reinforcement learning for calibrated decisions with unbiased gradient estimates sampling options in parallel. The 27B reaches 41.33% progress on GameWorld and 48.67% success on EmbodiedBench-Habitat, exceeding the strongest baselines; weights, code and data are released.
+---
+<a id="paper-2611-36690"></a>
+#### [Resolving Multi-Goal Trade-Offs in Single-Pass Decision Models: Selten's Aspiration Adaptation and the Bartleby Refusal](https://arxiv.org/abs/2611.36690v1) · [PDF](https://arxiv.org/pdf/2611.36690v1)
+- **📅 Published**: 2026-11-26 (v1)
+- **👥 Authors**: Simon Hegelich; Habiba Sarhan; Morteza Shahrezaye et al. (5 authors)
+- **🏢 Affiliations**: Evercursion - GaiaLogic Unipessoal Lda.; Allianz Group
+- **🎯 Problem**: How should a single-pass decision model refuse when every option breaches a floor?
+- **💡 Contribution**: Proves that unconditioned typed readout heads (choice, noul, score) trained under proper scoring rules over conflicting goals force the Bayes-optimal predictor to average across latent priority orders, inducing trade-off paralysis and 0% policy steerability, while closed-simplex decoding forces execution of the lesser evil when every option is destructive. Bartleby-1.2 (Qwen3-0.6B, 30-33 ms latency) operationalizes Selten's Aspiration Adaptation Theory and the Bartleby refusal as a (K+1)-st abstention outcome when all candidates breach a survival floor, with an epistemic-normative firewall decoupling policy-invariant rubric prediction from a 4-regime AAT Markov module, backed by 24 machine-checked Lean 4 theorems; on a frozen blind vault (N=200) and a 352-case Security Harness it beats prompt-conditioned K+1 by 25 points on unseen posture flips (97.9% vs 72.9%).
+---
 <a id="paper-2611-30235"></a>
 #### [PixelOne: From Options to Pixels in a Single Forward for GUI Grounding](https://arxiv.org/abs/2611.30235v2) · [PDF](https://arxiv.org/pdf/2611.30235v2)
 - **📅 Published**: 2026-11-23 (v2)
@@ -561,6 +592,14 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Can decision models be distilled without any correctness labels?
 - **💡 Contribution**: Distills frozen-model answer probabilities into compact decision heads without correct-answer training labels.
 ---
+<a id="paper-2610-14835"></a>
+#### [Sequence-Structured Decision Learning for Branch-and-Bound in Mixed-Integer Linear Programming](https://arxiv.org/abs/2610.14835v1) · [PDF](https://arxiv.org/pdf/2610.14835v1)
+- **📅 Published**: 2026-10-10 (v1)
+- **👥 Authors**: Tengfei Liu; Jinrun Liu; Bai Yan et al. (5 authors)
+- **🏢 Affiliations**: Southern University of Science and Technology; Dongguan University of Technology
+- **🎯 Problem**: Can branching and node selection in branch-and-bound share one learned decision interface?
+- **💡 Contribution**: Seq-BnB serializes node creations, node updates, node-selection events and branching events into typed tokens forming a causal event sequence of the search trajectory; a self-attention encoder summarizes this global search history, a bipartite graph neural network encodes the current LP relaxation, and context-conditioned decision heads score branching variables and open nodes. Trained with DAgger-style data aggregation to reduce distribution shift between expert demonstrations and learned policies, it consistently processes fewer branch-and-bound nodes than heuristic and learning-based baselines across four MILP benchmark families, with strong solution times on standard and larger transfer instances.
+---
 <a id="paper-2610-11316"></a>
 #### [MetaEncoder: Exploring the Limit of Bi-Encoders for Multimodal System One Decision Making with Natural Language Interface](https://arxiv.org/abs/2610.11316v1) · [PDF](https://arxiv.org/pdf/2610.11316v1)
 - **📅 Published**: 2026-10-08 (v1)
@@ -727,6 +766,14 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: How can agentic post-training obtain structured decisions at low cost?
 - **💡 Contribution**: Includes a prefill-only NeoHorse-Jev adaptation that returns structured decisions for agent workflows.
 ---
+<a id="paper-2601-13284"></a>
+#### [Balancing Classification and Calibration Performance in Decision-Making LLMs via Calibration Aware Reinforcement Learning](https://arxiv.org/abs/2601.13284v1) · [PDF](https://arxiv.org/pdf/2601.13284v1)
+- **📅 Published**: 2026-01-19 (v1)
+- **👥 Authors**: Duygu Nur Yaldiz; Evangelia Spiliopoulou; Zheng Qi et al. (6 authors)
+- **🏢 Affiliations**: University of Southern California; AWS AI Labs
+- **🎯 Problem**: Why does RLVR make decision-making LLMs overconfident, and can the training itself fix it?
+- **💡 Contribution**: Systematic comparison of SFT and RLVR fine-tuning for decision-making LLMs: RLVR lifts task performance but produces extremely overconfident models, while SFT calibrates substantially better even under distribution shift. The diagnosis: decision tokens act as extraction steps of the decision from reasoning traces and carry no confidence information, so reinforcement learning cannot surface calibrated alternatives. The proposed calibration-aware reinforcement learning formulation directly adjusts decision-token probabilities, preserving RLVR's accuracy level while reducing ECE by up to 9 points.
+---
 <a id="evaluation"></a>
 ## Benchmarks and comparative evaluation
 
@@ -734,8 +781,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 58
+### Direct Jev · 59
 
+<a id="paper-2611-37664"></a>
+#### [A Comparative Reproducibility Study of Jev and Leading Reranking Models](https://arxiv.org/abs/2611.37664v1) · [PDF](https://arxiv.org/pdf/2611.37664v1) · [Code](https://github.com/alirezamirrokni/JevRerank)
+- **📅 Published**: 2026-11-27 (v1)
+- **👥 Authors**: Sajad Ebrahimi; Alireza Mirrokni; Negar Arabzadeh; Ebrahim Bagheri
+- **🏢 Affiliations**: University of Toronto; University of California, Berkeley
+- **🎯 Problem**: Can a hosted decision model reproduce generative reranking effectiveness at production cost?
+- **💡 Contribution**: Reproducibility study that maps three established reranking paradigms - pointwise binary, pointwise graded and list-based selection - onto the hosted decision model's typed primitives and benchmarks jev-1.13.0 (the returned model ID is verified on every API call) against reproduced neural and generative LLM baselines on 14 datasets across TREC DL, BEIR and BRIGHT. Jev's pointwise graded Score mode reaches effectiveness comparable to GPT-4o-mini while delivering up to a 28x speedup and an 80% cost reduction; list-based Choice selection fails catastrophically on datasets with long-tail passage distributions for Jev and generative models alike, exposing a listwise vulnerability over long contexts. Code, prompts and run files released.
+---
 <a id="paper-2611-34627"></a>
 #### [DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models](https://arxiv.org/abs/2611.34627v1) · [PDF](https://arxiv.org/pdf/2611.34627v1) · [Code](https://github.com/Seffi-Robust-AI-Lab/DecisionReplay)
 - **📅 Published**: 2026-11-25 (v1)
@@ -1196,8 +1251,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Which steps in an agent trajectory are redundant, and can they be detected automatically?
 - **💡 Contribution**: Includes Jev in a benchmark for detecting redundant steps in agent trajectories.
 ---
-### Related model / method · 20
+### Related model / method · 23
 
+<a id="paper-2611-36493"></a>
+#### [Jevidence: Evidence for System One Model Decisions](https://arxiv.org/abs/2611.36493v1) · [PDF](https://arxiv.org/pdf/2611.36493v1)
+- **📅 Published**: 2026-11-26 (v1)
+- **👥 Authors**: Andrew Cheng; Jonathan Geuter; David Alvarez-Melis; Adityanarayanan Radhakrishnan
+- **🏢 Affiliations**: Harvard University; Kempner Institute; Microsoft Research; MIT; Broad Institute +1 more
+- **🎯 Problem**: Where is the evidence for a System One model's decision?
+- **💡 Contribution**: System One classifiers skip the text that would carry their references, so Jevidence trains a linear probe to predict leave-one-out evidence attribution for a decision in a single forward pass. Built and evaluated on open decision models (the authors' Jeff 1.1 collection; 43,875 questions from public Decider data plus synthetic business documents) with a 3,279-question benchmark, Jevidence reaches evidence-retrieval performance competitive with Perplexity's Locate function while being 2.2-2.6x faster. Hosted Jev is discussed as the motivating class; no hosted-Jev run is reported.
+---
 <a id="paper-2611-33307"></a>
 #### [Lost in Translation, Not in Confidence: Benchmarking and Calibrating Multilingual Decision Models](https://arxiv.org/abs/2611.33307v1) · [PDF](https://arxiv.org/pdf/2611.33307v1)
 - **📅 Published**: 2026-11-24 (v1)
@@ -1355,6 +1418,22 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🏢 Affiliations**: ufak AI
 - **🎯 Problem**: How can typed decision-making be benchmarked in Turkish?
 - **💡 Contribution**: Introduces a Turkish typed-decision benchmark and flags evaluation tracks affected by training-data feedback.
+---
+<a id="paper-2609-07305"></a>
+#### [Marginal Fidelity Does Not Establish User Simulation in Demographic Synthetic Survey Panels: Response Contracts, Support Collapse and Conditioning Failure](https://arxiv.org/abs/2609.07305v1) · [PDF](https://arxiv.org/pdf/2609.07305v1)
+- **📅 Published**: 2026-09-07 (v1)
+- **👥 Authors**: Alexander Doudkin
+- **🏢 Affiliations**: Minds AI Labs, Inc.
+- **🎯 Problem**: Does matching marginal survey totals certify a synthetic panel's answer contract?
+- **💡 Contribution**: Tests what marginal-fidelity validation establishes for demographic synthetic survey panels across six multiselect batteries from four survey organisations in three countries: the response contract dominates measured fidelity. In the aligned instruments, committed sets leave 66 of 128 model-battery option slots empty in panels of up to 500 respondents, versus per-option probability contracts - an interface dependence between committed sets and distribution readouts; the headline certificate holds only where the synthetic cohort and the human target share the stated population frame.
+---
+<a id="paper-2608-04355"></a>
+#### [The Calibration Floor: Format Repair Can Masquerade as Self-Correction at Small-to-Mid Scale](https://arxiv.org/abs/2608.04355v1) · [PDF](https://arxiv.org/pdf/2608.04355v1)
+- **📅 Published**: 2026-08-05 (v1)
+- **👥 Authors**: Mingguang Chen; Bo Qu; Licheng Wang
+- **🏢 Affiliations**: DeepGrounding; AlphaAvatar
+- **🎯 Problem**: How much of measured self-correction is real content change rather than format repair?
+- **💡 Contribution**: Decomposes the always-revise accuracy shift into a content margin (both answers parseable) and format-recovery/loss margins across Qwen3.5 (0.8B-9B), Gemma-4-12B and two frontier APIs in 29 primary cells: on the 12 cells with meaningful unparseable-answer rates, format effects exceed content effects (Wilcoxon p=1.7e-3). Forcing already-generated reasoning through grammar-constrained decoding so every answer is parseable by construction closes a median 71% of the gap between the naive total effect and the content-margin estimate; replicating a cited confidence-gating protocol verbatim does not reproduce its reported gain and shows the same near-zero content margin. Instrument, code and derived results released.
 ---
 <a id="calibration"></a>
 ## Calibration, reliability and selective decisions
@@ -1517,7 +1596,7 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Does accepting confident judgments and escalating the rest actually pay off?
 - **💡 Contribution**: Tests accepting confident Jev judgments and escalating uncertain cases, with held-out validation of thresholds.
 ---
-### Related model / method · 17
+### Related model / method · 24
 
 <a id="paper-2611-30096"></a>
 #### [When "A or B" Is Less Likely than A: Coherent Probabilities for Vision Decision Models](https://arxiv.org/abs/2611.30096v1) · [PDF](https://arxiv.org/pdf/2611.30096v1)
@@ -1645,12 +1724,66 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: How should semantic query plans trade cost against accuracy?
 - **💡 Contribution**: Formalizes cost-accuracy tradeoffs for semantic query plans using decision confidence; evaluation is synthetic.
 ---
+<a id="paper-2610-07019"></a>
+#### [Calibrated Evidence Inference With a Small, Permissively Licensed Open Model](https://arxiv.org/abs/2610.07019v2) · [PDF](https://arxiv.org/pdf/2610.07019v2) · [Code](https://github.com/johann-e-li/fiorillo)
+- **📅 Published**: 2026-10-04 (v2)
+- **👥 Authors**: Johann Emmanuel Li
+- **🎯 Problem**: Can a small open model give a systematic reviewer calibrated answers about randomized trials?
+- **💡 Contribution**: Fine-tunes Qwen3-4B-Base with low-rank adapters and a classification head (softmax over three outcome classes) for evidence inference: given a trial article and a prompt naming an intervention, comparator and outcome, it returns a probability for each answer so a systematic reviewer can accept confident answers and hand-check the rest. The release passes its pre-registered Open Science Framework test - expected calibration error 0.017 on held-out data and log loss below zero-shot Gemma 4 31B-it on the same input - and ships license-clean (Apache 2.0, laptop-scale) with code, results files and paper sources; calibration is measured on data the model was not tuned on.
+---
+<a id="paper-2609-35039"></a>
+#### [Do Not Cut When Uncertain: Rejectable and Calibrated Decision Heads for VLA Policies in Robotic Harvesting](https://arxiv.org/abs/2609.35039v1) · [PDF](https://arxiv.org/pdf/2609.35039v1)
+- **📅 Published**: 2026-09-28 (v1)
+- **👥 Authors**: Heng Zhang
+- **🎯 Problem**: How should a frozen VLA policy gain the right to refuse before acting?
+- **💡 Contribution**: Argues that a vision-language-action policy's failure mode is determined not by backbone scale but by its output interface: in robotic harvesting under occlusion, identical pixels can mean a cuttable stem or no stem, and forced commitment produces high-confidence errors with irreversible consequences. Rejectable and Calibrated Decision Heads (RCDH) attach a typed, rejectable and calibrated output interface to a frozen VLA backbone without retraining - a decision schema with explicit rejection and ordered conditional decomposition, plus a calibration procedure for risk-aware abstention; replacing only the output head restores out-of-distribution usability under occlusion while preserving in-distribution performance, so the right to refuse, rather than a larger model, is the missing interface. Evidence verified against the versioned abstract only: the arXiv v1 PDF/HTML carries a companion paper's content (author-side source mixup).
+---
 <a id="paper-2609-33843"></a>
 #### [Laya as a Typed Probabilistic Assessor: An Independent Reproduction and a Preregistered Study of Calibration and Selective Escalation](https://arxiv.org/abs/2609.33843v1) · [PDF](https://arxiv.org/pdf/2609.33843v1)
 - **📅 Published**: 2026-09-27 (v1)
 - **👥 Authors**: Gowthamkumar Nandakishore
 - **🎯 Problem**: Does an independent, preregistered test confirm Laya's calibration and escalation behavior?
 - **💡 Contribution**: Independently evaluates a Laya checkpoint's calibration and selective escalation under a preregistered protocol.
+---
+<a id="paper-2609-13288"></a>
+#### [Hallucination Risk Evaluation Framework for Question-Answering in Video-Language Models](https://arxiv.org/abs/2609.13288v2) · [PDF](https://arxiv.org/pdf/2609.13288v2) · [Code](https://github.com/sydney-machine-learning/video-hallucination-diagnosis)
+- **📅 Published**: 2026-09-09 (v2)
+- **👥 Authors**: Guoxiang Ren; Rohitash Chandra
+- **🏢 Affiliations**: UNSW Sydney
+- **🎯 Problem**: Can fixed VLM answers be ranked more safely when the target domain differs from development data?
+- **💡 Contribution**: Black-box target-domain evaluation framework that improves the ranking of fixed video-language-model answers without updating the answering models: a typed response graph encodes cross-model agreement and cross-view variation, and two scores - a gradient-boosting score trained on development data and a logistic-regression score trained on a labelled target pilot grouped by video - are deployed only when video-level resampling shows a positive, stable improvement. On a held-out 963-question HERBench split the method reduces mean model-specific AURC by 16.64% (minimum gain 11.39%); on a 911-question Perception Test split the mean AURC reduction is 18.87%, with the target check retaining the original score for one VLM.
+---
+<a id="paper-2609-04445"></a>
+#### [Conformity Breaks Conformal Prediction](https://arxiv.org/abs/2609.04445v1) · [PDF](https://arxiv.org/pdf/2609.04445v1) · [Code](https://github.com/yibo-hu-lab/conformity-breaks-conformal)
+- **📅 Published**: 2026-09-03 (v1)
+- **👥 Authors**: Yibo Hu; Hanyu Su
+- **🏢 Affiliations**: Illinois Institute of Technology
+- **🎯 Problem**: Does a conformal certificate for LLM choices survive peer pressure?
+- **💡 Contribution**: Identifies score-mechanism shift: a conformal certificate calibrated on how an LLM scores answers alone becomes invalid when the same LLM sees peers that unanimously assert a wrong answer - the question is unchanged, but the model's score for the correct answer moves. Across open-weight models and multiple-choice QA tasks, coverage falls from a calibrated 90% to 74% under unanimous-wrong peers, silently breaking conformal prediction in multi-agent LLM systems; calibration measured on isolated answers does not certify decisions made under social context.
+---
+<a id="paper-2608-19558"></a>
+#### [Reliable Financial Named Entity Recognition Under Domain Shift: Confidence Estimation and Selective Prediction](https://arxiv.org/abs/2608.19558v2) · [PDF](https://arxiv.org/pdf/2608.19558v2)
+- **📅 Published**: 2026-08-20 (v2)
+- **👥 Authors**: Zihao Zheng; Baichuan Li; Junyi Yao; Jiayu Long
+- **🏢 Affiliations**: Washington University in St. Louis; Southern Methodist University
+- **🎯 Problem**: Which confidence signals and abstention thresholds survive financial domain shift?
+- **💡 Contribution**: Stress-tests confidence estimation and selective prediction for financial named entity recognition across SEC filings, financial news and general-topic social media, with a BERT tagger and LoRA-tuned Qwen2.5-0.5B/1.5B, five inference-time confidence signals, three training seeds and bootstrap intervals. Confidence rankings themselves change under shift: whole-output probability is the strongest in-domain error detector but deteriorates out of domain, while entity-span probability and self-consistency are more robust; abstention cuts sentence error from 34.3% to below 2% on the highest-confidence 40% of in-domain inputs and remains useful on financial news but recovers no usefully large clean subset under the extreme social-media shift, motivating upstream shift detection before prediction-level confidence gating.
+---
+<a id="paper-2607-20492"></a>
+#### [PhantomFill: When the Form Demands an Answer, Language Models Invent One](https://arxiv.org/abs/2607.20492v2) · [PDF](https://arxiv.org/pdf/2607.20492v2)
+- **📅 Published**: 2026-06-11 (v2)
+- **👥 Authors**: Rana Muhammad Usman
+- **🏢 Affiliations**: Independent Researcher
+- **🎯 Problem**: What does a required answer field do to a model that cannot say 'insufficient evidence'?
+- **💡 Contribution**: PhantomFill shows the form itself causes hallucination: on unanswerable inputs, free text admits missing data 98% of the time (GPT-5.5) but a required JSON sentiment field is fabricated 40 times out of 40, and required fields drive fabrication to 100% in ten of thirteen models. An explicit 'insufficient evidence' escape rescues only the frontier - all nine open-weight models ignore it - and under grammar-constrained decoding, where the escape token is guaranteed reachable by the sampler, five open models spend it zero times in 203 trials on the fields that carry the fabrication. Released as a benchmark with deterministic scoring (Coerced Fabrication Rate, Escape Utilization Rate); the tested fix is one line of schema.
+---
+<a id="paper-2511-13699"></a>
+#### [Efficient Calibration for Decision Making](https://arxiv.org/abs/2511.13699v1) · [PDF](https://arxiv.org/pdf/2511.13699v1)
+- **📅 Published**: 2025-11-17 (v1)
+- **👥 Authors**: Parikshit Gopalan; Konstantinos Stavropoulos; Kunal Talwar; Pranay Tankala
+- **🏢 Affiliations**: Apple; UT Austin; Harvard University
+- **🎯 Problem**: When is a calibration measure actually usable for decision making?
+- **💡 Contribution**: Builds tractable decision-theoretic calibration measures: calibration decision loss (CDL) measures the maximal improvement any post-processing can achieve over any proper loss, but is intractable to even weakly approximate offline with black-box access, so the authors restrict post-processings to a structured family K and develop a comprehensive theory of when CDL_K is information-theoretically and computationally tractable, proving upper and lower bounds for natural families. The framework yields rigorous guarantees for some widely used recalibration procedures in machine learning.
 ---
 <a id="agents"></a>
 ## Search, memory, tools and agent decisions
@@ -1659,8 +1792,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 50
+### Direct Jev · 51
 
+<a id="paper-2611-37204"></a>
+#### [Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models](https://arxiv.org/abs/2611.37204v1) · [PDF](https://arxiv.org/pdf/2611.37204v1)
+- **📅 Published**: 2026-11-27 (v1)
+- **👥 Authors**: Riccardo Terrenzi
+- **🏢 Affiliations**: University of Southern Denmark
+- **🎯 Problem**: Who should read the hundreds of candidate relations an LLM agent meets in a knowledge graph?
+- **💡 Contribution**: Delegates the per-entity reading choices in agentic knowledge-graph QA to a decision model: an LLM navigator plans the search through four tools and sees only compact summaries, while the decision model behind the tools answers which relation fits or whether a row meets a condition. On four Freebase benchmarks the agent performs comparably to Search-on-Graph, the strongest training-free agent, while its LLM reads 4 to 6 times fewer tokens; swapping the navigator for Jev-1.14 (served through OpenRouter) and five LLMs from 2B to 763B parameters probes the design across model scales.
+---
 <a id="paper-2611-33368"></a>
 #### [Searching Ultra-Long Videos with Decision Models](https://arxiv.org/abs/2611.33368v1) · [PDF](https://arxiv.org/pdf/2611.33368v1) · [Code](https://github.com/CeeZh/DeLoVi)
 - **📅 Published**: 2026-11-24 (v1)
@@ -2060,8 +2201,24 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Can a System One layer coordinate an agent's memory operations efficiently?
 - **💡 Contribution**: Introduces a System-One-controlled memory architecture to coordinate efficient agent memory operations.
 ---
-### Related model / method · 24
+### Related model / method · 29
 
+<a id="paper-2611-35786"></a>
+#### [GUI-JEV: Grounded Action Selection for Fast GUI Automation](https://arxiv.org/abs/2611.35786v1) · [PDF](https://arxiv.org/pdf/2611.35786v1) · [Code](https://github.com/XD111ds/GUI-JEV-REPO)
+- **📅 Published**: 2026-11-26 (v1)
+- **👥 Authors**: Shuai Dong; Ziyue Wang; Ji Zhao et al. (18 authors)
+- **🏢 Affiliations**: Fudan University; Shanghai Innovation Institute; JD.com; Peking University; Shanghai Artificial Intelligence Laboratory +7 more
+- **🎯 Problem**: Can GUI automation decide grounded actions in one pass without reasoning traces?
+- **💡 Contribution**: GUI-JEV turns the fixed operation types and structured parameters of type-free GUI execution into single-pass grounded control: specialized heads predict action types and finite parameters, four action slots plus a length head produce an ordered action block in one multimodal backbone pass (35B total, 3B active), grounded by a shared visual pointer with within-patch offset refinement, trained through a replay-verified type-free data flywheel. It leads ScreenSpot-v2 and ScreenSpot-Pro at 97.72 and 79.95, and on the released OSWorld-JEV benchmark reaches 48.84 at 1.65 s per step, exceeding Qwen-CUA by 5.44 points while non-Jev baselines are allowed explicit TYPE.
+---
+<a id="paper-2611-35688"></a>
+#### [MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory](https://arxiv.org/abs/2611.35688v1) · [PDF](https://arxiv.org/pdf/2611.35688v1)
+- **📅 Published**: 2026-11-26 (v1)
+- **👥 Authors**: Jangho Park; Beomsu Kim; Gihyun Kwon; Jong Chul Ye
+- **🏢 Affiliations**: KAIST AI; Amazon
+- **🎯 Problem**: How should a decision model remember growing visual history at bounded cost?
+- **💡 Contribution**: MemJev is a high-level memory system for history-dependent embodied tasks: built on Vev, an open-source vision-language variant of Jev, it is trained to keep the visual history in a fixed-size recurrent state and scores candidate subgoals and objects in a single forward pass; once the decision is made, a pretrained action policy executes it from the current observation. Hosted Jev is not evaluated - the open decision-making VLM returns a probability for each option given context images, text, a question and an option set.
+---
 <a id="paper-2611-28796"></a>
 #### [NavDecision: Parallel Multi-Step Action Prediction with Persistent Self-Referential Learning for Vision-and-Language Navigation](https://arxiv.org/abs/2611.28796v1) · [PDF](https://arxiv.org/pdf/2611.28796v1)
 - **📅 Published**: 2026-11-21 (v1)
@@ -2196,6 +2353,14 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Can recurring tool-agent routing decisions be served by a one-pass calibrated typed readout instead of an LLM?
 - **💡 Contribution**: A routing layer that folds tool-agent execution logs into a loop-collapsed action graph and asks one typed question per hop: which declared option, plus stop, comes next. A local Laya 0.3.21 reads a calibrated distribution in 10-19.5 ms versus 2.2 s per LLM hop, matching the logged next hop on 32.2% of 3,875 held-out decisions against a leave-one-out ceiling of 25.6-44.9%; its most confident 15% holds 91.9% accuracy. Hosted Jev is not used; labels are convention-derived weak labels and 7.9% of targets fall outside the declared option space.
 ---
+<a id="paper-2610-20107"></a>
+#### [Why Generate a Click? Plug-in Decision Heads for Web Agents](https://arxiv.org/abs/2610.20107v1) · [PDF](https://arxiv.org/pdf/2610.20107v1)
+- **📅 Published**: 2026-10-14 (v1)
+- **👥 Authors**: Chengguang Gan; Yunhao Liang; Hanjun Wei et al. (6 authors)
+- **🏢 Affiliations**: Independent Researcher; University of Chinese Academy of Sciences; Pusan National University; Monash University; Shenzhen University of Advanced Technology
+- **🎯 Problem**: Why generate click text when the choice can be read from hidden states?
+- **💡 Contribution**: Reads web agents' choices directly from the hidden states a frozen generator computes while it reads the goal and the screenshot: plug-in decision heads predict the action type, pool the visual tokens inside each numbered box to pick the target, and point at a listed text option or a WRITE slot that leaves the writing of new text to the generator; a confidence cascade executes the heads' action when they are sure and otherwise lets the generator decode from the KV cache of the same forward pass. With Qwen3-VL 4B and 8B generators trained on 213k web steps, a strict threshold keeps the cascade within 0.3 points below to 1.4 points above the generator on seven offline test sets while the heads decide 12 to 64% of the steps, and a looser threshold lifts WebArena task success at half the cost.
+---
 <a id="paper-2610-16967"></a>
 #### [Proactive Physical AI through Continuous Observation and Timely Intervention](https://arxiv.org/abs/2610.16967v1) · [PDF](https://arxiv.org/pdf/2610.16967v1)
 - **📅 Published**: 2026-10-12 (v1)
@@ -2251,6 +2416,21 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Can a memory system separate fast judgments over raw records from slower deliberation?
 - **💡 Contribution**: Separates fast memory judgments over raw records from slower deliberative memory processing.
 ---
+<a id="paper-2609-17977"></a>
+#### [When to Call an LLM: A Confidence-Gated Hybrid for Cost-Effective Emotion Recognition in Conversational AI](https://arxiv.org/abs/2609.17977v1) · [PDF](https://arxiv.org/pdf/2609.17977v1)
+- **📅 Published**: 2026-09-16 (v1)
+- **👥 Authors**: Sai Babu Udayagiri; Arjun Chouhan; Ravisekhar Kanagala; Trishala Pavagada
+- **🎯 Problem**: When should a production emotion-recognition pipeline escalate from a cheap model to an LLM?
+- **💡 Contribution**: Systems-level comparison of three deployment options for dialogue-contextual emotion recognition in contact-center-as-a-service platforms: a low-cost stacked ensemble, prompted LLMs (GPT-4o-mini zero-shot, few-shot, chain-of-thought) and a confidence-gated hybrid that escalates only the ensemble's least-confident predictions to the LLM, modeled on production IVA-to-human-agent escalation policies. On IEMOCAP the ensemble significantly outperforms every LLM configuration (0.595 vs 0.460-0.536 weighted F1, p<0.0001) at a fraction of the cost; the confidence gate decides when escalation pays, making trained cheap models the first baseline for escalation designs rather than the LLM.
+---
+<a id="paper-2606-30531"></a>
+#### [Entity Binding Failures in Tool-Augmented Agents](https://arxiv.org/abs/2606.30531v1) · [PDF](https://arxiv.org/pdf/2606.30531v1) · [Code](https://github.com/R-Suresh/EntityBindingFailures)
+- **📅 Published**: 2026-06-29 (v1)
+- **👥 Authors**: Rahul Suresh Babu; Shashank Indukuri
+- **🏢 Affiliations**: Independent Researcher
+- **🎯 Problem**: What breaks when a tool agent picks the right tool but acts on the wrong entity?
+- **💡 Contribution**: Formalizes entity binding failures - contacting the wrong Alex, attaching the wrong document, replying in the wrong thread despite the correct tool call - as a reliability and safety problem separate from tool correctness, with a taxonomy of wrong-entity failures in enterprise workflows. A controlled diagnostic across 60 tasks, five model backends and six tool-use methods: all methods achieve 0.0% wrong-tool error yet action-oriented baselines still produce wrong-entity actions in 24.0-26.0% of runs; entity-aware mechanisms including entity-resolution preconditions, confidence-gated binding, clarification under ambiguity and provenance tracking eliminate wrong-entity actions but reduce direct task completion by deferring under ambiguity.
+---
 <a id="security"></a>
 ## Security, robustness and decision bias
 
@@ -2258,8 +2438,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 55
+### Direct Jev · 56
 
+<a id="paper-2611-35673"></a>
+#### [Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass](https://arxiv.org/abs/2611.35673v1) · [PDF](https://arxiv.org/pdf/2611.35673v1)
+- **📅 Published**: 2026-11-26 (v1)
+- **👥 Authors**: Jeremias Ferrao; Abhinav Rajeev Kumar
+- **🏢 Affiliations**: Safe AI Netherlands; Independent
+- **🎯 Problem**: Can a small single-pass monitor restrain a frontier agent without paying reasoning latency?
+- **💡 Contribution**: Gleipnir distills a frontier teacher's monitor decision into small open-weight models that score an agent trajectory in a single forward pass, with a serving stack tuned for this workload; code, teacher probabilities, weights and the serving image are released under MIT through a project page. Across six held-out AI-control benchmarks Gleipnir 27B matches the strongest reasoning monitor (0.951 against 0.942 mean pAUROC@20) at a fraction of the latency; its comparison tables evaluate commercial decision monitors including hosted Jev 1.13 and Jev 1.14, Perplexity pplx-decider, Microsoft-Decision-1, Nace Drex Max and Gemini Decision 1.
+---
 <a id="paper-2611-27679"></a>
 #### [Too Fast to Doubt? Skipping Reasoning Leaves Jev-like Models Vulnerable](https://arxiv.org/abs/2611.27679v1) · [PDF](https://arxiv.org/pdf/2611.27679v1) · [Code](https://github.com/Kisekis/jev-ipi)
 - **📅 Published**: 2026-11-20 (v1)
@@ -2695,7 +2883,7 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Does an AI shopping agent judge sponsored listings differently depending on who delegated the search?
 - **💡 Contribution**: A marketing study of role-induced bias in AI shopping agents: does an agent's evaluation of sponsored listings depend on who delegates the search? In Study 1, across six LLMs and six decision models, consumer-delegated agents penalize sponsored listings, whereas naming a booking platform as the principal significantly attenuates that sponsorship penalty without any instruction to favour advertisers. The 2x2 experiment is then replicated on five more LLMs and five more decision models - commercial API models including hosted Jev 1.14 (queried through OpenRouter's System-One Decisions API), Liquid D1-Ultra, Mercury Decide and Microsoft Decision 1, plus open-weight StartLux 27B - and both hypotheses replicate in all ten. In LLMs the bias works through reduced pre-choice skepticism. Study 2 finds that attributing the paid placement to the platform amplifies the bias and stricter disclosure wording fails to eliminate it. Study 3 shows prompt-level mitigation removes platform leniency but can over-correct the penalty, whereas consumer-aligned fine-tuning eliminates the bias while better preserving baseline preferences.
 ---
-### Related model / method · 16
+### Related model / method · 20
 
 <a id="paper-2611-31347"></a>
 #### [Antares-Smaug: Adversarial Names, Tokens and Attack Rewrites: Sanitisers Miss Unseen Generalisations](https://arxiv.org/abs/2611.31347v1) · [PDF](https://arxiv.org/pdf/2611.31347v1)
@@ -2704,6 +2892,14 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🏢 Affiliations**: Intel Corporation
 - **🎯 Problem**: Can sanitizers built from known prompt attacks survive attack families they never saw?
 - **💡 Contribution**: Software may act unseen on a one-pass decision model's answer, so prompt-style attacks matter as much as they do for LLMs. This Intel black-box catalogue attacks six Laya models (an open decision model family) with 81 programmatic edits of 566 synthetic items - injected sentences, label leaks, edited descriptions, decoy options, invisible and look-alike characters, floods - reporting the share of correctly answered items hijacked or lost with bootstrap intervals. Attack wordings no defence was built from win the attacker's option on 59% of items for released Laya and 36% for a fine-tune trained on 109 written injections: a sentence naming an option steers the released model even when negated (32%) while an imperative naming no option does not (5%), and option descriptions barely matter (2%). Sanitisers miss unseen generalisations, so defences need to be evaluated against held-out attack families. Jev itself is not attacked; the target is the open Laya family.
+---
+<a id="paper-2611-37999"></a>
+#### [Option Order and Labels in Jev-Style Visual Decisions: What Training-Free Debiasing Transfers from Text to Vision](https://arxiv.org/abs/2611.37999v1) · [PDF](https://arxiv.org/pdf/2611.37999v1)
+- **📅 Published**: 2026-11-21 (v1)
+- **👥 Authors**: Youzhi Zhang
+- **🏢 Affiliations**: Hong Kong Institute of Science & Innovation, Chinese Academy of Sciences
+- **🎯 Problem**: Do the training-free order and label debiasing fixes from text decisions transfer to vision?
+- **💡 Contribution**: Asks whether the two standard training-free debiasing corrections for Jev-style decisions on text - averaging over cyclic rotations of the option list (L0) and dividing out a label prior - transfer to vision. Seven VLMs from four families (a four-model Qwen grid plus LLaVA-OneVision, LLaVA-NeXT, Idefics3) read Jev-style single-prefill choices over eight datasets: reversing the option list changes 3.5-36% of answers on the non-MMMU sets and 30-45% on MMMU; in the Qwen grid L0 cuts the flip by 1.1-6.6x and improves the point estimate in most cells, but it is not universally safe (on EuroSAT 4B the point estimate worsens) and debiasing transfers only when the bias is identifiable. Continuation of the same group's catalogued vision-text order-bias study; hosted Jev not called.
 ---
 <a id="paper-2611-28535"></a>
 #### [Where the Image Sits: Vision-Text Order Bias in Jev](https://arxiv.org/abs/2611.28535v1) · [PDF](https://arxiv.org/pdf/2611.28535v1)
@@ -2817,6 +3013,14 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Where do label-versus-definition biases in open decision models come from?
 - **💡 Contribution**: Isolates label-versus-definition bias in open decision models through controlled prompt-rendering changes.
 ---
+<a id="paper-2609-33992"></a>
+#### [GateDrain: Availability Attacks and Admission-Side Defense for Confidence-Gated Edge-Cloud Inference](https://arxiv.org/abs/2609.33992v1) · [PDF](https://arxiv.org/pdf/2609.33992v1)
+- **📅 Published**: 2026-09-27 (v1)
+- **👥 Authors**: Zonghua Gu; Julian Singh-Smith; Junlin Liao; Di Liu
+- **🏢 Affiliations**: Hofstra University; Norwegian University of Science and Technology
+- **🎯 Problem**: Can lowering calibrated confidence drain a shared cloud queue behind a routing gate?
+- **💡 Contribution**: GateDrain turns the confidence gate of edge-cloud routing into an availability attack surface: bounded perturbations lower calibrated confidence and redirect locally answerable requests into a shared cloud queue without increasing the application request rate; because escalated requests share a cloud service, the added per-request demand can move a near-capacity deployment across a queueing knee and disproportionately degrade benign tail latency. The paper evaluates white-box, transfer, decision-only, universal and multi-gate attacks and proposes admission-side budgets as the defense.
+---
 <a id="paper-2609-33671"></a>
 #### [COGNIT-Guard: Calibrated Standalone Direct-Decision Guardrails with Heterogeneous CPU-NPU Confidence Cascading under Explicit Latency and False-Positive Constraints](https://arxiv.org/abs/2609.33671v1) · [PDF](https://arxiv.org/pdf/2609.33671v1) · [Code](https://github.com/moyuan10086/cascaded-guardrail-npu)
 - **📅 Published**: 2026-09-27 (v1)
@@ -2825,6 +3029,22 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: When should a pre-ingestion safety guardrail decide directly instead of generating?
 - **💡 Contribution**: Decides when a safety gateway should generate tokens and when it should directly output a calibrated decision: COGNIT-Guard couples a validation-calibrated CPU fast gatekeeper with confidence-gated escalation to an NPU-resident 322M bidirectional direct-decision model (Laya-322M) under an asymmetric false-positive penalty, jointly handling probability calibration, dual-use false-positive control and heterogeneous CPU-NPU routing under explicit latency SLOs for pre-ingestion screening before the target LLM's prefill; on the clean unseen DUCS-Bench split (N=607) it reaches 98.85% accuracy with benign FPR 0.42%, 1.12% ECE and 0.0104 Brier; on Huawei Ascend 910C, pure NPU inference runs at 21.77 ms mean latency (45.90 QPS) and the live serial CPU-NPU cascade at 41.63 ms with 99.23% accuracy and 0.00% FPR.
 ---
+<a id="paper-2608-08254"></a>
+#### [Your Prompt Is Not the Only Prompt: How Much Do LLMs Weight Structured-Output Schema Descriptions?](https://arxiv.org/abs/2608.08254v1) · [PDF](https://arxiv.org/pdf/2608.08254v1) · [Code](https://github.com/alina-lin-phd/prompt-placement-eval)
+- **📅 Published**: 2026-08-08 (v1)
+- **👥 Authors**: Sin-Ying Lin
+- **🏢 Affiliations**: Independent Researcher
+- **🎯 Problem**: Where should classification-label definitions live: prompt, user message, or schema description?
+- **💡 Contribution**: Tests whether classification-label definitions belong in the system prompt, user prompt or JSON-schema description, using a single-field classification task with nonce labels across ten model configurations from two vendors. Schema placement underperforms system prompts by 11-13 percentage points for two flagship models without reasoning, yet schemas are not inert metadata: when prompts and schemas conflicted, incorrect schema instructions caused accuracy drops of 5-45 points (Claude Haiku 4.5 falls from 52.5% to 7%; GPT-5.5 from 100% to 73%), and adding a required intermediate reasoning field before the label improved schema-only accuracy by 15-24 points where headroom existed. Treat prompts and schemas as one instruction surface; schema design may be the stronger lever.
+---
+<a id="paper-2608-06571"></a>
+#### [Vision-Language Model Confidence Is Not a Property of the Answer](https://arxiv.org/abs/2608.06571v2) · [PDF](https://arxiv.org/pdf/2608.06571v2) · [Code](https://github.com/Ledengary/vlm-confidence-attacks)
+- **📅 Published**: 2026-08-06 (v2)
+- **👥 Authors**: Reza Khanmohammadi; Erfan Miahi; Ivan Brugere et al. (7 authors)
+- **🏢 Affiliations**: Michigan State University; Independent AI Researcher; JPMorgan AI Research; Henry Ford Health
+- **🎯 Problem**: Can an attacker corrupt a confidence gate without changing the answer?
+- **💡 Contribution**: Shows the confidence signal behind a deferral gate is its own attack surface: a white-box adversary perturbing only the input image (L-infinity 8/255) while keeping the model's answer byte-identical can invert the confidence ranking, and most of the inversion persists even when the whole next-token distribution is held near the clean one - confidence is a separate readout, not a property of the answer. Across four vision-language models and three VQA benchmarks the attack drives model-internal readouts below chance in 83 of 84 readout-by-cell profiles; probes on frozen hidden states and separate confidence models fall into the same regime, and an attacked gate can leave the system worse off than using no gate at all.
+---
 <a id="applications"></a>
 ## Domain applications and deployment efficiency
 
@@ -2832,8 +3052,24 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 75
+### Direct Jev · 77
 
+<a id="paper-2611-35810"></a>
+#### [Detecting Churn Intent in Customer Chatbots: Typed Decision Models Compared with Language Models and Trained Classifiers](https://arxiv.org/abs/2611.35810v1) · [PDF](https://arxiv.org/pdf/2611.35810v1)
+- **📅 Published**: 2026-11-26 (v1)
+- **👥 Authors**: Christoph Weisser; Fabian Lukassen
+- **🏢 Affiliations**: Hochschule Bielefeld (HSBI) - University of Applied Sciences and Arts; Georg-August-Universität Göttingen
+- **🎯 Problem**: Which system should a chatbot trust to detect churn intent and decide when to escalate to staff?
+- **💡 Contribution**: Compares typed decision models - Jev 1.14 through the TypeSafe API, Microsoft-Decision-1.1, GPT-6 Luna Decisions, Perplexity Decider V1.3, Liquid d1.2-ultra, Nace Drex Max and more - against prompted language models and a fine-tuned DeBERTa classifier on churn-intent detection over the Swisscom chatbot corpus, scoring accuracy, calibration and cost under a guaranteed-error escalation policy. With labelled data a fine-tuned DeBERTa is the most accurate system; at a guaranteed error rate of 5%, Jev could decide 53% of the intent queries automatically. The served version is recorded with every prediction. Data, code, prompts and all predictions released.
+---
+<a id="paper-2611-35121"></a>
+#### [Decision Models as Rerankers: Matching Commercial Rerank APIs at a Fraction of the Cost](https://arxiv.org/abs/2611.35121v1) · [PDF](https://arxiv.org/pdf/2611.35121v1)
+- **📅 Published**: 2026-11-25 (v1)
+- **👥 Authors**: Jakob Gruber
+- **🏢 Affiliations**: Swietelsky AG
+- **🎯 Problem**: Can decision models match commercial rerank APIs at a fraction of the cost?
+- **💡 Contribution**: Uses decision models as rerankers through two interface variants - one yes/no question per passage, or one multiple-choice question per query with the candidates as options - across 22 setups built on 19 decision models from 12 vendors against nine dedicated rerankers on 35 test sets from four benchmarks. The best decision models, Perplexity Decider v1.2 and v1.3, score as well as the best commercial rerankers tested at 20 to 45% of their cost, averaging nDCG@10 0.540 over six test-set families (equal to Voyage Rerank 3 and Cohere Rerank 4 Pro); decision models lead on reasoning-heavy queries (17 of 22 setups above the best dedicated reranker) while dedicated rerankers keep a 0.02 nDCG@10 lead on BEIR.
+---
 <a id="paper-2611-31421"></a>
 #### [Decision Models for Definition-Driven GitHub Actions Workflow Smell Detection](https://arxiv.org/abs/2611.31421v1) · [PDF](https://arxiv.org/pdf/2611.31421v1)
 - **📅 Published**: 2026-11-23 (v1)
@@ -3433,7 +3669,7 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Can a low-latency decision model replace LLMs in edge service orchestration?
 - **💡 Contribution**: Integrates Jev into edge service orchestration and measures verified requests, admission behavior and execution outcomes.
 ---
-### Related model / method · 60
+### Related model / method · 61
 
 <a id="paper-2611-34576"></a>
 #### [Procedure Inference as Memory: Learning Recruiter Decision Procedures from OKF-Structured Episodes in Multi-Session Hiring Assistants](https://arxiv.org/abs/2611.34576v1) · [PDF](https://arxiv.org/pdf/2611.34576v1)
@@ -3873,6 +4109,14 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🏢 Affiliations**: School of Electrical, Mechanical and Biomedical Engineering, University of Technology Sydney
 - **🎯 Problem**: What does it take to put semantic decision engines inside timed network control loops?
 - **💡 Contribution**: Synthesizes requirements for admitting semantic decision engines into deadline-sensitive network control loops.
+---
+<a id="paper-2610-06985"></a>
+#### [CrystalJev: calibrated foundation-model probabilities decide what to compute next in materials discovery](https://arxiv.org/abs/2610.06985v2) · [PDF](https://arxiv.org/pdf/2610.06985v2)
+- **📅 Published**: 2026-10-04 (v2)
+- **👥 Authors**: Peng Kang; Yaxuan Sun; Zhen Li et al. (6 authors)
+- **🏢 Affiliations**: Beihang University; Tianmushan Laboratory
+- **🎯 Problem**: When should materials screening escalate a candidate to expensive relaxation or DFT?
+- **💡 Contribution**: CrystalJev reads one forward pass of a frozen atomistic potential on the unrelaxed structure and returns calibrated probabilities, conformal guarantees and a rule for escalating candidates to relaxation or density-functional theory - replacing threshold-on-energy screening, whose output states neither how likely a candidate is to be stable nor whether more computation would change the decision. Across 65 Matbench Discovery models, threshold calls hide cost assumptions, and ordering slower computation by its value for the decision rather than by model size yields better frontier curves; the name and interface follow the System One decision-model pattern, with the TypeSafe Jev blog post cited as the interface's origin.
 ---
 <a id="paper-2610-02638"></a>
 #### [Batched Speech Decisions Without Decoding: Single-Token Supervision Lets a Frozen LLM Hear Beyond the Transcript](https://arxiv.org/abs/2610.02638v1) · [PDF](https://arxiv.org/pdf/2610.02638v1) · [Code](https://github.com/adventists-ai/duplexjev)

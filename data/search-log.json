@@ -2205,6 +2205,102 @@
       "round": 25,
       "query": "(37 catalogue categories) AND submittedDate:[202611230000 TO 202611292359] API-side listing net - day-x-category slices (259 slices, uncapped, no truncation; fetched direct via http.client with Accept-Encoding: identity after large single responses hit repeated SSL EOF), 2669 records (11-23: 936, 11-24: 971, 11-25: 762; 11-26..11-29 zero records - Sunday, nothing announced), title/author grep for fused Jev compounds and standing-token variants - 24 hits: 22 catalogued plus the two known surname false positives (2611.32823 Spasojevic, 2611.34825 Gjorgjevikj) re-sighted in-window; 0 new candidates",
       "count": 2669
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 26,
+      "query": "all:\"language model\" AND submittedDate:[202611250000 TO 202612012359] (close-run sanity probe at 2026-12-01T01:55 UTC; index had MOVED to 11-27 - the Sunday-20:00-ET batch landed late, after the 11-30 first pass)",
+      "count": 482
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 26,
+      "query": "fresh window, four standing queries plus six token variants AND submittedDate:[202611250000 TO 202612012359] (17 unique records: 11-25: 3, 11-26: 9, 11-27: 5, nothing after 11-27; 2 catalogued same-window re-checks 2611.34576/2611.34627, 15 outside catalogue+ledger)",
+      "count": 17
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 26,
+      "query": "all:\"Jev\" AND submittedDate:[202609150000 TO 202612012359] (uncapped whole-window re-run; 275 -> 280 with the late batch)",
+      "count": 280
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 26,
+      "query": "all:\"System One\" AND submittedDate:[202609150000 TO 202612012359] (uncapped whole-window re-run; 130 -> 131)",
+      "count": 131
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 26,
+      "query": "all:\"typed decision\" AND submittedDate:[202609150000 TO 202612012359] (uncapped whole-window re-run; 91 -> 92)",
+      "count": 92
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 26,
+      "query": "all:\"decision model\" AND submittedDate:[202609150000 TO 202612012359] (uncapped whole-window re-run; 315 -> 326)",
+      "count": 326
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 26,
+      "query": "all:\"decision models\" AND submittedDate:[202609150000 TO 202612012359] (uncapped whole-window re-run; 316 -> 327)",
+      "count": 327
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 26,
+      "query": "all:\"System 1\" AND submittedDate:[202609150000 TO 202612012359] (uncapped whole-window re-run; 73 -> 75)",
+      "count": 75
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 26,
+      "query": "all:\"System-One\" AND submittedDate:[202609150000 TO 202612012359] (uncapped whole-window re-run; unchanged 130 -> 131)",
+      "count": 131
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 26,
+      "query": "all:MedJev AND submittedDate:[202609150000 TO 202612012359] (whole-window re-run; unchanged)",
+      "count": 2
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 26,
+      "query": "all:JevBench AND submittedDate:[202609150000 TO 202612012359] (whole-window re-run; unchanged)",
+      "count": 10
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 26,
+      "query": "all:\"decision encoder\" AND submittedDate:[202609150000 TO 202612012359] (whole-window re-run; unchanged)",
+      "count": 8
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 26,
+      "query": "NEW VARIANT all:\"decision head\" + all:\"decision heads\" (adopted 2026-11-30 after the Eurekaleo/awesome-jev-survey diff exposed 2609.35039, whose phrasing no standing query matched); uncapped whole-window run 16 unique records: 13 catalogued, 3 outside (2610.20107, 2610.14835, 2609.35039 - all screened this round); fresh-window run 0 records",
+      "count": 16
+    },
+    {
+      "engine": "web-diff",
+      "round": 26,
+      "query": "external awesome-list diff against five lists (Promethe-us/awesome-jev, andyrewlee/awesome-system-one, AnotiaWang/awesome-decision-models, Sarim-MBZUAI/awesome-jev-security + NEW Eurekaleo/awesome-jev-survey surfaced by the social pass): four standing lists 150 unique ids (10 pre-window ledger-outside ids keep their established disposition; 2610.07766 excluded after v6 text inspection); Eurekaleo 175 ids, 106 catalogued, in-window outside 18 -> 16 included, 2 excluded (2604.25359 structured-output benchmark; 2608.20630 withdrawn v1)",
+      "count": 18
+    },
+    {
+      "engine": "arxiv-listing-net",
+      "round": 26,
+      "query": "(cat:cs.AI OR ... 37 catalogue categories) AND submittedDate:[202611250000 TO 202612012359] API-side listing net - fresh re-fetch with NO seeded slices (the round-26 first-pass seed for 11-25 had missed late-indexed records: fresh re-fetch grew the 11-25 pool 762 -> 920, recovering 2611.35121), 2,609 records (11-25: 920, 11-26: 759, 11-27: 782, 11-28: 148, 11-29..12-01: 0; one slice failed after repeated 429s: 20261201 physics.chem-ph), title/author grep - 15 hits: 2 catalogued (11-25), 10 same batch candidates already captured by the API sweep, 3 surname false positives (2611.34825 Gjorgjevikj re-sight; NEW 2611.36039 Spasojevic 'Clinical Reports Are Not Image Captions' and 2611.36630 Djidjev 'LoRU: Uncertainty Is Relative in LLM Hallucination Detection', both abstract-verified topical non-matches, log-only per the round-23 protocol)",
+      "count": 2609
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 26,
+      "query": "closing re-run of the ten standing+variant queries at 02:43-02:58 UTC (fresh cache .cache/round26_close2, uncapped): fresh counts identical to the 01:55 pass; whole-window counts moved again (Jev 280 -> 281, System One 131 -> 133, typed decision 92, decision model 326 -> 327, System 1 75 -> 76, decision models 327 -> 328, pool 556 -> 559) - 3 records outside catalogue+ledger: 2611.37999 (ADDED related; first submitted 11-21, indexed only at the close re-run - a straggler), 2611.38236 and 2611.38234 (adjacent-word 'System One' artefacts, excluded with verbatim triggers)",
+      "count": 559
     }
   ],
   "web_discovery_queries": [
@@ -3181,10 +3277,10 @@
       "purpose": "Early Jev corpus and four foundational methods"
     }
   ],
-  "unique_candidates": 670,
+  "unique_candidates": 710,
   "outcomes": {
-    "included": 481,
-    "excluded": 187,
+    "included": 512,
+    "excluded": 196,
     "pending": 2
   },
   "limitations": [
@@ -3195,7 +3291,7 @@
     "Broad discovery ends on 2026-10-16. Later targeted additions are logged separately and do not imply a fresh search or re-verification of the entire corpus.",
     "2026-10-27 round: Zhihu and Weibo returned no usable public search results (403 or ignored site filters); WeChat coverage relied on the Sogou public index."
   ],
-  "updated_on": "2026-11-29",
+  "updated_on": "2026-12-01",
   "targeted_additions": [
     {
       "reviewed_on": "2026-10-17",
