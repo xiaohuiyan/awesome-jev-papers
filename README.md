@@ -4202,7 +4202,7 @@ Earlier work on calibration, rejection, cascades, and generalist classification.
 | --- | --- |
 | Download and cite | [JSON](data/papers.json) · [BibTeX](references.bib) |
 | Check inclusion evidence | [Evidence ledger](docs/EVIDENCE.md) · [Selection rules](docs/METHODOLOGY.md) |
-| Understand search coverage | [Search log](docs/SEARCH_LOG.md) · [X and CN-platform search (11-29)](docs/SOCIAL_SEARCH_2026-11-29.md) · [arXiv search (11-29 re-sweep)](docs/ARXIV_SEARCH_2026-11-29.md) |
+| Understand search coverage | [Search log](docs/SEARCH_LOG.md) · [X and CN-platform search (12-01)](docs/SOCIAL_SEARCH_2026-12-01.md) · [arXiv search (12-01)](docs/ARXIV_SEARCH_2026-12-01.md) |
 | Inspect screening | [Screening ledger](data/screening.json) · [Pending](docs/PENDING.md) |
 | Contribute | [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) |
 
