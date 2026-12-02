@@ -12,9 +12,9 @@
 
 | 收录论文 | Jev 直接相关 | 同类模型与方法 | 基础背景 | 含已核实代码 |
 | ---: | ---: | ---: | ---: | ---: |
-| **512** | 288 | 220 | 4 | 178 |
+| **533** | 296 | 233 | 4 | 187 |
 
-更新于 **2026-12-01** · 主要收录窗口 **2025-10-16—2026-11-27**（首次提交日期）
+更新于 **2026-12-02** · 主要收录窗口 **2025-10-16—2026-11-30**（首次提交日期）
 
 [十篇入门](#recommended-reading) · [按问题选文](#category-index) · [基础背景](#foundations) · [数据与维护](#reuse-and-updates)
 
@@ -50,12 +50,12 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 
 | 你想了解什么？ | 主题 | 直接 / 相关 | 合计 |
 | --- | --- | ---: | ---: |
-| 怎样训练一个专门做选择的模型？ | [模型架构与训练方法](#architecture) | 26 / 63 | 89 |
-| 快决策在哪些任务上够用？ | [基准测试与比较评估](#evaluation) | 59 / 23 | 82 |
-| 模型说有把握，真的可靠吗？ | [概率校准、可靠性与选择性决策](#calibration) | 19 / 24 | 43 |
-| 何时搜索、调用工具或交给更强的模型？ | [搜索、记忆、工具与智能体决策](#agents) | 51 / 29 | 80 |
-| 换个问法或选项顺序，会不会改变判断？ | [安全、鲁棒性与决策偏置](#security) | 56 / 20 | 76 |
-| 放进真实工作流，质量与速度如何取舍？ | [领域应用与部署效率](#applications) | 77 / 61 | 138 |
+| 怎样训练一个专门做选择的模型？ | [模型架构与训练方法](#architecture) | 27 / 65 | 92 |
+| 快决策在哪些任务上够用？ | [基准测试与比较评估](#evaluation) | 61 / 24 | 85 |
+| 模型说有把握，真的可靠吗？ | [概率校准、可靠性与选择性决策](#calibration) | 20 / 26 | 46 |
+| 何时搜索、调用工具或交给更强的模型？ | [搜索、记忆、工具与智能体决策](#agents) | 54 / 29 | 83 |
+| 换个问法或选项顺序，会不会改变判断？ | [安全、鲁棒性与决策偏置](#security) | 56 / 23 | 79 |
+| 放进真实工作流，质量与速度如何取舍？ | [领域应用与部署效率](#applications) | 78 / 66 | 144 |
 
 每篇只计入一个主分类；另有 4 篇基础背景。每类先列 Jev 直接相关，再列同类方法；组内按首次提交日期倒序排列。条目保留发表时间、作者、单位、解决问题与核心贡献；单位取自论文原文（HTML 全文或 PDF 首页），31 篇未署名单位的论文不展示该项。完整作者名单、标签与核实记录见[证据台账](docs/EVIDENCE.md)与 [BibTeX](references.bib)。
 
@@ -66,8 +66,16 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 
 [返回分类导航](#category-index)
 
-### Jev 直接相关 · 26
+### Jev 直接相关 · 27
 
+<a id="paper-2611-40633"></a>
+#### [Tractus: Fast Dual-Mode Decision Foundation Models with Temperature-Guided Deliberation](https://arxiv.org/abs/2611.40633v1) · [PDF](https://arxiv.org/pdf/2611.40633v1) · [代码](https://github.com/XieShaocong33Ethan/Tractus)
+- **📅 发表时间**：2026-11-30（v1）
+- **👥 作者**：Shaocong Xie；Zhiming Fang
+- **🏢 单位**：University of Shanghai for Science and Technology
+- **🎯 解决问题**：同一份权重能否既是快速单遍打分器,又是会推理的模型?
+- **💡 核心贡献**：开放决策基座模型家族(Qwen3.5 上的 0.8B–9B)每个规模只保留一份权重、两种模式:Tractus-decision 用小 99.9% 的读出头在一次 prefill 中给所有候选打分;需要时 Tractus 在同一 KV 前缀上继续解码出思维链。模式选择由 Thermostasis 完成——一个解析式、零拟合温度的机制(logit 软上限+平移不变中心化)。在 JevBench-231 与 Decision Index 上,托管 Jev 1.14 与 GPT-6 Luna Decisions 作为外部 API 出现在对比表中;9B 的 Tractus 在 JevBench 达 90.91%,比无约束推理少 38.1% 的 token。
+---
 <a id="paper-2611-35411"></a>
 #### [Bayesian Language Decision: Looking Back and Planning Ahead](https://arxiv.org/abs/2611.35411v1) · [PDF](https://arxiv.org/pdf/2611.35411v1)
 - **📅 发表时间**：2026-11-26（v1）
@@ -276,8 +284,24 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 - **🎯 解决问题**：开放权重的决策基础模型家族需要具备什么,才能承担软件中可复用的判断?
 - **💡 核心贡献**：一族开放权重的决策基础模型:把文本状态与运行时定义的问题,经 Choice、Noul、Score 接口变成类型化概率分布,应用可在推理时指定结果,并把预测组合进智能体与工作流,无需自回归文本生成。六个模型覆盖双向编码器与因果解码器架构,含一个工作流专用模型;训练取材于可验证任务、自然语言标注与工作流适配。对比官方 Jev 1.13.0 服务、英文与多语言 Laya、Decider、三个尺寸的 Kev 以及未微调的 Qwen3.5 参照,Lux-9B 在显式决策上达 84.17%、推理上 91.25%,加权总分 77.22%。Jev 1.13.0 在总分以及组合、阅读、迁移上仍然领先,校准也更好(ECE 3.35% 对 5.56%);作者同时指出组合、迁移与概率校准上的缺口。
 ---
-### 同类模型与方法 · 63
+### 同类模型与方法 · 65
 
+<a id="paper-2611-39674"></a>
+#### [One Offset, Many Models: A Weight-Space Audit of Decision Models](https://arxiv.org/abs/2611.39674v1) · [PDF](https://arxiv.org/pdf/2611.39674v1)
+- **📅 发表时间**：2026-11-29（v1）
+- **👥 作者**：Quy-Anh Dang；Chris Ngo
+- **🏢 单位**：Knovel Engineering Lab
+- **🎯 解决问题**：几十个各自训练的开放决策模型发布,在权重空间里到底共享什么?
+- **💡 核心贡献**：用 Offset Split 审计 26 个团队的 31 个发布(底座 Qwen3.5-4B/2B、Gemma-4-E4B):把每个被改矩阵的更新替换为其与提示无关的平均效应(常数偏移),保留依赖输入的余项。单靠偏移即可在 22 个有增益发布中的 20 个上达到 +4.5..10.7 个 Decision Index 点的平台——充分而非必要(去掉它仍保留中位 94% 增益)——且不同团队的偏移方向一致、可迁移。基于 Decision Index 与 JevBench 的开放发布权重空间研究;托管 Jev 不在对象之列。
+---
+<a id="paper-2611-38866"></a>
+#### [Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models](https://arxiv.org/abs/2611.38866v1) · [PDF](https://arxiv.org/pdf/2611.38866v1) · [代码](https://github.com/naver-ai/ReadPoint)
+- **📅 发表时间**：2026-11-28（v1）
+- **👥 作者**：Geewook Kim
+- **🏢 单位**：NAVER Cloud AI
+- **🎯 解决问题**：VLM 能否不逐 token 解码坐标就实现精准指向?
+- **💡 核心贡献**：机器人与网页智能体靠指向行动,但 VLM 要逐个生成坐标 token。本文证明以数字书写坐标的 VLM 本身就是指向决策模型:每个坐标轴的 111 个下一数位前缀在生成前全部已知,把它们当作同一"图+指令"的短续接读出,一次前向即得到整轴分布;自洽检查(两轴一致、分辨率收敛)再兜住错误点。与已发布的开放决策/指向模型(d3-nano、pplx-decider、MJev-Spatial、GUI-Decisions、Intern-Decision)对比,成本低得多;未用托管 Jev。
+---
 <a id="paper-2611-37474"></a>
 #### [JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search](https://arxiv.org/abs/2611.37474v1) · [PDF](https://arxiv.org/pdf/2611.37474v1)
 - **📅 发表时间**：2026-11-27（v1）
@@ -781,8 +805,24 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 
 [返回分类导航](#category-index)
 
-### Jev 直接相关 · 59
+### Jev 直接相关 · 61
 
+<a id="paper-2611-39712"></a>
+#### [Rules of Thumb for Decision Models: What Makes Performance Better (or Worse)](https://arxiv.org/abs/2611.39712v1) · [PDF](https://arxiv.org/pdf/2611.39712v1) · [代码](https://github.com/BjBodner/decision-levers)
+- **📅 发表时间**：2026-11-29（v1）
+- **👥 作者**：Benjamin Jacob Bodner
+- **🏢 单位**：Independent Researcher
+- **🎯 解决问题**：对请求做哪些改动,才能真正提升类型化决策模型的准确率?
+- **💡 核心贡献**：先在托管 TypeSafe Jev(jev-1.13)上筛 60 种技巧,再在 12 个数据集(8 公开 4 私有)、8 个决策模型和 4 个本地模型上复测关键项。稳健结论:加近邻有标注样本在 Jev 上涨 6–11 分;为含糊或自造的选项名各加一行描述涨 10.7–25.0 分;改措辞(人设、礼貌用语、大小写)不足 2 分。全文主旨是"加信息,而非改指令"——有效的是补上模型缺的证据,不是修辞。另覆盖类型化 API 上多数标签牵引与同条目内演示伤害的拆分。
+---
+<a id="paper-2611-38951"></a>
+#### [Decision Models for Financial NLP: A Benchmark of Jev and OpenAI's Decisions API](https://arxiv.org/abs/2611.38951v1) · [PDF](https://arxiv.org/pdf/2611.38951v1)
+- **📅 发表时间**：2026-11-28（v1）
+- **👥 作者**：Xingyuan Liu；Allen H. Huang；Yi Yang
+- **🏢 单位**：The University of Hong Kong；The Hong Kong University of Science and Technology
+- **🎯 解决问题**：决策模型能否胜任金融文本分类与结果预测任务?
+- **💡 核心贡献**：对两个新兴决策模型——TypeSafe 的 Jev(jev-1.13.0,Choice 输出格式)与 GPT-6 Luna(OpenAI Decisions API)——在 21 个金融任务上做系统基准:文本/文本对分类、盈余惊喜与股价走向预测。零样本决策模型在 13 个单文本任务中的 12 个上胜过嵌入分类器,但任务微调的编码器在自身专长上仍更强;在金融结果预测上仅略胜简单基线。考虑到每次调用的成本远低于 LLM,作者认为它们适合海量低风险的金融文本决策。
+---
 <a id="paper-2611-37664"></a>
 #### [A Comparative Reproducibility Study of Jev and Leading Reranking Models](https://arxiv.org/abs/2611.37664v1) · [PDF](https://arxiv.org/pdf/2611.37664v1) · [代码](https://github.com/alirezamirrokni/JevRerank)
 - **📅 发表时间**：2026-11-27（v1）
@@ -1251,8 +1291,16 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 - **🎯 解决问题**：智能体轨迹中哪些步骤是冗余的，能否自动识别？
 - **💡 核心贡献**：在检测智能体轨迹冗余步骤的基准中纳入 Jev。
 ---
-### 同类模型与方法 · 23
+### 同类模型与方法 · 24
 
+<a id="paper-2611-41675"></a>
+#### [HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?](https://arxiv.org/abs/2611.41675v1) · [PDF](https://arxiv.org/pdf/2611.41675v1) · [代码](https://github.com/dengzhe-hou/HumanDec)
+- **📅 发表时间**：2026-11-30（v1）
+- **👥 作者**：Dengzhe Hou
+- **🏢 单位**：Tohoku University
+- **🎯 解决问题**：System One 决策检查点预测人类视觉选择,真的比底座模型更好吗?
+- **💡 核心贡献**：把预训练视觉模型适配到人类行为,需要合适的初始化与监督。HumanDec 用两组配对(决策检查点 vs 其底座)测量起点表现、人类选择训练的影响,以及从 model-vs-human 到 ImageNet16H 的迁移。经源验证温度校准后,决策检查点在六个外部场景的人类选择 NLL 上先占优——但人类选择适配在 18 组配对对比中的 16 组削弱或反转该优势;人类监督提供的是超越类平均目标的图像特定信息。与 EEGJev(2611.32100)同组。
+---
 <a id="paper-2611-36493"></a>
 #### [Jevidence: Evidence for System One Model Decisions](https://arxiv.org/abs/2611.36493v1) · [PDF](https://arxiv.org/pdf/2611.36493v1)
 - **📅 发表时间**：2026-11-26（v1）
@@ -1442,8 +1490,16 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 
 [返回分类导航](#category-index)
 
-### Jev 直接相关 · 19
+### Jev 直接相关 · 20
 
+<a id="paper-2611-40528"></a>
+#### [Typed Decision Probabilities Can Fail Silently](https://arxiv.org/abs/2611.40528v1) · [PDF](https://arxiv.org/pdf/2611.40528v1)
+- **📅 发表时间**：2026-11-30（v1）
+- **👥 作者**：Junwei Yao；Yongxi Zhou；Wenbo Ye 等（共 6 位）
+- **🏢 单位**：Independent Researcher
+- **🎯 解决问题**：在一个任务上测得的类型化决策可靠性,能延续到新任务、新版本、新运行吗?
+- **💡 核心贡献**：对开发者在给决策模型概率设阈值时的三个假设做压力测试:按概率行动胜过盲用基率;更准的提问类型换任务后仍然更准;在已知答案的探针上验证过的修正在真实任务上同样有效。在 13 个已发布系统——含托管的 jev-1.13、jev-1.14、gpt-6-luna、clef 与多个开放类型化模型——上,用正确概率已知的合成任务和 ChaosNLI 人工判断逐条检验,三个假设都存在失效区:版本间静默翻转、提问类型的准确率排序跨任务反转、探针上有效的修正反伤目标任务。实操建议:可靠性数字不要跨部署搬用,逐次重测。
+---
 <a id="paper-2611-26716"></a>
 #### [Are Calibrated Decision Models Calibrated on Markets? Geolocated News, Markov Switching and a System One Model for Nasdaq-100 Allocation](https://arxiv.org/abs/2611.26716v1) · [PDF](https://arxiv.org/pdf/2611.26716v1)
 - **📅 发表时间**：2026-11-19（v1）
@@ -1596,8 +1652,24 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 - **🎯 解决问题**：接受高置信判断、转交不确定案例的策略，实际收益如何？
 - **💡 核心贡献**：测试接受高置信 Jev 判断并转交不确定案例的策略，对阈值进行留出验证。
 ---
-### 同类模型与方法 · 24
+### 同类模型与方法 · 26
 
+<a id="paper-2612-00235"></a>
+#### [Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage](https://arxiv.org/abs/2612.00235v1) · [PDF](https://arxiv.org/pdf/2612.00235v1)
+- **📅 发表时间**：2026-11-30（v1）
+- **👥 作者**：Nikhilesh Narkhede
+- **🏢 单位**：Independent Researcher
+- **🎯 解决问题**：开放权重 System One 决策模型的置信度在部署型任务上到底校准了没有?
+- **💡 核心贡献**：对开放 System One 决策模型 Laya 做独立校准审计,覆盖 CLINC150、Banking77 与 MASSIVE(11 种语言、35 种配置),并与开放 Qwen3-8B 逐题对比。Laya 置信度高但未校准,且方向不一致——一个基准上概率偏低、其余偏高——官方自带的温度值还会双向加剧失准;选项顺序也会改变答案。文中与闭源 Jev 对照:其校准声明从外部根本无法审计。建议置信度门控自动化之前先做逐任务再校准。
+---
+<a id="paper-2611-39382"></a>
+#### [EpiArb: Hierarchy Residuals for Selective Cascades in Schema Decision Models](https://arxiv.org/abs/2611.39382v1) · [PDF](https://arxiv.org/pdf/2611.39382v1)
+- **📅 发表时间**：2026-11-29（v1）
+- **👥 作者**：Shaojie Zhang；Yue Yu；Yu Zhang
+- **🏢 单位**：Southern University of Science and Technology；Peng Cheng Laboratory
+- **🎯 解决问题**：该用什么信号决定快决策模型何时升级到推理模型?
+- **💡 核心贡献**：级联用读出头的标量置信度决定升级,但置信度只说明读出头"不确定",不指出证据指向何方。EpiArb 把头-读出头冲突度量为层级残差,主张级联信号应按"升级增益"(快模型错、CoT 模型对)排序评价,而非检出错误。以开放 System 1 模型(Clef-flash 9B 为主,加 StartLux 4B、Open-Jev 0.4B)对 CoT System 2 评估;残差幅值比置信度更好地排序升级增益,保守门保护弱模型。与 REFLEX、JEV-as-a-Judge 同列决策模型级联工作。
+---
 <a id="paper-2611-30096"></a>
 #### [When "A or B" Is Less Likely than A: Coherent Probabilities for Vision Decision Models](https://arxiv.org/abs/2611.30096v1) · [PDF](https://arxiv.org/pdf/2611.30096v1)
 - **📅 发表时间**：2026-11-23（v1）
@@ -1792,8 +1864,32 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 
 [返回分类导航](#category-index)
 
-### Jev 直接相关 · 51
+### Jev 直接相关 · 54
 
+<a id="paper-2611-40847"></a>
+#### [OLED: Online Latent Exception Detector via Semantic Rules and Jev for Embodied Tasks](https://arxiv.org/abs/2611.40847v1) · [PDF](https://arxiv.org/pdf/2611.40847v1)
+- **📅 发表时间**：2026-11-30（v1）
+- **👥 作者**：Xueliang Sun；Ziyi Liu；Bo Liu 等（共 9 位）
+- **🏢 单位**：Harbin Institute of Technology；Soochow University
+- **🎯 解决问题**：具身智能体如何在异常发生的那一步就察觉它,而不是等到任务失败?
+- **💡 核心贡献**：面向具身任务的潜藏异常检测:失败多半源于更早但未被察觉的违规。OLED 用在线的 Jev 判断模型(经 TypeSafe 官方 API 做在线视觉评估)及时发现异常,配合离线模型(DeepSeek)从可复用源任务先验归纳任务特定语义规则;时间控制器跨监测窗融合目标相关与事件证据,对含糊的目标类异常延迟判定。在长程具身基准上,异常检测准确率从 23.75% 提到 38.75%。
+---
+<a id="paper-2611-39088"></a>
+#### [When Jev Helps and Hurts: Delegating High-Level Decisions in LLM Agent Workflows](https://arxiv.org/abs/2611.39088v1) · [PDF](https://arxiv.org/pdf/2611.39088v1) · [代码](https://github.com/0xCavaliers/Jev_Workflow)
+- **📅 发表时间**：2026-11-28（v1）
+- **👥 作者**：Tongxi Wu；Kai Chen；Yukun Wang 等（共 6 位）
+- **🏢 单位**：Nanjing University；The Hong Kong Polytechnic University；Horizon Robotics
+- **🎯 解决问题**：把智能体工作流中的判断交给 Jev,什么时候才真的划算?
+- **💡 核心贡献**：整理出十类高层决策函数(路由、校验、选工具、判完成等),在 OfficeQA Pro、ALFWorld、SpreadsheetBench 上,评估在选定节点把决策交给 Jev 的效果,宿主覆盖六个 LLM。Jev 能缩小弱宿主的能力差距,但同一个被委托的决策可能帮一个宿主、伤另一个宿主,跨工作流甚至反向;即便首个委托有效,叠加更多委托也很少再提升准确率或省下宿主 token。结论是一份按宿主×工作流选择委托点的配方。
+---
+<a id="paper-2611-38857"></a>
+#### [BeliefNav: Deferred-Commitment Beliefs with a Structured Decision Model for Recoverable Vision-and-Language Navigation](https://arxiv.org/abs/2611.38857v1) · [PDF](https://arxiv.org/pdf/2611.38857v1) · [代码](https://github.com/yuminhhuang/BeliefNav)
+- **📅 发表时间**：2026-11-28（v1）
+- **👥 作者**：Shenyan Guo；Yuming Huang；Yu Zhang
+- **🏢 单位**：University of Macau
+- **🎯 解决问题**：导航智能体如何保留"可能早已偏离正确路线"这一可能性?
+- **💡 核心贡献**：可恢复的视觉-语言导航:不在每次观察时就把指令进度定死,BeliefNav 对当前阶段以及可能离线的视点联合维护信念。Visual Jev(Qwen3-VL-4B 上的开放适配器)给各视角与初始相关性打分;托管文本 Jev 复评阶段、成对偏好与可选续路;高斯混合保留分歧,射线引导的比较可改排序或保持未决,中性参照修正分叉引入的质量。100 集 R2R-CE 子集上:成功率 50.0%、SPL 29.8%,比视觉重评高 18 个百分点,49 个偏离集中 13 个能回到参考路线。
+---
 <a id="paper-2611-37204"></a>
 #### [Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models](https://arxiv.org/abs/2611.37204v1) · [PDF](https://arxiv.org/pdf/2611.37204v1)
 - **📅 发表时间**：2026-11-27（v1）
@@ -2883,8 +2979,32 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 - **🎯 解决问题**：AI 购物智能体对赞助商品的评价,会因委托方不同而改变吗?
 - **💡 核心贡献**：一项关于 AI 购物智能体「角色诱发偏置」的营销学研究:智能体对赞助商品的评价,会不会随委托方而变?研究 1 在六个 LLM 与六个决策模型上发现,消费者委托的智能体会惩罚赞助商品;而把某个预订平台指定为委托方,即便没有任何偏向广告主的指令,也会显著削弱这一「赞助惩罚」。随后 2×2 实验在另外五个 LLM 与另外五个决策模型上复现——包括托管 Jev 1.14(经 OpenRouter 的 System-One Decisions API 查询)、Liquid D1-Ultra、Mercury Decide、Microsoft Decision 1 等商用 API 模型,以及开放权重的 StartLux 27B——两个假设在全部十个模型上均成立。在 LLM 上,该偏置通过降低选择前的怀疑程度起作用。研究 2 发现,把付费位置归因于平台会放大偏置,更严格的披露措辞也无法消除它。研究 3 表明,提示级缓解能消除对平台的偏袒,却可能把惩罚过度修正;面向消费者的微调则能消除偏置,并更好地保留基线偏好。
 ---
-### 同类模型与方法 · 20
+### 同类模型与方法 · 23
 
+<a id="paper-2611-41434"></a>
+#### [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://arxiv.org/abs/2611.41434v1) · [PDF](https://arxiv.org/pdf/2611.41434v1) · [代码](https://github.com/AI45Lab/AgentDoG)
+- **📅 发表时间**：2026-11-30（v1）
+- **👥 作者**：Dongrui Liu；Qingyu Liu；Tianyi Zhou 等（共 25 位）
+- **🏢 单位**：Shanghai Artificial Intelligence Laboratory
+- **🎯 解决问题**：长程智能体的涌现风险如何刻画、评测并高效拦截?
+- **💡 核心贡献**：面向长程执行场景更新智能体安全分类体系(ATBench-Pro),构建含目标操纵攻击的 ManipulationArena。为提效训练 AgentDoG 家族(0.8B–9B):AgentDoG2 做轨迹级护栏,AgentDoG-Step 做步级,AgentDoG-Jev 受 TypeSafe 的 System One 模型 Jev 启发,单次前向预测类型安全的决策字段(沿用 TypeSafe 的 noul 问题类型)并输出结构化 JSON,以约百倍低成本胜过 GPT-6.1-Sol 等闭源模型。属 Jev 范式在安全护栏上的应用;未评测托管 Jev 本身。
+---
+<a id="paper-2611-39947"></a>
+#### [Clone-Invariant Choice Heads: Eliminating Option-Splitting Bias in Single-Pass Typed Decision Models](https://arxiv.org/abs/2611.39947v1) · [PDF](https://arxiv.org/pdf/2611.39947v1) · [代码](https://github.com/shejanahmmed/gram-choice-head)
+- **📅 发表时间**：2026-11-29（v1）
+- **👥 作者**：Farjan Ahmmed；Izaz Ahmmed Tuhin
+- **🏢 单位**：Daffodil International University
+- **🎯 解决问题**：释义重复的选项为何会翻转单遍决策模型,又该如何修复?
+- **💡 核心贡献**：诊断单遍类型化决策模型的选项分裂偏置:注入 m=5 个释义克隆干扰项会稀释目标置信度并翻转决策(准确率 96%→57%,决策翻转率最高 47%),标量温度缩放无法挽回 IIA 排序反转。论文区分第一层 softmax 分区拥挤与第二层跨选项注意力纠缠,提出 Gram-Choice-Head(选择头上的正交相似度门控路由)。在开放模型(Laya-421M、Qwen3-0.6B-RLCD、Jeva-4B)与 CLINC150/Banking77/OpenDecisions 上评估:攻击下最高 +24% 准确率且不伤干净基线。
+---
+<a id="paper-2611-38709"></a>
+#### [Fast Decisions, Hidden Risks: Measuring the Security Portrait of System One Model Applications from Jev and Beyond](https://arxiv.org/abs/2611.38709v1) · [PDF](https://arxiv.org/pdf/2611.38709v1)
+- **📅 发表时间**：2026-11-28（v1）
+- **👥 作者**：Bo Li；Yue Yang；Xin Zheng 等（共 7 位）
+- **🏢 单位**：Griffith University；Maincode；RMIT University；The University of Melbourne；Adelaide University
+- **🎯 解决问题**：应用嵌入 Jev 等 System One 模型后,会出现哪些安全漏洞?
+- **💡 核心贡献**：首个对"从 Jev 到更多"System One 模型应用安全漏洞的系统测量:自 TypeSafe AI 2026 年 9 月发布 Jev 以来,开发者用这类模型做动作门控、请求路由与内容筛查。论文分析生态中的 1,359 个已报告漏洞(枚举 Jev、Kev、Bespoke-Nimble 等提供方),刻画漏洞版图与根因,考察开发者回应与六类缓解策略,并研究留下残余风险的安全-功能权衡。属应用层安全测量;作者未对托管 Jev 本身做红队测试。
+---
 <a id="paper-2611-31347"></a>
 #### [Antares-Smaug: Adversarial Names, Tokens and Attack Rewrites: Sanitisers Miss Unseen Generalisations](https://arxiv.org/abs/2611.31347v1) · [PDF](https://arxiv.org/pdf/2611.31347v1)
 - **📅 发表时间**：2026-11-23（v1）
@@ -3052,8 +3172,16 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 
 [返回分类导航](#category-index)
 
-### Jev 直接相关 · 77
+### Jev 直接相关 · 78
 
+<a id="paper-2611-41111"></a>
+#### [DecisionAD: Training-Free Anomaly Detection with Consistent Answers and Visual Evidence](https://arxiv.org/abs/2611.41111v1) · [PDF](https://arxiv.org/pdf/2611.41111v1)
+- **📅 发表时间**：2026-11-30（v1）
+- **👥 作者**：Woojun Lee；Jungi Lee；Pilsung Kang
+- **🏢 单位**：Seoul National University
+- **🎯 解决问题**：商用决策模型能否不经任务定制训练就检查图像缺陷?
+- **💡 核心贡献**：追问类型化决策模型能否做零样本工业异常检测:给模型一张图,问图中是否有缺陷。七个商用决策模型(Jev 1.14、Decider V1.2、GPT-6 Luna Decisions、Clef、Mammoth 1 等,均经 API 调用)在图像级 AUROC 上超过用辅助缺陷数据训练的零样本异常检测基线,每千张图仅几美分。但答案不稳定(问"是否异常"与"是否正常"给出的缺陷概率平均差 0.38)、无依据、无定位,且每次查询都要跑大 VLM。DecisionAD 补上一个开放轻量定位器,其证据图既支撑 yes/no 答案,像素指标也优于 Jev 1.14 返回的边界框。
+---
 <a id="paper-2611-35810"></a>
 #### [Detecting Churn Intent in Customer Chatbots: Typed Decision Models Compared with Language Models and Trained Classifiers](https://arxiv.org/abs/2611.35810v1) · [PDF](https://arxiv.org/pdf/2611.35810v1)
 - **📅 发表时间**：2026-11-26（v1）
@@ -3669,8 +3797,48 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 - **🎯 解决问题**：边缘服务编排能否用低延迟决策模型替代 LLM？
 - **💡 核心贡献**：将 Jev 接入边缘服务编排，测量经核验请求、准入行为和执行结果。
 ---
-### 同类模型与方法 · 61
+### 同类模型与方法 · 66
 
+<a id="paper-2611-41318"></a>
+#### [ForensicJev: Adapting Jev-style decision models for image forgery detection and source attribution](https://arxiv.org/abs/2611.41318v1) · [PDF](https://arxiv.org/pdf/2611.41318v1)
+- **📅 发表时间**：2026-11-30（v1）
+- **👥 作者**：Yaqi Li；Yabin Wang；Xiaopeng Hong
+- **🏢 单位**：Harbin Institute of Technology
+- **🎯 解决问题**：Jev 式选择任务表述能否统一图像伪造检测与来源归因?
+- **💡 核心贡献**：把图像取证重构为类型化选择任务:伪造检测当二元选择,来源归因当变长多选,两任务共享主干与分类头,并用候选乱序抑制位置偏置。以 Jev 式决策模型实现(在论文引用的开放 StartLux-Decision 底座上做低秩适配),并建了覆盖 85 个伪造来源的新基准;两任务上超过专用检测器、追平或超越视觉基础模型(检测 AP 97.39%)。
+---
+<a id="paper-2611-41084"></a>
+#### [Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation](https://arxiv.org/abs/2611.41084v1) · [PDF](https://arxiv.org/pdf/2611.41084v1)
+- **📅 发表时间**：2026-11-30（v1）
+- **👥 作者**：Jingyu Li；Chenhao He；Qiuyi Xin；Pengcheng Zhang
+- **🏢 单位**：Tianjin University；Hohai University
+- **🎯 解决问题**：Jev 式决策读出能否让语义 ID 生成式推荐更快更准?
+- **💡 核心贡献**：生成式推荐逐符号预测语义 ID,但同一前缀下竞争子树应随用户历史得到不同排序。Jev-GR 用 Qwen 主干加 OpenJev 初始化的适配器,编码历史 SID、物品描述与当前前缀,再经深度特定投影在单次前向中给所有合法后续符号打分——把决策式打分嵌进自回归循环。在前缀分叉处做监督微调,以更低时延提升下一项推荐准确率。
+---
+<a id="paper-2611-40523"></a>
+#### [SCAPE: Condition-Checked Story Graphs for Interactive Video World Models](https://arxiv.org/abs/2611.40523v1) · [PDF](https://arxiv.org/pdf/2611.40523v1)
+- **📅 发表时间**：2026-11-30（v1）
+- **👥 作者**：Chanyeong Lim；Sumin Lee；Eunji Lee 等（共 5 位）
+- **🏢 单位**：Seoul National University
+- **🎯 解决问题**：交互式视频世界模型如何被引导按作者给定的故事行进?
+- **💡 核心贡献**：交互式视频世界模型容易偏离剧本;SCAPE 把故事文本编译成故事图、分阶段提示与场景关键图,控制器据此导演转场:只放行当前场景的出边,用提示把转场地标引入画面,再由独立的类型化决策模型(Perplexity Decider V1.1,约 0.9 秒答一道多选刻度题)确认玩家已抵达地标才切换场景,分叉处先判断玩家接近的是哪个地标。决策模型进环的应用;未用托管 Jev。
+---
+<a id="paper-2611-40165"></a>
+#### [ArtiFix: Localizing and Repairing Artifacts in AI-Generated Videos](https://arxiv.org/abs/2611.40165v1) · [PDF](https://arxiv.org/pdf/2611.40165v1)
+- **📅 发表时间**：2026-11-29（v1）
+- **👥 作者**：Henry Kam；Jenna Kang；Niall L. Williams 等（共 5 位）
+- **🏢 单位**：New York University；Barnard College
+- **🎯 解决问题**：AI 生成视频中的局部瑕疵,能否不整段重生成地修复?
+- **💡 核心贡献**：ArtiFix 只凭视频本身修复局部瑕疵(多指、扭曲标志):轻量定位器圈出区域,修复模型以周边视频和原物裁剪为条件重建,成本随修复区域大小伸缩。为在自采样上做偏好调优,它用 Video Jev——一个 Jev 式类型化决策模型(Hugging Face),对视频回答带概率的是/否问题——给修复候选排序,在不损失保持度的前提下提升人评修复质量。Jev 式决策模型充当奖励信号;未用托管 TypeSafe Jev。
+---
+<a id="paper-2611-39842"></a>
+#### [Osler: Open Medical Decision Models and MedDecide-Bench](https://arxiv.org/abs/2611.39842v1) · [PDF](https://arxiv.org/pdf/2611.39842v1) · [代码](https://github.com/abhinand5/MedDecide)
+- **📅 发表时间**：2026-11-29（v1）
+- **👥 作者**：Abhinand Balachandran
+- **🏢 单位**：Georgia Institute of Technology
+- **🎯 解决问题**：怎样的开放医疗决策模型才能扛住真实电子病历?
+- **💡 核心贡献**：常规医疗工作(核对出院诊断、分配 MS-DRG、筛查试验入组)本质上是噪声文本上的有界决策。Osler-9B/4B 是 Apache-2.0 非生成式决策模型,用逐项加权、动态选项数增广与抗遗忘训练,针对两大已知失败模式——通用医疗问答掉分、选项代码从一位变两位后超过 26 项即崩溃。附带 MedDecide-Bench(病历接地)并对比 14 个开放决策模型(d3-flash、MedDecider、JEV-9B、elephant-1、d1-2B 等);不含托管 TypeSafe Jev。
+---
 <a id="paper-2611-34576"></a>
 #### [Procedure Inference as Memory: Learning Recruiter Decision Procedures from OKF-Structured Episodes in Multi-Session Hiring Assistants](https://arxiv.org/abs/2611.34576v1) · [PDF](https://arxiv.org/pdf/2611.34576v1)
 - **📅 发表时间**：2026-11-25（v1）
@@ -4202,7 +4370,7 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 | --- | --- |
 | 下载与引用 | [结构化 JSON](data/papers.json) · [BibTeX](references.bib) |
 | 核实收录依据 | [证据台账](docs/EVIDENCE.md) · [收录规则](docs/METHODOLOGY.md) |
-| 了解检索覆盖 | [检索记录](docs/SEARCH_LOG.md) · [X 与中文平台检索（12-01）](docs/SOCIAL_SEARCH_2026-12-01.md) · [arXiv 检索（12-01）](docs/ARXIV_SEARCH_2026-12-01.md) |
+| 了解检索覆盖 | [检索记录](docs/SEARCH_LOG.md) · [X 与中文平台检索（12-02）](docs/SOCIAL_SEARCH_2026-12-02.md) · [arXiv 检索（12-02）](docs/ARXIV_SEARCH_2026-12-02.md) |
 | 查看筛选过程 | [筛选台账](data/screening.json) · [待核实](docs/PENDING.md) |
 | 参与维护 | [贡献指南](CONTRIBUTING.md) · [更新记录](CHANGELOG.md) |
 

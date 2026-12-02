@@ -1956,5 +1956,104 @@
     "canonical_url": "https://github.com/johann-e-li/fiorillo",
     "description": "Code, results files and paper sources for Fiorillo v0.5, an open model that gives calibrated answers.",
     "private": false
+  },
+  {
+    "arxiv_id": "2611.40633",
+    "url": "https://github.com/XieShaocong33Ethan/Tractus",
+    "source_url": "https://arxiv.org/abs/2611.40633v1",
+    "source_location": "arXiv comment field (Code: this https URL)",
+    "checked_on": "2026-12-02",
+    "status": "verified",
+    "canonical_url": "https://github.com/XieShaocong33Ethan/Tractus",
+    "description": "Tractus.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2611.39712",
+    "url": "https://github.com/BjBodner/decision-levers",
+    "source_url": "https://arxiv.org/abs/2611.39712v1",
+    "source_location": "paper full text ('publicly available at')",
+    "checked_on": "2026-12-02",
+    "status": "verified",
+    "canonical_url": "https://github.com/BjBodner/decision-levers",
+    "description": "Rules of Thumb for Decision Models.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2611.39088",
+    "url": "https://github.com/0xCavaliers/Jev_Workflow",
+    "source_url": "https://arxiv.org/abs/2611.39088v1",
+    "source_location": "paper full text ('Code is available at')",
+    "checked_on": "2026-12-02",
+    "status": "verified",
+    "canonical_url": "https://github.com/0xCavaliers/Jev_Workflow",
+    "description": "When Jev Helps and Hurts.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2611.38857",
+    "url": "https://github.com/yuminhhuang/BeliefNav",
+    "source_url": "https://arxiv.org/abs/2611.38857v1",
+    "source_location": "paper full text ('The code is available at')",
+    "checked_on": "2026-12-02",
+    "status": "verified",
+    "canonical_url": "https://github.com/yuminhhuang/BeliefNav",
+    "description": "BeliefNav.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2611.41675",
+    "url": "https://github.com/dengzhe-hou/HumanDec",
+    "source_url": "https://arxiv.org/abs/2611.41675v1",
+    "source_location": "paper byline (author-linked repository hyperlink)",
+    "checked_on": "2026-12-02",
+    "status": "verified",
+    "canonical_url": "https://github.com/dengzhe-hou/HumanDec",
+    "description": "HumanDec.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2611.41434",
+    "url": "https://github.com/AI45Lab/AgentDoG",
+    "source_url": "https://arxiv.org/abs/2611.41434v1",
+    "source_location": "paper title page (institutional header links)",
+    "checked_on": "2026-12-02",
+    "status": "verified",
+    "canonical_url": "https://github.com/AI45Lab/AgentDoG",
+    "description": "AgentDoG2.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2611.39947",
+    "url": "https://github.com/shejanahmmed/gram-choice-head",
+    "source_url": "https://arxiv.org/abs/2611.39947v1",
+    "source_location": "paper full text ('Code & Benchmarks:')",
+    "checked_on": "2026-12-02",
+    "status": "verified",
+    "canonical_url": "https://github.com/shejanahmmed/gram-choice-head",
+    "description": "Clone-Invariant Choice Heads.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2611.39842",
+    "url": "https://github.com/abhinand5/MedDecide",
+    "source_url": "https://arxiv.org/abs/2611.39842v1",
+    "source_location": "paper full text ('Code: github.com/abhinand5/MedDecide')",
+    "checked_on": "2026-12-02",
+    "status": "verified",
+    "canonical_url": "https://github.com/abhinand5/MedDecide",
+    "description": "Osler.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2611.38866",
+    "url": "https://github.com/naver-ai/ReadPoint",
+    "source_url": "https://arxiv.org/abs/2611.38866v1",
+    "source_location": "paper full text (metadata block, '[Code]github.com/naver-ai/ReadPoint')",
+    "checked_on": "2026-12-02",
+    "status": "verified",
+    "canonical_url": "https://github.com/naver-ai/ReadPoint",
+    "description": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models.",
+    "private": false
   }
 ]

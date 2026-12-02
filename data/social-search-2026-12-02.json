@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "searched_on": "2026-12-02",
+  "time_zone": "UTC",
+  "purpose": "Four-platform social discovery round (WeChat, Zhihu, Sina Weibo, X/Twitter cross-check) plus the Jev Daily aggregator, the Datawhale Jev Cookbook aggregator and the nine-list external awesome diff, run alongside the round-27 arXiv sweep (arxiv.org HTML-search fallback while the export API host is 403-blocked); window 2026-11-25 through 2026-12-02.",
+  "recency": "posts and articles dated 2026-11-25 through 2026-12-02 (plus lead resolution for older items); arXiv first-submission dates kept authoritative and separate",
+  "queries": [
+    {
+      "platform": "WeChat 公众号",
+      "query": "\"System One\" decision model 论文 微信公众号 2026年12月 / Jev 新论文",
+      "hits": "no new late-November/December paper leads; 新智元's NUS System One benchmark story and the ModelScope JEV-27B-VL / Datawhale cookbook posts are pre-existing watch items; Jevidence (2611.36493) and 2611.31613 resurface, both catalogued in round 26"
+    },
+    {
+      "platform": "知乎",
+      "query": "知乎 Jev 决策模型 新论文 2026年11月底 12月",
+      "hits": "all resolvable and catalogued: REFLEX framework explainer, RLCD 概率校准训练详解, 决策模型新王 posts map to catalogued entries; no new arXiv IDs"
+    },
+    {
+      "platform": "新浪微博",
+      "query": "微博 Jev 决策模型 论文 arxiv 11月30 12月1日",
+      "hits": "no paper leads; results are September-October launch coverage (Chinese-Jev 2609.36965, JevRec 2610.36937, LLM2Jev 2610.02076 - all catalogued) and ecosystem commentary"
+    },
+    {
+      "platform": "X / Twitter",
+      "query": "twitter Jev paper arxiv November 30 / December 1 2026 + site:x.com 2026-12-01",
+      "hits": "no un-catalogued papers; dair-ai's 'Jev-as-a-Judge' post maps to catalogued JEV-as-a-Judge 2609.26550 / 2610.23346 family, hbouammar's post cites 2611.16961 (catalogued), deliprao's correlated-mistakes draft = 2609.29769 (catalogued), barrowjoseph's decision-models deep-dive thread is a blog thread, Jeveration 2611.24738 catalogued"
+    },
+    {
+      "platform": "Jev Daily",
+      "query": "jevdaily.com issues/2026-12-01, /2026-11-30, archive",
+      "hits": "12-01/12-02 issues not yet published at sweep time; latest issue is the Week of November 30 weekly - ecosystem-only stories (Judgment Labs 'code-extracted evidence plus Jev matches GPT-6 Luna' vendor claim, Harrison Chase's jev-as-a-judge inside LangChain, Milind S CloseTheLid); no papers"
+    },
+    {
+      "platform": "Datawhale Jev Cookbook",
+      "query": "datawhalechina.github.io/jev-cookbook newest materials",
+      "hits": "materials 36-43 are ecosystem/tooling entries (RSI-Jev loop, JEV-27B-VL, Microsoft-Decision-1, EmbodiedJev, Jev 1.14 release notes, 评测方法论); no new arXiv IDs"
+    },
+    {
+      "platform": "GitHub awesome lists",
+      "query": "nine-list raw-README ID diff (5 paper lists + 4 project lists)",
+      "hits": "279 unique IDs, 54 outside catalogue+ledger - every one a pre-window 2018-2025 historical reference (Eurekaleo survey background); yibie/wh000wh000/cobanov fully covered; logicrw/awesome-jev now 404s"
+    }
+  ],
+  "paper_leads": [
+    {
+      "lead": "dair-ai @dair_ai 'Jev-as-a-Judge' post",
+      "resolution": "maps to catalogued JEV-as-a-Judge family (2609.26550 etc.); no new record"
+    },
+    {
+      "lead": "@deliprao 'our new arXiv draft ... correlated mistakes' ",
+      "resolution": "verified against catalogue by author and topic = Decision Models vs. LLMs as Rubric Judges (2609.29769), catalogued"
+    },
+    {
+      "lead": "@hbouammar JevBench 85.7% vs Jev 85.1% post",
+      "resolution": "cites 2611.16961, catalogued"
+    }
+  ],
+  "non_paper_leads": [
+    {
+      "lead": "Judgment Labs 'code-extracted evidence + Jev matches GPT-6 Luna at ~600x lower cost' (Jev Daily W51)",
+      "resolution": "vendor claim in newsletter, no arXiv record found; not a paper, not a watch item"
+    },
+    {
+      "lead": "Harrison Chase: jev-as-a-judge inside LangChain agent lake (Jev Daily W51)",
+      "resolution": "tooling integration news; no paper"
+    },
+    {
+      "lead": "logicrw/awesome-jev project list",
+      "resolution": "repo now 404s; dropped from the standing diff until it resurfaces"
+    }
+  ],
+  "added_papers": [],
+  "note": "Silent round on all four social platforms, consistent with the arXiv track: the 11-28..11-30 batch had not entered social discussion at sweep time. Existing watch leads (Sarvam Prism, 书生·明决/Intern-Decision, Microsoft-Decision-1.1, HeyGen Decision 1, autotrust JEV-27B-VL, preprints.org Jev-Like Models survey) all still without independent arXiv reports; no new watch items."
+}

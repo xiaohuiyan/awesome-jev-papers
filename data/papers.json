@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-01",
+  "updated_on": "2026-12-02",
   "window": {
     "start": "2025-10-16",
-    "end": "2026-11-27",
+    "end": "2026-11-30",
     "basis": "first submission; reviewed version and verification date recorded per paper"
   },
   "categories": {
@@ -49,6 +49,1612 @@
     "2610.04345"
   ],
   "papers": [
+    {
+      "arxiv_id": "2612.00235",
+      "title": "Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage",
+      "authors": [
+        "Nikhilesh Narkhede"
+      ],
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "first_submitted": "2026-11-30",
+      "updated": "2026-11-30",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.00235",
+      "reviewed_url": "https://arxiv.org/abs/2612.00235v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.00235v1",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "calibration",
+      "relation_level": "related",
+      "tags": [
+        "calibration",
+        "audit",
+        "evaluation"
+      ],
+      "summary": {
+        "en": "Independent calibration audit of Laya, the open System-One decision model, on CLINC150, Banking77 and MASSIVE (11 languages, 35 configurations), compared item-by-item with open Qwen3-8B. Laya is confident but not calibrated, and inconsistently so - probabilities too low on one benchmark, too high on the others - and its own shipped temperatures worsen miscalibration in both directions; answers also shift with option order. The paper contrasts with closed Jev, whose calibration claims cannot be audited from outside at all, and recommends per-task recalibration before confidence-gated automation.",
+        "zh": "对开放 System One 决策模型 Laya 做独立校准审计,覆盖 CLINC150、Banking77 与 MASSIVE(11 种语言、35 种配置),并与开放 Qwen3-8B 逐题对比。Laya 置信度高但未校准,且方向不一致——一个基准上概率偏低、其余偏高——官方自带的温度值还会双向加剧失准;选项顺序也会改变答案。文中与闭源 Jev 对照:其校准声明从外部根本无法审计。建议置信度门控自动化之前先做逐任务再校准。"
+      },
+      "problem": {
+        "en": "Is an open System-One decision model's confidence actually calibrated on deployment-style tasks?",
+        "zh": "开放权重 System One 决策模型的置信度在部署型任务上到底校准了没有?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "an independent audit of this confidence for Laya",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.00235v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "Laya is confident but not calibrated, and in no consistent direction",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.00235v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.00235v1",
+      "source_abstract_sha256": "5674745aeb0d77b5daf4e72b3b713c7f6d311f7c75e0ca3fb0cd76b2049acd86"
+    },
+    {
+      "arxiv_id": "2611.41675",
+      "title": "HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?",
+      "authors": [
+        "Dengzhe Hou"
+      ],
+      "affiliations": [
+        "Tohoku University"
+      ],
+      "first_submitted": "2026-11-30",
+      "updated": "2026-11-30",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.41675",
+      "reviewed_url": "https://arxiv.org/abs/2611.41675v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41675v1",
+      "arxiv_categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "evaluation",
+      "relation_level": "related",
+      "tags": [
+        "evaluation",
+        "human-behavior",
+        "vision"
+      ],
+      "summary": {
+        "en": "Adapting pretrained visual models to human behaviour needs the right initialisation and supervision. Using two matched pairs (decision checkpoint vs its base), HumanDec measures starting performance, the effect of human-choice training, and transfer from model-vs-human to ImageNet16H. With source-validation temperature calibration, decision checkpoints start ahead in human-choice NLL in six external settings - but human-choice adaptation reduces or reverses the advantage in 16 of 18 paired contrasts; human supervision injects image-specific information beyond class-average targets. Same group as EEGJev (2611.32100).",
+        "zh": "把预训练视觉模型适配到人类行为,需要合适的初始化与监督。HumanDec 用两组配对(决策检查点 vs 其底座)测量起点表现、人类选择训练的影响,以及从 model-vs-human 到 ImageNet16H 的迁移。经源验证温度校准后,决策检查点在六个外部场景的人类选择 NLL 上先占优——但人类选择适配在 18 组配对对比中的 16 组削弱或反转该优势;人类监督提供的是超越类平均目标的图像特定信息。与 EEGJev(2611.32100)同组。"
+      },
+      "problem": {
+        "en": "Do System One decision checkpoints predict human visual choices better than their base models?",
+        "zh": "System One 决策检查点预测人类视觉选择,真的比底座模型更好吗?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "whether System One decision models offer a transferable advantage",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.41675v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "reduces or reverses this advantage in 16 of 18 paired contrasts",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.41675v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [
+        {
+          "url": "https://github.com/dengzhe-hou/HumanDec",
+          "source_url": "https://arxiv.org/abs/2611.41675v1",
+          "source_location": "paper byline (author-linked repository hyperlink)",
+          "verified_on": "2026-12-02",
+          "verification": "Author-linked repository; GitHub API/HTML confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2611.41675v1",
+      "source_abstract_sha256": "7676429961d39e909c5ec85e6101acb481a41e7fc7b09adc2f70b3d8009d9c3a"
+    },
+    {
+      "arxiv_id": "2611.41434",
+      "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+      "authors": [
+        "Dongrui Liu",
+        "Qingyu Liu",
+        "Tianyi Zhou",
+        "Donghang Duan",
+        "Yilian Shi",
+        "Qinghua Mao",
+        "Yu Li",
+        "Xinhao Li",
+        "Haoyu Wang",
+        "Dadi Guo",
+        "Zhonghao Yang",
+        "Jiachen Ma",
+        "Peng Huang",
+        "Xingbang He",
+        "Ruiyang Qin",
+        "Peng Wang",
+        "Leitao Yuan",
+        "Yuejin Xie",
+        "Jinchen He",
+        "Ning Wu",
+        "Junfeng Fang",
+        "Yueming Lyu",
+        "Wen Shen",
+        "Wenjie Wang",
+        "Le Yang"
+      ],
+      "affiliations": [
+        "Shanghai Artificial Intelligence Laboratory"
+      ],
+      "first_submitted": "2026-11-30",
+      "updated": "2026-11-30",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.41434",
+      "reviewed_url": "https://arxiv.org/abs/2611.41434v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41434v1",
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CR",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "security",
+      "relation_level": "related",
+      "tags": [
+        "security",
+        "safety",
+        "agents",
+        "evaluation"
+      ],
+      "summary": {
+        "en": "Updates the agentic-safety taxonomy for emergent long-horizon risks (ATBench-Pro) and builds ManipulationArena with goal-manipulation attacks. For efficiency it trains the AgentDoG family (0.8B-9B): AgentDoG2 for trajectory-level guardrails, AgentDoG-Step for step-level, and AgentDoG-Jev - inspired by Jev, TypeSafe's System One model - which predicts type-safe decision fields (using TypeSafe's noul question type) in a single forward pass and emits structured JSON, outperforming closed-source models like GPT-6.1-Sol at ~100x lower cost. A Jev-paradigm application to safety guardrails; hosted Jev itself is not evaluated.",
+        "zh": "面向长程执行场景更新智能体安全分类体系(ATBench-Pro),构建含目标操纵攻击的 ManipulationArena。为提效训练 AgentDoG 家族(0.8B–9B):AgentDoG2 做轨迹级护栏,AgentDoG-Step 做步级,AgentDoG-Jev 受 TypeSafe 的 System One 模型 Jev 启发,单次前向预测类型安全的决策字段(沿用 TypeSafe 的 noul 问题类型)并输出结构化 JSON,以约百倍低成本胜过 GPT-6.1-Sol 等闭源模型。属 Jev 范式在安全护栏上的应用;未评测托管 Jev 本身。"
+      },
+      "problem": {
+        "en": "How can long-horizon agent risks be characterised, evaluated and caught efficiently?",
+        "zh": "长程智能体的涌现风险如何刻画、评测并高效拦截?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "we train AgentDoG2, AgentDoG-Jev, and AgentDoG-Step",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.41434v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "introduce goal manipulation attack methods",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.41434v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [
+        {
+          "url": "https://github.com/AI45Lab/AgentDoG",
+          "source_url": "https://arxiv.org/abs/2611.41434v1",
+          "source_location": "paper title page (institutional header links)",
+          "verified_on": "2026-12-02",
+          "verification": "Author-linked repository; GitHub API/HTML confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2611.41434v1",
+      "source_abstract_sha256": "5b4d543b0233acff664cd80dade8e2844a4dde983aab2b28872b3ad8fd498254"
+    },
+    {
+      "arxiv_id": "2611.41318",
+      "title": "ForensicJev: Adapting Jev-style decision models for image forgery detection and source attribution",
+      "authors": [
+        "Yaqi Li",
+        "Yabin Wang",
+        "Xiaopeng Hong"
+      ],
+      "affiliations": [
+        "Harbin Institute of Technology"
+      ],
+      "first_submitted": "2026-11-30",
+      "updated": "2026-11-30",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.41318",
+      "reviewed_url": "https://arxiv.org/abs/2611.41318v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41318v1",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "related",
+      "tags": [
+        "applications",
+        "forensics",
+        "vision"
+      ],
+      "summary": {
+        "en": "Reformulates image forensics as typed choice tasks: forgery detection as binary choice, source attribution as variable-length multiple choice, with backbone and classification head shared across both and candidate shuffling to fight position bias. Built as a Jev-style decision model (Low-rank adaptation on the open StartLux-Decision base, which the paper links), with a new benchmark spanning 85 forgery sources; it beats specialist detectors and matches or surpasses vision foundation models on both tasks (97.39% detection AP).",
+        "zh": "把图像取证重构为类型化选择任务:伪造检测当二元选择,来源归因当变长多选,两任务共享主干与分类头,并用候选乱序抑制位置偏置。以 Jev 式决策模型实现(在论文引用的开放 StartLux-Decision 底座上做低秩适配),并建了覆盖 85 个伪造来源的新基准;两任务上超过专用检测器、追平或超越视觉基础模型(检测 AP 97.39%)。"
+      },
+      "problem": {
+        "en": "Can Jev-style choice formulations unify image forgery detection and source attribution?",
+        "zh": "Jev 式选择任务表述能否统一图像伪造检测与来源归因?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "the first Jev-style framework to unify image forgery detection",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.41318v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "achieving the highest detection average precision of 97.39%",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.41318v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2611.41318v1",
+      "source_abstract_sha256": "c9a9b09a7863a528dc57c760162b65e71dbecd642bf4205f4f8f853cb23ca796"
+    },
+    {
+      "arxiv_id": "2611.41111",
+      "title": "DecisionAD: Training-Free Anomaly Detection with Consistent Answers and Visual Evidence",
+      "authors": [
+        "Woojun Lee",
+        "Jungi Lee",
+        "Pilsung Kang"
+      ],
+      "affiliations": [
+        "Seoul National University"
+      ],
+      "first_submitted": "2026-11-30",
+      "updated": "2026-11-30",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.41111",
+      "reviewed_url": "https://arxiv.org/abs/2611.41111v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41111v1",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "direct",
+      "tags": [
+        "applications",
+        "anomaly-detection",
+        "vision",
+        "evaluation"
+      ],
+      "summary": {
+        "en": "Asks whether typed decision models can do zero-shot industrial anomaly detection: show the model an image and ask whether it shows a defect. Seven commercial decision models (Jev 1.14, Decider V1.2, GPT-6 Luna Decisions, Clef, Mammoth 1 and others, all via API) beat zero-shot anomaly-detection baselines trained on auxiliary defect data on image-level AUROC, at cents per thousand images. But answers are inconsistent (asking is-anomalous vs is-normal moves P(defect) by up to 0.38), unexplained and unlocalized, and each query needs a large VLM. DecisionAD adds an open lightweight locator whose evidence map both grounds the yes/no answer and beats Jev 1.14's returned bounding box on pixel metrics.",
+        "zh": "追问类型化决策模型能否做零样本工业异常检测:给模型一张图,问图中是否有缺陷。七个商用决策模型(Jev 1.14、Decider V1.2、GPT-6 Luna Decisions、Clef、Mammoth 1 等,均经 API 调用)在图像级 AUROC 上超过用辅助缺陷数据训练的零样本异常检测基线,每千张图仅几美分。但答案不稳定(问\"是否异常\"与\"是否正常\"给出的缺陷概率平均差 0.38)、无依据、无定位,且每次查询都要跑大 VLM。DecisionAD 补上一个开放轻量定位器,其证据图既支撑 yes/no 答案,像素指标也优于 Jev 1.14 返回的边界框。"
+      },
+      "problem": {
+        "en": "Can commercial decision models inspect images for defects without any task-specific training?",
+        "zh": "商用决策模型能否不经任务定制训练就检查图像缺陷?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "best of seven commercial decision models achieves a higher image-level AUROC",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.41111v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "the probability of a defect differs by up to 0.38 on average",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.41111v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2611.41111v1",
+      "source_abstract_sha256": "74e3ae0805ce41c00935aeb530b633b26187229feb7d10187aa0a5c2072b167f"
+    },
+    {
+      "arxiv_id": "2611.41084",
+      "title": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation",
+      "authors": [
+        "Jingyu Li",
+        "Chenhao He",
+        "Qiuyi Xin",
+        "Pengcheng Zhang"
+      ],
+      "affiliations": [
+        "Tianjin University",
+        "Hohai University"
+      ],
+      "first_submitted": "2026-11-30",
+      "updated": "2026-11-30",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.41084",
+      "reviewed_url": "https://arxiv.org/abs/2611.41084v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41084v1",
+      "arxiv_categories": [
+        "cs.IR",
+        "cs.AI"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "related",
+      "tags": [
+        "applications",
+        "recommendation",
+        "architecture"
+      ],
+      "summary": {
+        "en": "Generative recommenders predict semantic identifiers one symbol at a time, but competing catalog subtrees deserve different rankings per user history. Jev-GR encodes historical SIDs, item descriptions and the current prefix with a Qwen backbone plus an OpenJev-initialized adapter, and scores the valid next symbols from the shared prefix state through a depth-specific projection in one forward pass - decision-style scoring inside an autoregressive loop. Supervised fine-tuning over prefix forks improves next-item accuracy at lower latency than beam-searched generative baselines.",
+        "zh": "生成式推荐逐符号预测语义 ID,但同一前缀下竞争子树应随用户历史得到不同排序。Jev-GR 用 Qwen 主干加 OpenJev 初始化的适配器,编码历史 SID、物品描述与当前前缀,再经深度特定投影在单次前向中给所有合法后续符号打分——把决策式打分嵌进自回归循环。在前缀分叉处做监督微调,以更低时延提升下一项推荐准确率。"
+      },
+      "problem": {
+        "en": "Can Jev-style decision readouts make semantic-ID generative recommendation faster and sharper?",
+        "zh": "Jev 式决策读出能否让语义 ID 生成式推荐更快更准?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "a Qwen backbone and an OpenJev-initialized adapter",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.41084v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "depth-specific projection scores the valid next symbols",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.41084v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2611.41084v1",
+      "source_abstract_sha256": "2e2c523304fa9025551a404f9956565530661a60352f4f805bd6d1eedc28f7e9"
+    },
+    {
+      "arxiv_id": "2611.40847",
+      "title": "OLED: Online Latent Exception Detector via Semantic Rules and Jev for Embodied Tasks",
+      "authors": [
+        "Xueliang Sun",
+        "Ziyi Liu",
+        "Bo Liu",
+        "Wanyou Wang",
+        "Qichen Tan",
+        "Jiajie Xu",
+        "He Huang",
+        "Min Zhang",
+        "Zhijun Li"
+      ],
+      "affiliations": [
+        "Harbin Institute of Technology",
+        "Soochow University"
+      ],
+      "first_submitted": "2026-11-30",
+      "updated": "2026-11-30",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.40847",
+      "reviewed_url": "https://arxiv.org/abs/2611.40847v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.40847v1",
+      "arxiv_categories": [
+        "cs.RO"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "agents",
+      "relation_level": "direct",
+      "tags": [
+        "agents",
+        "robotics",
+        "monitoring"
+      ],
+      "summary": {
+        "en": "Latent-exception detection for embodied tasks: failures usually stem from earlier, unnoticed violations. OLED pairs an online Jev-based judgment model - accessed through TypeSafe's official API for online visual assessment - that flags exceptions quickly, with an offline model (DeepSeek) that induces task-specific semantic rules from reusable source-task priors; a temporal controller fuses goal-related and event evidence across monitoring windows and defers ambiguous goal exceptions. On long-horizon embodied benchmarks it lifts exception-detection accuracy from 23.75% to 38.75% over existing detectors.",
+        "zh": "面向具身任务的潜藏异常检测:失败多半源于更早但未被察觉的违规。OLED 用在线的 Jev 判断模型(经 TypeSafe 官方 API 做在线视觉评估)及时发现异常,配合离线模型(DeepSeek)从可复用源任务先验归纳任务特定语义规则;时间控制器跨监测窗融合目标相关与事件证据,对含糊的目标类异常延迟判定。在长程具身基准上,异常检测准确率从 23.75% 提到 38.75%。"
+      },
+      "problem": {
+        "en": "How can an embodied agent notice an exception at the step where it happens, before the task fails?",
+        "zh": "具身智能体如何在异常发生的那一步就察觉它,而不是等到任务失败?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "combines an online Jev-based judgment model for timely exception detection",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.40847v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "generates task-specific semantic rules from reusable source-task priors",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.40847v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2611.40847v1",
+      "source_abstract_sha256": "1060b8e68fe0d199bd462f495075bccac30de593d33e5194838320eee4383103"
+    },
+    {
+      "arxiv_id": "2611.40633",
+      "title": "Tractus: Fast Dual-Mode Decision Foundation Models with Temperature-Guided Deliberation",
+      "authors": [
+        "Shaocong Xie",
+        "Zhiming Fang"
+      ],
+      "affiliations": [
+        "University of Shanghai for Science and Technology"
+      ],
+      "first_submitted": "2026-11-30",
+      "updated": "2026-11-30",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.40633",
+      "reviewed_url": "https://arxiv.org/abs/2611.40633v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.40633v1",
+      "arxiv_categories": [
+        "cs.AI"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "architecture",
+      "relation_level": "direct",
+      "tags": [
+        "architecture",
+        "evaluation",
+        "efficiency"
+      ],
+      "summary": {
+        "en": "Open decision-foundation-model family (0.8B-9B on Qwen3.5) that keeps one checkpoint per scale but two modes: Tractus-decision scores every candidate in a single prefill pass through a 99.9% smaller readout, while Tractus continues over the same KV prefix into chain-of-thought when needed. Mode choice is Thermostasis, an analytic temperature-free mechanism (logit softcapping, shift-invariant centering). On JevBench-231 and the Decision Index, hosted Jev 1.14 and GPT-6 Luna Decisions sit in the comparison tables as external full-split APIs; Tractus reaches 90.91% on JevBench at 9B with 38.1% fewer tokens than unconstrained reasoning.",
+        "zh": "开放决策基座模型家族(Qwen3.5 上的 0.8B–9B)每个规模只保留一份权重、两种模式:Tractus-decision 用小 99.9% 的读出头在一次 prefill 中给所有候选打分;需要时 Tractus 在同一 KV 前缀上继续解码出思维链。模式选择由 Thermostasis 完成——一个解析式、零拟合温度的机制(logit 软上限+平移不变中心化)。在 JevBench-231 与 Decision Index 上,托管 Jev 1.14 与 GPT-6 Luna Decisions 作为外部 API 出现在对比表中;9B 的 Tractus 在 JevBench 达 90.91%,比无约束推理少 38.1% 的 token。"
+      },
+      "problem": {
+        "en": "Can one checkpoint act both as a fast single-pass scorer and as a reasoning model?",
+        "zh": "同一份权重能否既是快速单遍打分器,又是会推理的模型?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "a 0.8B-9B dual-mode family on Qwen3.5 sharing one checkpoint per scale",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.40633v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "Tractus-decision scores candidates in one prefill pass without decoding",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.40633v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [
+        {
+          "url": "https://github.com/XieShaocong33Ethan/Tractus",
+          "source_url": "https://arxiv.org/abs/2611.40633v1",
+          "source_location": "arXiv comment field (Code: this https URL)",
+          "verified_on": "2026-12-02",
+          "verification": "Author-linked repository; GitHub API/HTML confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2611.40633v1",
+      "source_abstract_sha256": "a3feda8dc1211c0afdfca89600d1d30062b6bf2d8748703063c3c05bc03bf1f6"
+    },
+    {
+      "arxiv_id": "2611.40528",
+      "title": "Typed Decision Probabilities Can Fail Silently",
+      "authors": [
+        "Junwei Yao",
+        "Yongxi Zhou",
+        "Wenbo Ye",
+        "Yanxian Chen",
+        "Jianan Liu",
+        "Zike Yang"
+      ],
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "first_submitted": "2026-11-30",
+      "updated": "2026-11-30",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.40528",
+      "reviewed_url": "https://arxiv.org/abs/2611.40528v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.40528v1",
+      "arxiv_categories": [
+        "cs.SE",
+        "cs.CL"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "calibration",
+      "relation_level": "direct",
+      "tags": [
+        "calibration",
+        "reliability",
+        "evaluation"
+      ],
+      "summary": {
+        "en": "Stress-tests the three assumptions developers make when thresholding decision-model probabilities: acting on them beats the base rate, the more accurate question type stays more accurate, and a fix validated on known-answer test questions works on the real task. Across 13 released systems - including hosted jev-1.13 and jev-1.14, gpt-6-luna, clef and open typed models - on synthetic tasks with known correct probabilities and ChaosNLI human judgments, each assumption fails in some regime: silent version-to-version flips, question-type accuracy ordering reversing across tasks, and corrections that help on probes while hurting the target task. Practical guidance: re-measure per deployment, do not port reliability numbers.",
+        "zh": "对开发者在给决策模型概率设阈值时的三个假设做压力测试:按概率行动胜过盲用基率;更准的提问类型换任务后仍然更准;在已知答案的探针上验证过的修正在真实任务上同样有效。在 13 个已发布系统——含托管的 jev-1.13、jev-1.14、gpt-6-luna、clef 与多个开放类型化模型——上,用正确概率已知的合成任务和 ChaosNLI 人工判断逐条检验,三个假设都存在失效区:版本间静默翻转、提问类型的准确率排序跨任务反转、探针上有效的修正反伤目标任务。实操建议:可靠性数字不要跨部署搬用,逐次重测。"
+      },
+      "problem": {
+        "en": "Does typed-decision reliability measured on one task carry over to new tasks, versions and runs?",
+        "zh": "在一个任务上测得的类型化决策可靠性,能延续到新任务、新版本、新运行吗?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "Typed decision APIs let a program ask a language model a yes/no question",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.40528v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "testing each assumption on 13 released systems",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.40528v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2611.40528v1",
+      "source_abstract_sha256": "bfc44d4cdedbf98f5ce52212978711633b4e94b36562dbdf1b7b96053335553e"
+    },
+    {
+      "arxiv_id": "2611.40523",
+      "title": "SCAPE: Condition-Checked Story Graphs for Interactive Video World Models",
+      "authors": [
+        "Chanyeong Lim",
+        "Sumin Lee",
+        "Eunji Lee",
+        "Hyuk-Jae Lee",
+        "Nam-Joon Kim"
+      ],
+      "affiliations": [
+        "Seoul National University"
+      ],
+      "first_submitted": "2026-11-30",
+      "updated": "2026-11-30",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.40523",
+      "reviewed_url": "https://arxiv.org/abs/2611.40523v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.40523v1",
+      "arxiv_categories": [
+        "cs.HC",
+        "cs.CV"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "related",
+      "tags": [
+        "applications",
+        "video-generation",
+        "agents"
+      ],
+      "summary": {
+        "en": "Interactive video world models drift from authored stories; SCAPE compiles a story into a graph, staged cue prompts and scene key images, then lets the controller stage transitions: only the current scene's outgoing edges are allowed, cues steer a landmark into view, and a separate typed decision model (Perplexity Decider V1.1, answering a multiple-choice scale in ~0.9s) verifies the player has reached the landmark before the scene switches, branching on which landmark is being approached. A decision-model-in-the-loop application; no hosted Jev.",
+        "zh": "交互式视频世界模型容易偏离剧本;SCAPE 把故事文本编译成故事图、分阶段提示与场景关键图,控制器据此导演转场:只放行当前场景的出边,用提示把转场地标引入画面,再由独立的类型化决策模型(Perplexity Decider V1.1,约 0.9 秒答一道多选刻度题)确认玩家已抵达地标才切换场景,分叉处先判断玩家接近的是哪个地标。决策模型进环的应用;未用托管 Jev。"
+      },
+      "problem": {
+        "en": "How can an interactive video world model be steered to follow an authored story?",
+        "zh": "交互式视频世界模型如何被引导按作者给定的故事行进?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "a separate decision model checks that the player has reached the landmark",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.40523v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "SCAPE generates the graph, staged cue prompts, and scene key images",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.40523v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2611.40523v1",
+      "source_abstract_sha256": "6076c63f67488f9aa5689d98d05fd53be758f553aa6193c962c8ce4ced24f92b"
+    },
+    {
+      "arxiv_id": "2611.40165",
+      "title": "ArtiFix: Localizing and Repairing Artifacts in AI-Generated Videos",
+      "authors": [
+        "Henry Kam",
+        "Jenna Kang",
+        "Niall L. Williams",
+        "Sai Qian Zhang",
+        "Qi Sun"
+      ],
+      "affiliations": [
+        "New York University",
+        "Barnard College"
+      ],
+      "first_submitted": "2026-11-29",
+      "updated": "2026-11-29",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.40165",
+      "reviewed_url": "https://arxiv.org/abs/2611.40165v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.40165v1",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "related",
+      "tags": [
+        "applications",
+        "video-generation",
+        "evaluation"
+      ],
+      "summary": {
+        "en": "ArtiFix repairs local artifacts (extra fingers, warped logos) from the video alone: a lightweight localizer masks the region and an inpainting model rebuilds it conditioned on the surrounding video and a reference cutout, with cost scaling by repair-region size. For preference tuning of the inpainter on its own samples it ranks candidates with Video Jev - a Jev-style typed decision model (Hugging Face) that answers yes/no questions about a video with probabilities - improving observer-rated repair quality without losing preservation. Jev-style decision model as the reward signal; hosted TypeSafe Jev not used.",
+        "zh": "ArtiFix 只凭视频本身修复局部瑕疵(多指、扭曲标志):轻量定位器圈出区域,修复模型以周边视频和原物裁剪为条件重建,成本随修复区域大小伸缩。为在自采样上做偏好调优,它用 Video Jev——一个 Jev 式类型化决策模型(Hugging Face),对视频回答带概率的是/否问题——给修复候选排序,在不损失保持度的前提下提升人评修复质量。Jev 式决策模型充当奖励信号;未用托管 TypeSafe Jev。"
+      },
+      "problem": {
+        "en": "Can a local artifact in an AI-generated video be repaired without regenerating the whole clip?",
+        "zh": "AI 生成视频中的局部瑕疵,能否不整段重生成地修复?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "a video realism model, provides a useful signal for ranking repair candidates",
+          "location": "paper full text (§1, repair-candidate ranking)",
+          "source_url": "https://arxiv.org/abs/2611.40165v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "improving the observer-rated repair quality",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.40165v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2611.40165v1",
+      "source_abstract_sha256": "68d5e9dfc410a7421575c9c643370a1db20561019bd779a930913736fb862f3f"
+    },
+    {
+      "arxiv_id": "2611.39947",
+      "title": "Clone-Invariant Choice Heads: Eliminating Option-Splitting Bias in Single-Pass Typed Decision Models",
+      "authors": [
+        "Farjan Ahmmed",
+        "Izaz Ahmmed Tuhin"
+      ],
+      "affiliations": [
+        "Daffodil International University"
+      ],
+      "first_submitted": "2026-11-29",
+      "updated": "2026-11-29",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.39947",
+      "reviewed_url": "https://arxiv.org/abs/2611.39947v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.39947v1",
+      "arxiv_categories": [
+        "cs.LG"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "security",
+      "relation_level": "related",
+      "tags": [
+        "security",
+        "bias",
+        "architecture",
+        "robustness"
+      ],
+      "summary": {
+        "en": "Diagnoses option-splitting bias in single-pass typed decision models: injecting m=5 paraphrased clones of a distractor dilutes target confidence and flips decisions (accuracy 96% to 57%, up to 47% decision-flip rate), and scalar temperature scaling cannot undo the IIA rank inversions. The paper separates Level-1 softmax partition crowding from Level-2 cross-option attention entanglement and proposes Gram-Choice-Head (orthogonal similarity-gated routing over choice heads). Evaluated on open models (Laya-421M, Qwen3-0.6B-RLCD, Jeva-4B) across CLINC150/Banking77/OpenDecisions: up to +24% accuracy under attack with clean accuracy preserved.",
+        "zh": "诊断单遍类型化决策模型的选项分裂偏置:注入 m=5 个释义克隆干扰项会稀释目标置信度并翻转决策(准确率 96%→57%,决策翻转率最高 47%),标量温度缩放无法挽回 IIA 排序反转。论文区分第一层 softmax 分区拥挤与第二层跨选项注意力纠缠,提出 Gram-Choice-Head(选择头上的正交相似度门控路由)。在开放模型(Laya-421M、Qwen3-0.6B-RLCD、Jeva-4B)与 CLINC150/Banking77/OpenDecisions 上评估:攻击下最高 +24% 准确率且不伤干净基线。"
+      },
+      "problem": {
+        "en": "Why do paraphrased duplicate options flip single-pass decision models, and how do we fix it?",
+        "zh": "释义重复的选项为何会翻转单遍决策模型,又该如何修复?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "Single-pass System-1 typed decision models",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.39947v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "dropping accuracy up to 39.0% (96.0% to 57.0%)",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.39947v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [
+        {
+          "url": "https://github.com/shejanahmmed/gram-choice-head",
+          "source_url": "https://arxiv.org/abs/2611.39947v1",
+          "source_location": "paper full text ('Code & Benchmarks:')",
+          "verified_on": "2026-12-02",
+          "verification": "Author-linked repository; GitHub API/HTML confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2611.39947v1",
+      "source_abstract_sha256": "44646eead4853ced2fed30e740747290c635b5dec465d058067399ffe029dab1"
+    },
+    {
+      "arxiv_id": "2611.39842",
+      "title": "Osler: Open Medical Decision Models and MedDecide-Bench",
+      "authors": [
+        "Abhinand Balachandran"
+      ],
+      "affiliations": [
+        "Georgia Institute of Technology"
+      ],
+      "first_submitted": "2026-11-29",
+      "updated": "2026-11-29",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.39842",
+      "reviewed_url": "https://arxiv.org/abs/2611.39842v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.39842v1",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "related",
+      "tags": [
+        "applications",
+        "medicine",
+        "benchmark"
+      ],
+      "summary": {
+        "en": "Routine medical work (verify discharge-summary diagnoses, assign MS-DRG, screen trial eligibility) is bounded decisions over noisy text. Osler-9B/4B are Apache-2.0 non-generative decision models trained with per-item weighting, dynamic option-count augmentation and anti-forgetting to counter the two known failure modes - general-QA drop and collapse past 26 options when codes go from one to two letters. Ships MedDecide-Bench (EHR-grounded) and compares 14 open decision models (d3-flash, MedDecider, JEV-9B, elephant-1, d1-2B and more); hosted TypeSafe Jev is not among them.",
+        "zh": "常规医疗工作(核对出院诊断、分配 MS-DRG、筛查试验入组)本质上是噪声文本上的有界决策。Osler-9B/4B 是 Apache-2.0 非生成式决策模型,用逐项加权、动态选项数增广与抗遗忘训练,针对两大已知失败模式——通用医疗问答掉分、选项代码从一位变两位后超过 26 项即崩溃。附带 MedDecide-Bench(病历接地)并对比 14 个开放决策模型(d3-flash、MedDecider、JEV-9B、elephant-1、d1-2B 等);不含托管 TypeSafe Jev。"
+      },
+      "problem": {
+        "en": "What does it take to build open medical decision models that survive real EHR notes?",
+        "zh": "怎样的开放医疗决策模型才能扛住真实电子病历?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "Osler-9B (8.39B, non-generative) and Osler-4B (4.55B), Apache-2.0",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.39842v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "general medical QA drops 2-4 points",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.39842v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [
+        {
+          "url": "https://github.com/abhinand5/MedDecide",
+          "source_url": "https://arxiv.org/abs/2611.39842v1",
+          "source_location": "paper full text ('Code: github.com/abhinand5/MedDecide')",
+          "verified_on": "2026-12-02",
+          "verification": "Author-linked repository; GitHub API/HTML confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2611.39842v1",
+      "source_abstract_sha256": "5bc7b3ec258d9c8ffad308cac1418aaa359b4e1c2d139f66f97b2e9274629429"
+    },
+    {
+      "arxiv_id": "2611.39712",
+      "title": "Rules of Thumb for Decision Models: What Makes Performance Better (or Worse)",
+      "authors": [
+        "Benjamin Jacob Bodner"
+      ],
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "first_submitted": "2026-11-29",
+      "updated": "2026-11-29",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.39712",
+      "reviewed_url": "https://arxiv.org/abs/2611.39712v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.39712v1",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "evaluation",
+      "relation_level": "direct",
+      "tags": [
+        "evaluation",
+        "prompting",
+        "best-practices"
+      ],
+      "summary": {
+        "en": "A 60-technique screening on hosted TypeSafe Jev (jev-1.13), re-tested on 12 datasets (8 public, 4 private) with 8 decision models and 4 local models. Sturdy findings: adding nearest-neighbour labelled examples gains 6-11 points on Jev; one-line descriptions for vague or invented option names gain 10.7-25.0 points; wording changes (personas, politeness, capitals) move accuracy less than 2 points. The paper frames the rest as 'information, not instructions' - what helps is adding evidence the model lacks, not phrasing. Covers majority-label pull and within-item splits of demonstration harm on typed APIs.",
+        "zh": "先在托管 TypeSafe Jev(jev-1.13)上筛 60 种技巧,再在 12 个数据集(8 公开 4 私有)、8 个决策模型和 4 个本地模型上复测关键项。稳健结论:加近邻有标注样本在 Jev 上涨 6–11 分;为含糊或自造的选项名各加一行描述涨 10.7–25.0 分;改措辞(人设、礼貌用语、大小写)不足 2 分。全文主旨是\"加信息,而非改指令\"——有效的是补上模型缺的证据,不是修辞。另覆盖类型化 API 上多数标签牵引与同条目内演示伤害的拆分。"
+      },
+      "problem": {
+        "en": "Which request-level changes actually make typed decision models more accurate?",
+        "zh": "对请求做哪些改动,才能真正提升类型化决策模型的准确率?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "We screened 60 techniques on TypeSafe's Jev",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.39712v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "a one-line description per option added 10.7 to 25.0 points on Jev",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.39712v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [
+        {
+          "url": "https://github.com/BjBodner/decision-levers",
+          "source_url": "https://arxiv.org/abs/2611.39712v1",
+          "source_location": "paper full text ('publicly available at')",
+          "verified_on": "2026-12-02",
+          "verification": "Author-linked repository; GitHub API/HTML confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2611.39712v1",
+      "source_abstract_sha256": "40f014e7489b0007c5900424afb5b2c5707e30ef074f4b22e59a0ffefe6f7295"
+    },
+    {
+      "arxiv_id": "2611.39674",
+      "title": "One Offset, Many Models: A Weight-Space Audit of Decision Models",
+      "authors": [
+        "Quy-Anh Dang",
+        "Chris Ngo"
+      ],
+      "affiliations": [
+        "Knovel Engineering Lab"
+      ],
+      "first_submitted": "2026-11-29",
+      "updated": "2026-11-29",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.39674",
+      "reviewed_url": "https://arxiv.org/abs/2611.39674v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.39674v1",
+      "arxiv_categories": [
+        "cs.CL"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "architecture",
+      "relation_level": "related",
+      "tags": [
+        "architecture",
+        "model-merging",
+        "evaluation"
+      ],
+      "summary": {
+        "en": "Audits 31 releases from 26 groups (bases Qwen3.5-4B/2B, Gemma-4-E4B) with the Offset Split: replace each changed matrix's update by its prompt-independent mean effect (a constant offset) and keep the input-dependent remainder. The offset alone plateaus at +4.5..10.7 Decision-Index points in 20 of 22 gaining releases - sufficient but not necessary (removing it keeps a median 94% of gain) - and different groups' offsets point the same way and transfer. Open-release weight-space study on the Decision Index and JevBench; hosted Jev is out of scope by construction.",
+        "zh": "用 Offset Split 审计 26 个团队的 31 个发布(底座 Qwen3.5-4B/2B、Gemma-4-E4B):把每个被改矩阵的更新替换为其与提示无关的平均效应(常数偏移),保留依赖输入的余项。单靠偏移即可在 22 个有增益发布中的 20 个上达到 +4.5..10.7 个 Decision Index 点的平台——充分而非必要(去掉它仍保留中位 94% 增益)——且不同团队的偏移方向一致、可迁移。基于 Decision Index 与 JevBench 的开放发布权重空间研究;托管 Jev 不在对象之列。"
+      },
+      "problem": {
+        "en": "What do the dozens of separately trained open decision-model releases share in weight space?",
+        "zh": "几十个各自训练的开放决策模型发布,在权重空间里到底共享什么?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "Offset Split replaces a release's weight update at every changed matrix",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.39674v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "offset alone reaches a plateau: +4.5 to +10.7 points",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.39674v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2611.39674v1",
+      "source_abstract_sha256": "74640a182ef44147e0accaec6cb7d9078fe675525d858747f8a69adb76aa9fd0"
+    },
+    {
+      "arxiv_id": "2611.39382",
+      "title": "EpiArb: Hierarchy Residuals for Selective Cascades in Schema Decision Models",
+      "authors": [
+        "Shaojie Zhang",
+        "Yue Yu",
+        "Yu Zhang"
+      ],
+      "affiliations": [
+        "Southern University of Science and Technology",
+        "Peng Cheng Laboratory"
+      ],
+      "first_submitted": "2026-11-29",
+      "updated": "2026-11-29",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.39382",
+      "reviewed_url": "https://arxiv.org/abs/2611.39382v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.39382v1",
+      "arxiv_categories": [
+        "cs.AI"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "calibration",
+      "relation_level": "related",
+      "tags": [
+        "calibration",
+        "cascades",
+        "agents"
+      ],
+      "summary": {
+        "en": "Cascades escalate based on the readout's scalar confidence, but confidence only says THAT the readout is unsure, not WHERE evidence points. EpiArb measures head-readout conflict as a hierarchy residual and argues cascade signals should be judged by escalate gain (fast model wrong, CoT model right), not error detection. Evaluated with open System 1 models (Clef-flash 9B primary, StartLux 4B, Open-Jev 0.4B) against CoT Systems 2; the residual's magnitude ranks escalate gain better than confidence, with a conservative gate protecting weaker models. Positioned against REFLEX and JEV-as-a-Judge among decision-model cascades.",
+        "zh": "级联用读出头的标量置信度决定升级,但置信度只说明读出头\"不确定\",不指出证据指向何方。EpiArb 把头-读出头冲突度量为层级残差,主张级联信号应按\"升级增益\"(快模型错、CoT 模型对)排序评价,而非检出错误。以开放 System 1 模型(Clef-flash 9B 为主,加 StartLux 4B、Open-Jev 0.4B)对 CoT System 2 评估;残差幅值比置信度更好地排序升级增益,保守门保护弱模型。与 REFLEX、JEV-as-a-Judge 同列决策模型级联工作。"
+      },
+      "problem": {
+        "en": "What signal should decide when a fast decision model escalates to a reasoning model?",
+        "zh": "该用什么信号决定快决策模型何时升级到推理模型?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "Schema decision models score typed candidate answers in one forward pass",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.39382v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "residual ranks escalate gain better on every wash-out-prone suite",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.39382v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2611.39382v1",
+      "source_abstract_sha256": "9be946b1f9d6a720e2554103679422ea75e4576834477f6a0652647f27705d07"
+    },
+    {
+      "arxiv_id": "2611.39088",
+      "title": "When Jev Helps and Hurts: Delegating High-Level Decisions in LLM Agent Workflows",
+      "authors": [
+        "Tongxi Wu",
+        "Kai Chen",
+        "Yukun Wang",
+        "Xinfeng Li",
+        "Yanqi Bao",
+        "Yang Gao"
+      ],
+      "affiliations": [
+        "Nanjing University",
+        "The Hong Kong Polytechnic University",
+        "Horizon Robotics"
+      ],
+      "first_submitted": "2026-11-28",
+      "updated": "2026-11-28",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.39088",
+      "reviewed_url": "https://arxiv.org/abs/2611.39088v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.39088v1",
+      "arxiv_categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "agents",
+      "relation_level": "direct",
+      "tags": [
+        "agents",
+        "delegation",
+        "evaluation"
+      ],
+      "summary": {
+        "en": "Organises ten high-level decision functions (route, verify, select-tool, judge-done and so on) and evaluates delegating each to Jev at chosen points, across six host LLMs on OfficeQA Pro, ALFWorld and SpreadsheetBench. Jev narrows capability gaps for weak hosts, but the same delegated decision can help one host and hurt another, and its effect can reverse across workflows; stacking more delegated decisions rarely adds accuracy or saves host tokens even when the first one helped. Ends with a per-host, per-workflow recipe for choosing which decisions to delegate.",
+        "zh": "整理出十类高层决策函数(路由、校验、选工具、判完成等),在 OfficeQA Pro、ALFWorld、SpreadsheetBench 上,评估在选定节点把决策交给 Jev 的效果,宿主覆盖六个 LLM。Jev 能缩小弱宿主的能力差距,但同一个被委托的决策可能帮一个宿主、伤另一个宿主,跨工作流甚至反向;即便首个委托有效,叠加更多委托也很少再提升准确率或省下宿主 token。结论是一份按宿主×工作流选择委托点的配方。"
+      },
+      "problem": {
+        "en": "When does delegating an agent workflow's judgment calls to Jev actually pay off?",
+        "zh": "把智能体工作流中的判断交给 Jev,什么时候才真的划算?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "Jev, a specialized System One model, can handle such judgments",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.39088v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "delegation gains depend on the host and workflow",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.39088v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [
+        {
+          "url": "https://github.com/0xCavaliers/Jev_Workflow",
+          "source_url": "https://arxiv.org/abs/2611.39088v1",
+          "source_location": "paper full text ('Code is available at')",
+          "verified_on": "2026-12-02",
+          "verification": "Author-linked repository; GitHub API/HTML confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2611.39088v1",
+      "source_abstract_sha256": "ca0f61691691d2d84ebe8ed4a5b9be2a500ce5cc7a793658f970ad0b1e7e06d5"
+    },
+    {
+      "arxiv_id": "2611.38951",
+      "title": "Decision Models for Financial NLP: A Benchmark of Jev and OpenAI's Decisions API",
+      "authors": [
+        "Xingyuan Liu",
+        "Allen H. Huang",
+        "Yi Yang"
+      ],
+      "affiliations": [
+        "The University of Hong Kong",
+        "The Hong Kong University of Science and Technology"
+      ],
+      "first_submitted": "2026-11-28",
+      "updated": "2026-11-28",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.38951",
+      "reviewed_url": "https://arxiv.org/abs/2611.38951v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38951v1",
+      "arxiv_categories": [
+        "cs.CL"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "evaluation",
+      "relation_level": "direct",
+      "tags": [
+        "applications",
+        "finance",
+        "evaluation",
+        "benchmark"
+      ],
+      "summary": {
+        "en": "Benchmarks two emerging decision models - TypeSafe's Jev (jev-1.13.0, Choice output format) and GPT-6 Luna (OpenAI's Decisions API) - across 21 financial tasks: text and text-pair classification, earnings-surprise and stock-movement prediction. Zero-shot decision models beat embedding-based classifiers on 12 of 13 single-text tasks, though task-tuned encoders still win on their specialities; on financial outcome prediction they barely beat simple baselines. With per-call costs far below LLMs, the authors read this as a fit for high-volume low-stakes financial text decisions.",
+        "zh": "对两个新兴决策模型——TypeSafe 的 Jev(jev-1.13.0,Choice 输出格式)与 GPT-6 Luna(OpenAI Decisions API)——在 21 个金融任务上做系统基准:文本/文本对分类、盈余惊喜与股价走向预测。零样本决策模型在 13 个单文本任务中的 12 个上胜过嵌入分类器,但任务微调的编码器在自身专长上仍更强;在金融结果预测上仅略胜简单基线。考虑到每次调用的成本远低于 LLM,作者认为它们适合海量低风险的金融文本决策。"
+      },
+      "problem": {
+        "en": "Are decision models ready for financial-text classification and outcome-prediction tasks?",
+        "zh": "决策模型能否胜任金融文本分类与结果预测任务?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "a systematic benchmark of two emerging decision models, Jev and GPT-6 Luna",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.38951v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "outperform embedding-based classifiers on 12 of 13",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.38951v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2611.38951v1",
+      "source_abstract_sha256": "e2706f0063e780701349300b8827cfd6e7d1ad3f24a365902bfccc8c8a3a49db"
+    },
+    {
+      "arxiv_id": "2611.38866",
+      "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+      "authors": [
+        "Geewook Kim"
+      ],
+      "affiliations": [
+        "NAVER Cloud AI"
+      ],
+      "first_submitted": "2026-11-28",
+      "updated": "2026-11-28",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.38866",
+      "reviewed_url": "https://arxiv.org/abs/2611.38866v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38866v1",
+      "arxiv_categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "architecture",
+      "relation_level": "related",
+      "tags": [
+        "architecture",
+        "grounding",
+        "efficiency"
+      ],
+      "summary": {
+        "en": "Robots and web agents act by pointing, yet VLMs point by generating coordinate tokens sequentially. The paper shows a VLM that writes coordinates as digits is already a pointing decision model: all 111 next-digit prefixes per axis are known before generation, so reading them as short continuations of the same image+instruction yields a full distribution over the axis in one pass - with self-consistency checks (axis agreement, resolution sharpening) catching wrong points. Compares released open decision/pointing models (d3-nano, pplx-decider, MJev-Spatial, GUI-Decisions, Intern-Decision) at far lower cost; no hosted Jev.",
+        "zh": "机器人与网页智能体靠指向行动,但 VLM 要逐个生成坐标 token。本文证明以数字书写坐标的 VLM 本身就是指向决策模型:每个坐标轴的 111 个下一数位前缀在生成前全部已知,把它们当作同一\"图+指令\"的短续接读出,一次前向即得到整轴分布;自洽检查(两轴一致、分辨率收敛)再兜住错误点。与已发布的开放决策/指向模型(d3-nano、pplx-decider、MJev-Spatial、GUI-Decisions、Intern-Decision)对比,成本低得多;未用托管 Jev。"
+      },
+      "problem": {
+        "en": "Can a VLM point accurately without decoding coordinate tokens one at a time?",
+        "zh": "VLM 能否不逐 token 解码坐标就实现精准指向?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "A decision model instead scores every answer in one forward pass",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.38866v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "writes coordinates as digits is already an accurate pointing decision model",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.38866v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [
+        {
+          "url": "https://github.com/naver-ai/ReadPoint",
+          "source_url": "https://arxiv.org/abs/2611.38866v1",
+          "source_location": "paper full text (metadata block, '[Code]github.com/naver-ai/ReadPoint')",
+          "verified_on": "2026-12-02",
+          "verification": "Author-linked repository; GitHub API/HTML confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2611.38866v1",
+      "source_abstract_sha256": "1c037624720dd646a9684ef5109ae6c0685026c690229817bc747f413b4a9041"
+    },
+    {
+      "arxiv_id": "2611.38857",
+      "title": "BeliefNav: Deferred-Commitment Beliefs with a Structured Decision Model for Recoverable Vision-and-Language Navigation",
+      "authors": [
+        "Shenyan Guo",
+        "Yuming Huang",
+        "Yu Zhang"
+      ],
+      "affiliations": [
+        "University of Macau"
+      ],
+      "first_submitted": "2026-11-28",
+      "updated": "2026-11-28",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.38857",
+      "reviewed_url": "https://arxiv.org/abs/2611.38857v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38857v1",
+      "arxiv_categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "agents",
+      "relation_level": "direct",
+      "tags": [
+        "agents",
+        "navigation",
+        "vision"
+      ],
+      "summary": {
+        "en": "Recoverable vision-and-language navigation: instead of committing to instruction progress at each observation, BeliefNav maintains a joint belief over the current stage and over viewpoints where the agent may have left the route. Visual Jev (open adapter on Qwen3-VL-4B) scores camera views and initial relevance; hosted text Jev re-evaluates stages, pairwise preferences and route continuations; a Gaussian mixture preserves disagreement, a ray-guided comparison can revise rankings or stay unresolved, and a neutral reference corrects branching mass. On the 100-episode R2R-CE subset: 50.0% success / 29.8% SPL, +18pp over visual reassessment, recovering to the route in 13 of 49 deviation episodes.",
+        "zh": "可恢复的视觉-语言导航:不在每次观察时就把指令进度定死,BeliefNav 对当前阶段以及可能离线的视点联合维护信念。Visual Jev(Qwen3-VL-4B 上的开放适配器)给各视角与初始相关性打分;托管文本 Jev 复评阶段、成对偏好与可选续路;高斯混合保留分歧,射线引导的比较可改排序或保持未决,中性参照修正分叉引入的质量。100 集 R2R-CE 子集上:成功率 50.0%、SPL 29.8%,比视觉重评高 18 个百分点,49 个偏离集中 13 个能回到参考路线。"
+      },
+      "problem": {
+        "en": "How can a navigation agent keep open the possibility that it has already left the correct route?",
+        "zh": "导航智能体如何保留\"可能早已偏离正确路线\"这一可能性?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "maintains a joint belief over the current stage and the viewpoints",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.38857v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "raises success by 4 percentage points with VLM logits and 12 with Jev",
+          "location": "paper full text (abstract-adjacent summary, §1)",
+          "source_url": "https://arxiv.org/abs/2611.38857v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [
+        {
+          "url": "https://github.com/yuminhhuang/BeliefNav",
+          "source_url": "https://arxiv.org/abs/2611.38857v1",
+          "source_location": "paper full text ('The code is available at')",
+          "verified_on": "2026-12-02",
+          "verification": "Author-linked repository; GitHub API/HTML confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2611.38857v1",
+      "source_abstract_sha256": "82f31777bc00b0750c50b078ea803a3172829fb5403be3c6755c422eeae0d3dc"
+    },
+    {
+      "arxiv_id": "2611.38709",
+      "title": "Fast Decisions, Hidden Risks: Measuring the Security Portrait of System One Model Applications from Jev and Beyond",
+      "authors": [
+        "Bo Li",
+        "Yue Yang",
+        "Xin Zheng",
+        "David Lemphers",
+        "Shirui Pan",
+        "Xingliang Yuan",
+        "Yujin Huang"
+      ],
+      "affiliations": [
+        "Griffith University",
+        "Maincode",
+        "RMIT University",
+        "The University of Melbourne",
+        "Adelaide University"
+      ],
+      "first_submitted": "2026-11-28",
+      "updated": "2026-11-28",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.38709",
+      "reviewed_url": "https://arxiv.org/abs/2611.38709v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38709v1",
+      "arxiv_categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "security",
+      "relation_level": "related",
+      "tags": [
+        "security",
+        "measurement",
+        "applications"
+      ],
+      "summary": {
+        "en": "First systematic measurement of security vulnerabilities in System One model applications 'from Jev and beyond': since TypeSafe AI released Jev in September 2026, developers use such models to gate actions, route requests and screen content. Analyses 1,359 reported vulnerabilities across the ecosystem (enumerating Jev, Kev, Bespoke-Nimble and other providers), characterising the vulnerability landscape and root causes, examining developer responses and six mitigation-strategy classes, and studying the security-versus-functionality trade-offs that leave residual risk. Application-layer security measurement; hosted Jev itself is not red-teamed by the authors.",
+        "zh": "首个对\"从 Jev 到更多\"System One 模型应用安全漏洞的系统测量:自 TypeSafe AI 2026 年 9 月发布 Jev 以来,开发者用这类模型做动作门控、请求路由与内容筛查。论文分析生态中的 1,359 个已报告漏洞(枚举 Jev、Kev、Bespoke-Nimble 等提供方),刻画漏洞版图与根因,考察开发者回应与六类缓解策略,并研究留下残余风险的安全-功能权衡。属应用层安全测量;作者未对托管 Jev 本身做红队测试。"
+      },
+      "problem": {
+        "en": "What security vulnerabilities arise when applications embed System One models like Jev?",
+        "zh": "应用嵌入 Jev 等 System One 模型后,会出现哪些安全漏洞?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "the first systematic measurement study of security vulnerabilities",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.38709v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "System One models to gate actions, route requests, and screen content",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.38709v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-02",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2611.38709v1",
+      "source_abstract_sha256": "930cb3a18cb8e30ea4f4c2f125603b5fc13d294186e3ca068a3a4df88b479635"
+    },
     {
       "arxiv_id": "2611.37664",
       "title": "A Comparative Reproducibility Study of Jev and Leading Reranking Models",

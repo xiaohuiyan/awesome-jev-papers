@@ -12,9 +12,9 @@ This reading list asks a concrete question: given context and a set of options, 
 
 | Papers | Direct Jev | Related methods | Foundations | With verified code |
 | ---: | ---: | ---: | ---: | ---: |
-| **512** | 288 | 220 | 4 | 178 |
+| **533** | 296 | 233 | 4 | 187 |
 
-Updated **2026-12-01** · Main window **2025-10-16–2026-11-27** (first submission)
+Updated **2026-12-02** · Main window **2025-10-16–2026-11-30** (first submission)
 
 [Start with ten papers](#recommended-reading) · [Browse by question](#category-index) · [Foundations](#foundations) · [Data and maintenance](#reuse-and-updates)
 
@@ -50,12 +50,12 @@ Suggested path: **assess the evidence → compare capabilities → understand mo
 
 | Your question | Topic | Direct / related | Total |
 | --- | --- | ---: | ---: |
-| How do we train a model specifically to choose? | [Model architectures and training](#architecture) | 26 / 63 | 89 |
-| When are fast decisions good enough? | [Benchmarks and comparative evaluation](#evaluation) | 59 / 23 | 82 |
-| Can we trust the model's confidence? | [Calibration, reliability and selective decisions](#calibration) | 19 / 24 | 43 |
-| When should an agent search, use a tool, or delegate? | [Search, memory, tools and agent decisions](#agents) | 51 / 29 | 80 |
-| Can phrasing, option order, or attacks change the decision? | [Security, robustness and decision bias](#security) | 56 / 20 | 76 |
-| How do quality and speed trade off in real workflows? | [Domain applications and deployment efficiency](#applications) | 77 / 61 | 138 |
+| How do we train a model specifically to choose? | [Model architectures and training](#architecture) | 27 / 65 | 92 |
+| When are fast decisions good enough? | [Benchmarks and comparative evaluation](#evaluation) | 61 / 24 | 85 |
+| Can we trust the model's confidence? | [Calibration, reliability and selective decisions](#calibration) | 20 / 26 | 46 |
+| When should an agent search, use a tool, or delegate? | [Search, memory, tools and agent decisions](#agents) | 54 / 29 | 83 |
+| Can phrasing, option order, or attacks change the decision? | [Security, robustness and decision bias](#security) | 56 / 23 | 79 |
+| How do quality and speed trade off in real workflows? | [Domain applications and deployment efficiency](#applications) | 78 / 66 | 144 |
 
 Each paper has one primary category; 4 foundations are listed separately. Categories group direct Jev work before related methods, with newest first submissions first within each group. Entries keep published date, authors, affiliations, problem, and contribution; affiliations come from the papers themselves (HTML full text or PDF first page), and 31 papers that state none omit the field. Full author lists, tags, and verification records live in the [evidence ledger](docs/EVIDENCE.md) and [BibTeX](references.bib).
 
@@ -66,8 +66,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 26
+### Direct Jev · 27
 
+<a id="paper-2611-40633"></a>
+#### [Tractus: Fast Dual-Mode Decision Foundation Models with Temperature-Guided Deliberation](https://arxiv.org/abs/2611.40633v1) · [PDF](https://arxiv.org/pdf/2611.40633v1) · [Code](https://github.com/XieShaocong33Ethan/Tractus)
+- **📅 Published**: 2026-11-30 (v1)
+- **👥 Authors**: Shaocong Xie; Zhiming Fang
+- **🏢 Affiliations**: University of Shanghai for Science and Technology
+- **🎯 Problem**: Can one checkpoint act both as a fast single-pass scorer and as a reasoning model?
+- **💡 Contribution**: Open decision-foundation-model family (0.8B-9B on Qwen3.5) that keeps one checkpoint per scale but two modes: Tractus-decision scores every candidate in a single prefill pass through a 99.9% smaller readout, while Tractus continues over the same KV prefix into chain-of-thought when needed. Mode choice is Thermostasis, an analytic temperature-free mechanism (logit softcapping, shift-invariant centering). On JevBench-231 and the Decision Index, hosted Jev 1.14 and GPT-6 Luna Decisions sit in the comparison tables as external full-split APIs; Tractus reaches 90.91% on JevBench at 9B with 38.1% fewer tokens than unconstrained reasoning.
+---
 <a id="paper-2611-35411"></a>
 #### [Bayesian Language Decision: Looking Back and Planning Ahead](https://arxiv.org/abs/2611.35411v1) · [PDF](https://arxiv.org/pdf/2611.35411v1)
 - **📅 Published**: 2026-11-26 (v1)
@@ -276,8 +284,24 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: What does an open-weight decision foundation model family need to serve reusable software judgments?
 - **💡 Contribution**: An open-weight family of decision foundation models that turns a textual state and runtime-defined questions into typed probability distributions through a Choice, Noul and Score interface, so applications can specify outcomes at inference time and compose predictions into agents and workflows without autoregressive text generation. Six models cover bidirectional-encoder and causal-decoder architectures, including a workflow specialist; training draws on verifiable tasks, natural-language annotations and workflow adaptation. Against the official Jev 1.13.0 service, English and multilingual Laya, Decider, three Kev sizes and untuned Qwen3.5 references, Lux-9B reaches 84.17% on explicit decisions and 91.25% on inference with a weighted overall score of 77.22%. Jev 1.13.0 still leads overall and on composition, reading and transfer, and is better calibrated (ECE 3.35% against 5.56%); the authors also point to gaps in composition, transfer and probability calibration.
 ---
-### Related model / method · 63
+### Related model / method · 65
 
+<a id="paper-2611-39674"></a>
+#### [One Offset, Many Models: A Weight-Space Audit of Decision Models](https://arxiv.org/abs/2611.39674v1) · [PDF](https://arxiv.org/pdf/2611.39674v1)
+- **📅 Published**: 2026-11-29 (v1)
+- **👥 Authors**: Quy-Anh Dang; Chris Ngo
+- **🏢 Affiliations**: Knovel Engineering Lab
+- **🎯 Problem**: What do the dozens of separately trained open decision-model releases share in weight space?
+- **💡 Contribution**: Audits 31 releases from 26 groups (bases Qwen3.5-4B/2B, Gemma-4-E4B) with the Offset Split: replace each changed matrix's update by its prompt-independent mean effect (a constant offset) and keep the input-dependent remainder. The offset alone plateaus at +4.5..10.7 Decision-Index points in 20 of 22 gaining releases - sufficient but not necessary (removing it keeps a median 94% of gain) - and different groups' offsets point the same way and transfer. Open-release weight-space study on the Decision Index and JevBench; hosted Jev is out of scope by construction.
+---
+<a id="paper-2611-38866"></a>
+#### [Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models](https://arxiv.org/abs/2611.38866v1) · [PDF](https://arxiv.org/pdf/2611.38866v1) · [Code](https://github.com/naver-ai/ReadPoint)
+- **📅 Published**: 2026-11-28 (v1)
+- **👥 Authors**: Geewook Kim
+- **🏢 Affiliations**: NAVER Cloud AI
+- **🎯 Problem**: Can a VLM point accurately without decoding coordinate tokens one at a time?
+- **💡 Contribution**: Robots and web agents act by pointing, yet VLMs point by generating coordinate tokens sequentially. The paper shows a VLM that writes coordinates as digits is already a pointing decision model: all 111 next-digit prefixes per axis are known before generation, so reading them as short continuations of the same image+instruction yields a full distribution over the axis in one pass - with self-consistency checks (axis agreement, resolution sharpening) catching wrong points. Compares released open decision/pointing models (d3-nano, pplx-decider, MJev-Spatial, GUI-Decisions, Intern-Decision) at far lower cost; no hosted Jev.
+---
 <a id="paper-2611-37474"></a>
 #### [JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search](https://arxiv.org/abs/2611.37474v1) · [PDF](https://arxiv.org/pdf/2611.37474v1)
 - **📅 Published**: 2026-11-27 (v1)
@@ -781,8 +805,24 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 59
+### Direct Jev · 61
 
+<a id="paper-2611-39712"></a>
+#### [Rules of Thumb for Decision Models: What Makes Performance Better (or Worse)](https://arxiv.org/abs/2611.39712v1) · [PDF](https://arxiv.org/pdf/2611.39712v1) · [Code](https://github.com/BjBodner/decision-levers)
+- **📅 Published**: 2026-11-29 (v1)
+- **👥 Authors**: Benjamin Jacob Bodner
+- **🏢 Affiliations**: Independent Researcher
+- **🎯 Problem**: Which request-level changes actually make typed decision models more accurate?
+- **💡 Contribution**: A 60-technique screening on hosted TypeSafe Jev (jev-1.13), re-tested on 12 datasets (8 public, 4 private) with 8 decision models and 4 local models. Sturdy findings: adding nearest-neighbour labelled examples gains 6-11 points on Jev; one-line descriptions for vague or invented option names gain 10.7-25.0 points; wording changes (personas, politeness, capitals) move accuracy less than 2 points. The paper frames the rest as 'information, not instructions' - what helps is adding evidence the model lacks, not phrasing. Covers majority-label pull and within-item splits of demonstration harm on typed APIs.
+---
+<a id="paper-2611-38951"></a>
+#### [Decision Models for Financial NLP: A Benchmark of Jev and OpenAI's Decisions API](https://arxiv.org/abs/2611.38951v1) · [PDF](https://arxiv.org/pdf/2611.38951v1)
+- **📅 Published**: 2026-11-28 (v1)
+- **👥 Authors**: Xingyuan Liu; Allen H. Huang; Yi Yang
+- **🏢 Affiliations**: The University of Hong Kong; The Hong Kong University of Science and Technology
+- **🎯 Problem**: Are decision models ready for financial-text classification and outcome-prediction tasks?
+- **💡 Contribution**: Benchmarks two emerging decision models - TypeSafe's Jev (jev-1.13.0, Choice output format) and GPT-6 Luna (OpenAI's Decisions API) - across 21 financial tasks: text and text-pair classification, earnings-surprise and stock-movement prediction. Zero-shot decision models beat embedding-based classifiers on 12 of 13 single-text tasks, though task-tuned encoders still win on their specialities; on financial outcome prediction they barely beat simple baselines. With per-call costs far below LLMs, the authors read this as a fit for high-volume low-stakes financial text decisions.
+---
 <a id="paper-2611-37664"></a>
 #### [A Comparative Reproducibility Study of Jev and Leading Reranking Models](https://arxiv.org/abs/2611.37664v1) · [PDF](https://arxiv.org/pdf/2611.37664v1) · [Code](https://github.com/alirezamirrokni/JevRerank)
 - **📅 Published**: 2026-11-27 (v1)
@@ -1251,8 +1291,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Which steps in an agent trajectory are redundant, and can they be detected automatically?
 - **💡 Contribution**: Includes Jev in a benchmark for detecting redundant steps in agent trajectories.
 ---
-### Related model / method · 23
+### Related model / method · 24
 
+<a id="paper-2611-41675"></a>
+#### [HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?](https://arxiv.org/abs/2611.41675v1) · [PDF](https://arxiv.org/pdf/2611.41675v1) · [Code](https://github.com/dengzhe-hou/HumanDec)
+- **📅 Published**: 2026-11-30 (v1)
+- **👥 Authors**: Dengzhe Hou
+- **🏢 Affiliations**: Tohoku University
+- **🎯 Problem**: Do System One decision checkpoints predict human visual choices better than their base models?
+- **💡 Contribution**: Adapting pretrained visual models to human behaviour needs the right initialisation and supervision. Using two matched pairs (decision checkpoint vs its base), HumanDec measures starting performance, the effect of human-choice training, and transfer from model-vs-human to ImageNet16H. With source-validation temperature calibration, decision checkpoints start ahead in human-choice NLL in six external settings - but human-choice adaptation reduces or reverses the advantage in 16 of 18 paired contrasts; human supervision injects image-specific information beyond class-average targets. Same group as EEGJev (2611.32100).
+---
 <a id="paper-2611-36493"></a>
 #### [Jevidence: Evidence for System One Model Decisions](https://arxiv.org/abs/2611.36493v1) · [PDF](https://arxiv.org/pdf/2611.36493v1)
 - **📅 Published**: 2026-11-26 (v1)
@@ -1442,8 +1490,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 19
+### Direct Jev · 20
 
+<a id="paper-2611-40528"></a>
+#### [Typed Decision Probabilities Can Fail Silently](https://arxiv.org/abs/2611.40528v1) · [PDF](https://arxiv.org/pdf/2611.40528v1)
+- **📅 Published**: 2026-11-30 (v1)
+- **👥 Authors**: Junwei Yao; Yongxi Zhou; Wenbo Ye et al. (6 authors)
+- **🏢 Affiliations**: Independent Researcher
+- **🎯 Problem**: Does typed-decision reliability measured on one task carry over to new tasks, versions and runs?
+- **💡 Contribution**: Stress-tests the three assumptions developers make when thresholding decision-model probabilities: acting on them beats the base rate, the more accurate question type stays more accurate, and a fix validated on known-answer test questions works on the real task. Across 13 released systems - including hosted jev-1.13 and jev-1.14, gpt-6-luna, clef and open typed models - on synthetic tasks with known correct probabilities and ChaosNLI human judgments, each assumption fails in some regime: silent version-to-version flips, question-type accuracy ordering reversing across tasks, and corrections that help on probes while hurting the target task. Practical guidance: re-measure per deployment, do not port reliability numbers.
+---
 <a id="paper-2611-26716"></a>
 #### [Are Calibrated Decision Models Calibrated on Markets? Geolocated News, Markov Switching and a System One Model for Nasdaq-100 Allocation](https://arxiv.org/abs/2611.26716v1) · [PDF](https://arxiv.org/pdf/2611.26716v1)
 - **📅 Published**: 2026-11-19 (v1)
@@ -1596,8 +1652,24 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Does accepting confident judgments and escalating the rest actually pay off?
 - **💡 Contribution**: Tests accepting confident Jev judgments and escalating uncertain cases, with held-out validation of thresholds.
 ---
-### Related model / method · 24
+### Related model / method · 26
 
+<a id="paper-2612-00235"></a>
+#### [Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage](https://arxiv.org/abs/2612.00235v1) · [PDF](https://arxiv.org/pdf/2612.00235v1)
+- **📅 Published**: 2026-11-30 (v1)
+- **👥 Authors**: Nikhilesh Narkhede
+- **🏢 Affiliations**: Independent Researcher
+- **🎯 Problem**: Is an open System-One decision model's confidence actually calibrated on deployment-style tasks?
+- **💡 Contribution**: Independent calibration audit of Laya, the open System-One decision model, on CLINC150, Banking77 and MASSIVE (11 languages, 35 configurations), compared item-by-item with open Qwen3-8B. Laya is confident but not calibrated, and inconsistently so - probabilities too low on one benchmark, too high on the others - and its own shipped temperatures worsen miscalibration in both directions; answers also shift with option order. The paper contrasts with closed Jev, whose calibration claims cannot be audited from outside at all, and recommends per-task recalibration before confidence-gated automation.
+---
+<a id="paper-2611-39382"></a>
+#### [EpiArb: Hierarchy Residuals for Selective Cascades in Schema Decision Models](https://arxiv.org/abs/2611.39382v1) · [PDF](https://arxiv.org/pdf/2611.39382v1)
+- **📅 Published**: 2026-11-29 (v1)
+- **👥 Authors**: Shaojie Zhang; Yue Yu; Yu Zhang
+- **🏢 Affiliations**: Southern University of Science and Technology; Peng Cheng Laboratory
+- **🎯 Problem**: What signal should decide when a fast decision model escalates to a reasoning model?
+- **💡 Contribution**: Cascades escalate based on the readout's scalar confidence, but confidence only says THAT the readout is unsure, not WHERE evidence points. EpiArb measures head-readout conflict as a hierarchy residual and argues cascade signals should be judged by escalate gain (fast model wrong, CoT model right), not error detection. Evaluated with open System 1 models (Clef-flash 9B primary, StartLux 4B, Open-Jev 0.4B) against CoT Systems 2; the residual's magnitude ranks escalate gain better than confidence, with a conservative gate protecting weaker models. Positioned against REFLEX and JEV-as-a-Judge among decision-model cascades.
+---
 <a id="paper-2611-30096"></a>
 #### [When "A or B" Is Less Likely than A: Coherent Probabilities for Vision Decision Models](https://arxiv.org/abs/2611.30096v1) · [PDF](https://arxiv.org/pdf/2611.30096v1)
 - **📅 Published**: 2026-11-23 (v1)
@@ -1792,8 +1864,32 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 51
+### Direct Jev · 54
 
+<a id="paper-2611-40847"></a>
+#### [OLED: Online Latent Exception Detector via Semantic Rules and Jev for Embodied Tasks](https://arxiv.org/abs/2611.40847v1) · [PDF](https://arxiv.org/pdf/2611.40847v1)
+- **📅 Published**: 2026-11-30 (v1)
+- **👥 Authors**: Xueliang Sun; Ziyi Liu; Bo Liu et al. (9 authors)
+- **🏢 Affiliations**: Harbin Institute of Technology; Soochow University
+- **🎯 Problem**: How can an embodied agent notice an exception at the step where it happens, before the task fails?
+- **💡 Contribution**: Latent-exception detection for embodied tasks: failures usually stem from earlier, unnoticed violations. OLED pairs an online Jev-based judgment model - accessed through TypeSafe's official API for online visual assessment - that flags exceptions quickly, with an offline model (DeepSeek) that induces task-specific semantic rules from reusable source-task priors; a temporal controller fuses goal-related and event evidence across monitoring windows and defers ambiguous goal exceptions. On long-horizon embodied benchmarks it lifts exception-detection accuracy from 23.75% to 38.75% over existing detectors.
+---
+<a id="paper-2611-39088"></a>
+#### [When Jev Helps and Hurts: Delegating High-Level Decisions in LLM Agent Workflows](https://arxiv.org/abs/2611.39088v1) · [PDF](https://arxiv.org/pdf/2611.39088v1) · [Code](https://github.com/0xCavaliers/Jev_Workflow)
+- **📅 Published**: 2026-11-28 (v1)
+- **👥 Authors**: Tongxi Wu; Kai Chen; Yukun Wang et al. (6 authors)
+- **🏢 Affiliations**: Nanjing University; The Hong Kong Polytechnic University; Horizon Robotics
+- **🎯 Problem**: When does delegating an agent workflow's judgment calls to Jev actually pay off?
+- **💡 Contribution**: Organises ten high-level decision functions (route, verify, select-tool, judge-done and so on) and evaluates delegating each to Jev at chosen points, across six host LLMs on OfficeQA Pro, ALFWorld and SpreadsheetBench. Jev narrows capability gaps for weak hosts, but the same delegated decision can help one host and hurt another, and its effect can reverse across workflows; stacking more delegated decisions rarely adds accuracy or saves host tokens even when the first one helped. Ends with a per-host, per-workflow recipe for choosing which decisions to delegate.
+---
+<a id="paper-2611-38857"></a>
+#### [BeliefNav: Deferred-Commitment Beliefs with a Structured Decision Model for Recoverable Vision-and-Language Navigation](https://arxiv.org/abs/2611.38857v1) · [PDF](https://arxiv.org/pdf/2611.38857v1) · [Code](https://github.com/yuminhhuang/BeliefNav)
+- **📅 Published**: 2026-11-28 (v1)
+- **👥 Authors**: Shenyan Guo; Yuming Huang; Yu Zhang
+- **🏢 Affiliations**: University of Macau
+- **🎯 Problem**: How can a navigation agent keep open the possibility that it has already left the correct route?
+- **💡 Contribution**: Recoverable vision-and-language navigation: instead of committing to instruction progress at each observation, BeliefNav maintains a joint belief over the current stage and over viewpoints where the agent may have left the route. Visual Jev (open adapter on Qwen3-VL-4B) scores camera views and initial relevance; hosted text Jev re-evaluates stages, pairwise preferences and route continuations; a Gaussian mixture preserves disagreement, a ray-guided comparison can revise rankings or stay unresolved, and a neutral reference corrects branching mass. On the 100-episode R2R-CE subset: 50.0% success / 29.8% SPL, +18pp over visual reassessment, recovering to the route in 13 of 49 deviation episodes.
+---
 <a id="paper-2611-37204"></a>
 #### [Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models](https://arxiv.org/abs/2611.37204v1) · [PDF](https://arxiv.org/pdf/2611.37204v1)
 - **📅 Published**: 2026-11-27 (v1)
@@ -2883,8 +2979,32 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Does an AI shopping agent judge sponsored listings differently depending on who delegated the search?
 - **💡 Contribution**: A marketing study of role-induced bias in AI shopping agents: does an agent's evaluation of sponsored listings depend on who delegates the search? In Study 1, across six LLMs and six decision models, consumer-delegated agents penalize sponsored listings, whereas naming a booking platform as the principal significantly attenuates that sponsorship penalty without any instruction to favour advertisers. The 2x2 experiment is then replicated on five more LLMs and five more decision models - commercial API models including hosted Jev 1.14 (queried through OpenRouter's System-One Decisions API), Liquid D1-Ultra, Mercury Decide and Microsoft Decision 1, plus open-weight StartLux 27B - and both hypotheses replicate in all ten. In LLMs the bias works through reduced pre-choice skepticism. Study 2 finds that attributing the paid placement to the platform amplifies the bias and stricter disclosure wording fails to eliminate it. Study 3 shows prompt-level mitigation removes platform leniency but can over-correct the penalty, whereas consumer-aligned fine-tuning eliminates the bias while better preserving baseline preferences.
 ---
-### Related model / method · 20
+### Related model / method · 23
 
+<a id="paper-2611-41434"></a>
+#### [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://arxiv.org/abs/2611.41434v1) · [PDF](https://arxiv.org/pdf/2611.41434v1) · [Code](https://github.com/AI45Lab/AgentDoG)
+- **📅 Published**: 2026-11-30 (v1)
+- **👥 Authors**: Dongrui Liu; Qingyu Liu; Tianyi Zhou et al. (25 authors)
+- **🏢 Affiliations**: Shanghai Artificial Intelligence Laboratory
+- **🎯 Problem**: How can long-horizon agent risks be characterised, evaluated and caught efficiently?
+- **💡 Contribution**: Updates the agentic-safety taxonomy for emergent long-horizon risks (ATBench-Pro) and builds ManipulationArena with goal-manipulation attacks. For efficiency it trains the AgentDoG family (0.8B-9B): AgentDoG2 for trajectory-level guardrails, AgentDoG-Step for step-level, and AgentDoG-Jev - inspired by Jev, TypeSafe's System One model - which predicts type-safe decision fields (using TypeSafe's noul question type) in a single forward pass and emits structured JSON, outperforming closed-source models like GPT-6.1-Sol at ~100x lower cost. A Jev-paradigm application to safety guardrails; hosted Jev itself is not evaluated.
+---
+<a id="paper-2611-39947"></a>
+#### [Clone-Invariant Choice Heads: Eliminating Option-Splitting Bias in Single-Pass Typed Decision Models](https://arxiv.org/abs/2611.39947v1) · [PDF](https://arxiv.org/pdf/2611.39947v1) · [Code](https://github.com/shejanahmmed/gram-choice-head)
+- **📅 Published**: 2026-11-29 (v1)
+- **👥 Authors**: Farjan Ahmmed; Izaz Ahmmed Tuhin
+- **🏢 Affiliations**: Daffodil International University
+- **🎯 Problem**: Why do paraphrased duplicate options flip single-pass decision models, and how do we fix it?
+- **💡 Contribution**: Diagnoses option-splitting bias in single-pass typed decision models: injecting m=5 paraphrased clones of a distractor dilutes target confidence and flips decisions (accuracy 96% to 57%, up to 47% decision-flip rate), and scalar temperature scaling cannot undo the IIA rank inversions. The paper separates Level-1 softmax partition crowding from Level-2 cross-option attention entanglement and proposes Gram-Choice-Head (orthogonal similarity-gated routing over choice heads). Evaluated on open models (Laya-421M, Qwen3-0.6B-RLCD, Jeva-4B) across CLINC150/Banking77/OpenDecisions: up to +24% accuracy under attack with clean accuracy preserved.
+---
+<a id="paper-2611-38709"></a>
+#### [Fast Decisions, Hidden Risks: Measuring the Security Portrait of System One Model Applications from Jev and Beyond](https://arxiv.org/abs/2611.38709v1) · [PDF](https://arxiv.org/pdf/2611.38709v1)
+- **📅 Published**: 2026-11-28 (v1)
+- **👥 Authors**: Bo Li; Yue Yang; Xin Zheng et al. (7 authors)
+- **🏢 Affiliations**: Griffith University; Maincode; RMIT University; The University of Melbourne; Adelaide University
+- **🎯 Problem**: What security vulnerabilities arise when applications embed System One models like Jev?
+- **💡 Contribution**: First systematic measurement of security vulnerabilities in System One model applications 'from Jev and beyond': since TypeSafe AI released Jev in September 2026, developers use such models to gate actions, route requests and screen content. Analyses 1,359 reported vulnerabilities across the ecosystem (enumerating Jev, Kev, Bespoke-Nimble and other providers), characterising the vulnerability landscape and root causes, examining developer responses and six mitigation-strategy classes, and studying the security-versus-functionality trade-offs that leave residual risk. Application-layer security measurement; hosted Jev itself is not red-teamed by the authors.
+---
 <a id="paper-2611-31347"></a>
 #### [Antares-Smaug: Adversarial Names, Tokens and Attack Rewrites: Sanitisers Miss Unseen Generalisations](https://arxiv.org/abs/2611.31347v1) · [PDF](https://arxiv.org/pdf/2611.31347v1)
 - **📅 Published**: 2026-11-23 (v1)
@@ -3052,8 +3172,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 77
+### Direct Jev · 78
 
+<a id="paper-2611-41111"></a>
+#### [DecisionAD: Training-Free Anomaly Detection with Consistent Answers and Visual Evidence](https://arxiv.org/abs/2611.41111v1) · [PDF](https://arxiv.org/pdf/2611.41111v1)
+- **📅 Published**: 2026-11-30 (v1)
+- **👥 Authors**: Woojun Lee; Jungi Lee; Pilsung Kang
+- **🏢 Affiliations**: Seoul National University
+- **🎯 Problem**: Can commercial decision models inspect images for defects without any task-specific training?
+- **💡 Contribution**: Asks whether typed decision models can do zero-shot industrial anomaly detection: show the model an image and ask whether it shows a defect. Seven commercial decision models (Jev 1.14, Decider V1.2, GPT-6 Luna Decisions, Clef, Mammoth 1 and others, all via API) beat zero-shot anomaly-detection baselines trained on auxiliary defect data on image-level AUROC, at cents per thousand images. But answers are inconsistent (asking is-anomalous vs is-normal moves P(defect) by up to 0.38), unexplained and unlocalized, and each query needs a large VLM. DecisionAD adds an open lightweight locator whose evidence map both grounds the yes/no answer and beats Jev 1.14's returned bounding box on pixel metrics.
+---
 <a id="paper-2611-35810"></a>
 #### [Detecting Churn Intent in Customer Chatbots: Typed Decision Models Compared with Language Models and Trained Classifiers](https://arxiv.org/abs/2611.35810v1) · [PDF](https://arxiv.org/pdf/2611.35810v1)
 - **📅 Published**: 2026-11-26 (v1)
@@ -3669,8 +3797,48 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Can a low-latency decision model replace LLMs in edge service orchestration?
 - **💡 Contribution**: Integrates Jev into edge service orchestration and measures verified requests, admission behavior and execution outcomes.
 ---
-### Related model / method · 61
+### Related model / method · 66
 
+<a id="paper-2611-41318"></a>
+#### [ForensicJev: Adapting Jev-style decision models for image forgery detection and source attribution](https://arxiv.org/abs/2611.41318v1) · [PDF](https://arxiv.org/pdf/2611.41318v1)
+- **📅 Published**: 2026-11-30 (v1)
+- **👥 Authors**: Yaqi Li; Yabin Wang; Xiaopeng Hong
+- **🏢 Affiliations**: Harbin Institute of Technology
+- **🎯 Problem**: Can Jev-style choice formulations unify image forgery detection and source attribution?
+- **💡 Contribution**: Reformulates image forensics as typed choice tasks: forgery detection as binary choice, source attribution as variable-length multiple choice, with backbone and classification head shared across both and candidate shuffling to fight position bias. Built as a Jev-style decision model (Low-rank adaptation on the open StartLux-Decision base, which the paper links), with a new benchmark spanning 85 forgery sources; it beats specialist detectors and matches or surpasses vision foundation models on both tasks (97.39% detection AP).
+---
+<a id="paper-2611-41084"></a>
+#### [Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation](https://arxiv.org/abs/2611.41084v1) · [PDF](https://arxiv.org/pdf/2611.41084v1)
+- **📅 Published**: 2026-11-30 (v1)
+- **👥 Authors**: Jingyu Li; Chenhao He; Qiuyi Xin; Pengcheng Zhang
+- **🏢 Affiliations**: Tianjin University; Hohai University
+- **🎯 Problem**: Can Jev-style decision readouts make semantic-ID generative recommendation faster and sharper?
+- **💡 Contribution**: Generative recommenders predict semantic identifiers one symbol at a time, but competing catalog subtrees deserve different rankings per user history. Jev-GR encodes historical SIDs, item descriptions and the current prefix with a Qwen backbone plus an OpenJev-initialized adapter, and scores the valid next symbols from the shared prefix state through a depth-specific projection in one forward pass - decision-style scoring inside an autoregressive loop. Supervised fine-tuning over prefix forks improves next-item accuracy at lower latency than beam-searched generative baselines.
+---
+<a id="paper-2611-40523"></a>
+#### [SCAPE: Condition-Checked Story Graphs for Interactive Video World Models](https://arxiv.org/abs/2611.40523v1) · [PDF](https://arxiv.org/pdf/2611.40523v1)
+- **📅 Published**: 2026-11-30 (v1)
+- **👥 Authors**: Chanyeong Lim; Sumin Lee; Eunji Lee et al. (5 authors)
+- **🏢 Affiliations**: Seoul National University
+- **🎯 Problem**: How can an interactive video world model be steered to follow an authored story?
+- **💡 Contribution**: Interactive video world models drift from authored stories; SCAPE compiles a story into a graph, staged cue prompts and scene key images, then lets the controller stage transitions: only the current scene's outgoing edges are allowed, cues steer a landmark into view, and a separate typed decision model (Perplexity Decider V1.1, answering a multiple-choice scale in ~0.9s) verifies the player has reached the landmark before the scene switches, branching on which landmark is being approached. A decision-model-in-the-loop application; no hosted Jev.
+---
+<a id="paper-2611-40165"></a>
+#### [ArtiFix: Localizing and Repairing Artifacts in AI-Generated Videos](https://arxiv.org/abs/2611.40165v1) · [PDF](https://arxiv.org/pdf/2611.40165v1)
+- **📅 Published**: 2026-11-29 (v1)
+- **👥 Authors**: Henry Kam; Jenna Kang; Niall L. Williams et al. (5 authors)
+- **🏢 Affiliations**: New York University; Barnard College
+- **🎯 Problem**: Can a local artifact in an AI-generated video be repaired without regenerating the whole clip?
+- **💡 Contribution**: ArtiFix repairs local artifacts (extra fingers, warped logos) from the video alone: a lightweight localizer masks the region and an inpainting model rebuilds it conditioned on the surrounding video and a reference cutout, with cost scaling by repair-region size. For preference tuning of the inpainter on its own samples it ranks candidates with Video Jev - a Jev-style typed decision model (Hugging Face) that answers yes/no questions about a video with probabilities - improving observer-rated repair quality without losing preservation. Jev-style decision model as the reward signal; hosted TypeSafe Jev not used.
+---
+<a id="paper-2611-39842"></a>
+#### [Osler: Open Medical Decision Models and MedDecide-Bench](https://arxiv.org/abs/2611.39842v1) · [PDF](https://arxiv.org/pdf/2611.39842v1) · [Code](https://github.com/abhinand5/MedDecide)
+- **📅 Published**: 2026-11-29 (v1)
+- **👥 Authors**: Abhinand Balachandran
+- **🏢 Affiliations**: Georgia Institute of Technology
+- **🎯 Problem**: What does it take to build open medical decision models that survive real EHR notes?
+- **💡 Contribution**: Routine medical work (verify discharge-summary diagnoses, assign MS-DRG, screen trial eligibility) is bounded decisions over noisy text. Osler-9B/4B are Apache-2.0 non-generative decision models trained with per-item weighting, dynamic option-count augmentation and anti-forgetting to counter the two known failure modes - general-QA drop and collapse past 26 options when codes go from one to two letters. Ships MedDecide-Bench (EHR-grounded) and compares 14 open decision models (d3-flash, MedDecider, JEV-9B, elephant-1, d1-2B and more); hosted TypeSafe Jev is not among them.
+---
 <a id="paper-2611-34576"></a>
 #### [Procedure Inference as Memory: Learning Recruiter Decision Procedures from OKF-Structured Episodes in Multi-Session Hiring Assistants](https://arxiv.org/abs/2611.34576v1) · [PDF](https://arxiv.org/pdf/2611.34576v1)
 - **📅 Published**: 2026-11-25 (v1)
@@ -4202,7 +4370,7 @@ Earlier work on calibration, rejection, cascades, and generalist classification.
 | --- | --- |
 | Download and cite | [JSON](data/papers.json) · [BibTeX](references.bib) |
 | Check inclusion evidence | [Evidence ledger](docs/EVIDENCE.md) · [Selection rules](docs/METHODOLOGY.md) |
-| Understand search coverage | [Search log](docs/SEARCH_LOG.md) · [X and CN-platform search (12-01)](docs/SOCIAL_SEARCH_2026-12-01.md) · [arXiv search (12-01)](docs/ARXIV_SEARCH_2026-12-01.md) |
+| Understand search coverage | [Search log](docs/SEARCH_LOG.md) · [X and CN-platform search (12-02)](docs/SOCIAL_SEARCH_2026-12-02.md) · [arXiv search (12-02)](docs/ARXIV_SEARCH_2026-12-02.md) |
 | Inspect screening | [Screening ledger](data/screening.json) · [Pending](docs/PENDING.md) |
 | Contribute | [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) |
 

@@ -2301,6 +2301,96 @@
       "round": 26,
       "query": "closing re-run of the ten standing+variant queries at 02:43-02:58 UTC (fresh cache .cache/round26_close2, uncapped): fresh counts identical to the 01:55 pass; whole-window counts moved again (Jev 280 -> 281, System One 131 -> 133, typed decision 92, decision model 326 -> 327, System 1 75 -> 76, decision models 327 -> 328, pool 556 -> 559) - 3 records outside catalogue+ledger: 2611.37999 (ADDED related; first submitted 11-21, indexed only at the close re-run - a straggler), 2611.38236 and 2611.38234 (adjacent-word 'System One' artefacts, excluded with verbatim triggers)",
       "count": 559
+    },
+    {
+      "engine": "arxiv-html-search",
+      "round": 27,
+      "query": "all:\"language model\" AND submittedDate:[202611250000 TO 202612022359] (sanity probe at 2026-12-02T01:51 UTC via arxiv.org/search/advanced - the export.arxiv.org Atom API host is serving Fastly-edge 403s to this IP for every request/UA, so round 27 ran the whole sweep through the arxiv.org HTML search endpoint with identical fielded-phrase semantics; probe: index healthy, fresh dates present through 12-01)",
+      "count": 50
+    },
+    {
+      "engine": "arxiv-html-search",
+      "round": 27,
+      "query": "fresh window, four standing queries plus eight token variants AND submittedDate:[202611250000 TO 202612022359] (25 unique records outside catalogue+ledger, first submissions 11-28..11-30 - the Sunday+Monday 20:00 ET announcement batch; HTML date filter matches the current version's submitted date, so recent revisions of older papers also surface and were filtered by first-submission date)",
+      "count": 25
+    },
+    {
+      "engine": "arxiv-html-search",
+      "round": 27,
+      "query": "all:\"Jev\" AND submittedDate:[202609150000 TO 202612022359] (uncapped whole-window re-run, 295 records read via 200/page pagination; prior API whole-window count was 280-281, the delta is the announced batch plus current-version-date matches on old records)",
+      "count": 295
+    },
+    {
+      "engine": "arxiv-html-search",
+      "round": 27,
+      "query": "all:\"System One\" AND submittedDate:[202609150000 TO 202612022359] (uncapped whole-window re-run)",
+      "count": 149
+    },
+    {
+      "engine": "arxiv-html-search",
+      "round": 27,
+      "query": "all:\"typed decision\" AND submittedDate:[202609150000 TO 202612022359] (uncapped whole-window re-run)",
+      "count": 96
+    },
+    {
+      "engine": "arxiv-html-search",
+      "round": 27,
+      "query": "all:\"decision model\" AND submittedDate:[202609150000 TO 202612022359] (uncapped whole-window re-run)",
+      "count": 351
+    },
+    {
+      "engine": "arxiv-html-search",
+      "round": 27,
+      "query": "all:\"decision models\" AND submittedDate:[202609150000 TO 202612022359] (uncapped whole-window re-run)",
+      "count": 36
+    },
+    {
+      "engine": "arxiv-html-search",
+      "round": 27,
+      "query": "all:\"System-One\" AND submittedDate:[202609150000 TO 202612022359] (uncapped whole-window re-run)",
+      "count": 149
+    },
+    {
+      "engine": "arxiv-html-search",
+      "round": 27,
+      "query": "all:\"System 1\" AND submittedDate:[202609150000 TO 202612022359] (uncapped whole-window re-run)",
+      "count": 89
+    },
+    {
+      "engine": "arxiv-html-search",
+      "round": 27,
+      "query": "all:MedJev AND submittedDate:[202609150000 TO 202612022359] (whole-window re-run)",
+      "count": 2
+    },
+    {
+      "engine": "arxiv-html-search",
+      "round": 27,
+      "query": "all:JevBench AND submittedDate:[202609150000 TO 202612022359] (whole-window re-run)",
+      "count": 11
+    },
+    {
+      "engine": "arxiv-html-search",
+      "round": 27,
+      "query": "all:\"decision encoder\" AND submittedDate:[202609150000 TO 202612022359] (whole-window re-run)",
+      "count": 8
+    },
+    {
+      "engine": "arxiv-html-search",
+      "round": 27,
+      "query": "all:\"decision head\" + all:\"decision heads\" AND submittedDate:[202609150000 TO 202612022359] (whole-window re-run of the round-26 adopted variants)",
+      "count": 17
+    },
+    {
+      "engine": "arxiv-listing-net",
+      "round": 27,
+      "query": "37-category /list/<cat>/recent pages (show=2000, five announced days 11-24..12-01, 7,513 records parsed; the API-side cat: listing net is impossible with the export host 403-blocked, /recent replaces it), title/author grep - 58 hits: 30 catalogued, 22 the same fresh batch already captured by the search sweep, 6 surname false positives (2611.28356 Gligorijevic, 2611.28986/2611.32823/2611.36039 Spasojevic, 2611.34825 Gjorgjevikj re-sight, 2611.36630 Djidjev re-sight - all abstract-verified topical non-matches, log-only per the round-23 protocol)",
+      "count": 7513
+    },
+    {
+      "engine": "web-diff",
+      "round": 27,
+      "query": "external awesome-list diff against nine lists (five standing paper lists: Promethe-us/awesome-jev, andyrewlee/awesome-system-one, AnotiaWang/awesome-decision-models, Sarim-MBZUAI/awesome-jev-security, Eurekaleo/awesome-jev-survey; plus project lists yibie/awesome-jev, wh000wh000/awesome-jev-live, cobanov/awesome-jev, logicrw) - 279 unique IDs, 54 outside catalogue+ledger, ALL pre-window historical background (2018-2025 survey references); project lists fully covered; logicrw repo now 404s",
+      "count": 279
     }
   ],
   "web_discovery_queries": [
@@ -3277,10 +3367,10 @@
       "purpose": "Early Jev corpus and four foundational methods"
     }
   ],
-  "unique_candidates": 710,
+  "unique_candidates": 735,
   "outcomes": {
-    "included": 512,
-    "excluded": 196,
+    "included": 533,
+    "excluded": 200,
     "pending": 2
   },
   "limitations": [
@@ -3291,7 +3381,7 @@
     "Broad discovery ends on 2026-10-16. Later targeted additions are logged separately and do not imply a fresh search or re-verification of the entire corpus.",
     "2026-10-27 round: Zhihu and Weibo returned no usable public search results (403 or ignored site filters); WeChat coverage relied on the Sogou public index."
   ],
-  "updated_on": "2026-12-01",
+  "updated_on": "2026-12-02",
   "targeted_additions": [
     {
       "reviewed_on": "2026-10-17",
@@ -3609,6 +3699,22 @@
       ],
       "added_papers": 0,
       "note": "Four-platform round run alongside the round-20 arXiv sweep: 0 new records of its own. The X/Twitter cross-check surfaced six arXiv IDs, all already in the API sweep pool after id_list verification. Jev Daily published 11-19 through 11-22 with ecosystem items only; HeyGen Decision 1 (OpenRouter, no arXiv report) was recorded as a new watch lead. The four-list external awesome diff was not clean: awesome-jev-security's three new IDs were all in the sweep pool, and awesome-system-one contributed two screened-out leads (an unrelated namesake benchmark and a misattributed citation)."
+    },
+    {
+      "searched_on": "2026-12-02",
+      "record": "data/social-search-2026-12-02.json",
+      "report": "docs/SOCIAL_SEARCH_2026-12-02.md",
+      "platforms": [
+        "WeChat 公众号",
+        "Zhihu",
+        "Sina Weibo",
+        "X / Twitter (cross-check)",
+        "Jev Daily (aggregator)",
+        "Datawhale Jev Cookbook (aggregator)",
+        "GitHub awesome lists (nine-list diff)"
+      ],
+      "added_papers": 0,
+      "note": "Silent social round run alongside the round-27 arXiv sweep: every resolvable lead (dair-ai Jev-as-a-Judge re-post, hbouammar 2611.16961, deliprao correlated-mistakes draft = 2609.29769, Zhihu REFLEX/RLCD explainers, Weibo launch-retrospective posts) verified as already catalogued; Jev Daily's Week-of-Nov-30 issue is ecosystem-only (Judgment Labs vendor claim, LangChain jev-as-a-judge integration). No new records from social; all 21 additions came from the arXiv HTML-search sweep of the 11-28..11-30 batch."
     }
   ],
   "targeted_rechecks": [

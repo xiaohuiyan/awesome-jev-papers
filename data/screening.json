@@ -1,5 +1,5 @@
 {
-  "screened_on": "2026-12-01",
+  "screened_on": "2026-12-02",
   "candidates": [
     {
       "arxiv_id": "2610.22276",
@@ -5680,6 +5680,206 @@
       "status": "excluded",
       "reason": "Adjacent-word 'System One' artefact - 'a supplied growth system. One shared cutoff suffices' (punctuated variant); Diophantine number theory, no decision-model content.",
       "screened_on": "2026-12-01"
+    },
+    {
+      "arxiv_id": "2611.40948",
+      "title": "What Survives a Loop? A Shared Decision Model for Encoders and Decoders",
+      "source_url": "https://arxiv.org/abs/2611.40948v1",
+      "status": "excluded",
+      "reason": "Author-coined 'decision model' term for its looped-transformer commonsense answer-selection architecture (RWTH Aachen); zero Jev/System One/typed-decision tokens in title, abstract or body - matched only by the generic phrase.",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.40769",
+      "title": "RoboVerify: A Self-Verification Framework for Agentic Robotics",
+      "source_url": "https://arxiv.org/abs/2611.40769v1",
+      "status": "excluded",
+      "reason": "'System 1' used in the dual-process psychology sense (VLA policy as System 1, deliberative agent as System 2); self-verification sampling for robotics - no Jev, decision-model or typed-decision content.",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.40251",
+      "title": "Large-Language Models Validate the Cognitive Reflection Test",
+      "source_url": "https://arxiv.org/abs/2611.40251v1",
+      "status": "excluded",
+      "reason": "'System 1' matched as cognitive-psychology intuition (single-pass no-reasoning condition of the CRT); no Jev/decision-model/typed-decision content.",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.39811",
+      "title": "Adaptive Authorization as a Second Line of Defense: Mitigating Residual Risks in Adaptive Authentication",
+      "source_url": "https://arxiv.org/abs/2611.39811v1",
+      "status": "excluded",
+      "reason": "Formal 'decision model' in adaptive authentication/authorization (UCD/Lero software-engineering sense); no ML decision models, no Jev/System One content.",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.41111",
+      "title": "DecisionAD: Training-Free Anomaly Detection with Consistent Answers and Visual Evidence",
+      "source_url": "https://arxiv.org/abs/2611.41111v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.40633",
+      "title": "Tractus: Fast Dual-Mode Decision Foundation Models with Temperature-Guided Deliberation",
+      "source_url": "https://arxiv.org/abs/2611.40633v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.40528",
+      "title": "Typed Decision Probabilities Can Fail Silently",
+      "source_url": "https://arxiv.org/abs/2611.40528v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.39712",
+      "title": "Rules of Thumb for Decision Models: What Makes Performance Better (or Worse)",
+      "source_url": "https://arxiv.org/abs/2611.39712v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.39088",
+      "title": "When Jev Helps and Hurts: Delegating High-Level Decisions in LLM Agent Workflows",
+      "source_url": "https://arxiv.org/abs/2611.39088v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.38951",
+      "title": "Decision Models for Financial NLP: A Benchmark of Jev and OpenAI's Decisions API",
+      "source_url": "https://arxiv.org/abs/2611.38951v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.38857",
+      "title": "BeliefNav: Deferred-Commitment Beliefs with a Structured Decision Model for Recoverable Vision-and-Language Navigation",
+      "source_url": "https://arxiv.org/abs/2611.38857v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.40847",
+      "title": "OLED: Online Latent Exception Detector via Semantic Rules and Jev for Embodied Tasks",
+      "source_url": "https://arxiv.org/abs/2611.40847v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2612.00235",
+      "title": "Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage",
+      "source_url": "https://arxiv.org/abs/2612.00235v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.41675",
+      "title": "HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?",
+      "source_url": "https://arxiv.org/abs/2611.41675v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.41434",
+      "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+      "source_url": "https://arxiv.org/abs/2611.41434v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.41318",
+      "title": "ForensicJev: Adapting Jev-style decision models for image forgery detection and source attribution",
+      "source_url": "https://arxiv.org/abs/2611.41318v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.41084",
+      "title": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation",
+      "source_url": "https://arxiv.org/abs/2611.41084v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.40523",
+      "title": "SCAPE: Condition-Checked Story Graphs for Interactive Video World Models",
+      "source_url": "https://arxiv.org/abs/2611.40523v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.40165",
+      "title": "ArtiFix: Localizing and Repairing Artifacts in AI-Generated Videos",
+      "source_url": "https://arxiv.org/abs/2611.40165v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.39947",
+      "title": "Clone-Invariant Choice Heads: Eliminating Option-Splitting Bias in Single-Pass Typed Decision Models",
+      "source_url": "https://arxiv.org/abs/2611.39947v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.39842",
+      "title": "Osler: Open Medical Decision Models and MedDecide-Bench",
+      "source_url": "https://arxiv.org/abs/2611.39842v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.39674",
+      "title": "One Offset, Many Models: A Weight-Space Audit of Decision Models",
+      "source_url": "https://arxiv.org/abs/2611.39674v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.39382",
+      "title": "EpiArb: Hierarchy Residuals for Selective Cascades in Schema Decision Models",
+      "source_url": "https://arxiv.org/abs/2611.39382v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.38866",
+      "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+      "source_url": "https://arxiv.org/abs/2611.38866v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2611.38709",
+      "title": "Fast Decisions, Hidden Risks: Measuring the Security Portrait of System One Model Applications from Jev and Beyond",
+      "source_url": "https://arxiv.org/abs/2611.38709v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-02"
     }
   ]
 }
