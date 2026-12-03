@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "searched_on": "2026-12-03",
+  "time_zone": "UTC",
+  "purpose": "Four-platform social discovery round (WeChat, Zhihu, Sina Weibo, X/Twitter cross-check) plus web/HuggingFace arXiv check, Jev Daily aggregator, Datawhale Jev Cookbook aggregator and the eight-list external awesome diff (logicrw dropped after 404 in round 27), run alongside the round-28 arXiv API sweep (export.arxiv.org recovered from round-27 403); window 2026-11-28 through 2026-12-03.",
+  "recency": "posts and articles dated 2026-11-28 through 2026-12-03 (plus lead resolution for older items); arXiv first-submission dates kept authoritative and separate",
+  "queries": [
+    {
+      "platform": "WeChat 公众号",
+      "query": "\"Jev\" OR \"System One\" 决策模型 论文 微信公众号 2026年12月 OR 2026年11月 / 新智元 机器之心 量子位",
+      "hits": "no new late-November/December paper leads; 量子位 Intern-Decision coverage and ModelScope JEV-27B-VL / Datawhale Cookbook posts remain pre-existing watch/ecosystem items; Chinese-Jev (2609.36965) and Jev-Mem (2609.23986) resurface, both catalogued"
+    },
+    {
+      "platform": "知乎",
+      "query": "site:zhihu.com Jev 决策模型 OR \"System One\" 论文 2026 + site:zhuanlan.zhihu.com 2026年12月",
+      "hits": "all resolvable leads already catalogued (Jev-Mem, YN family simulation, RLCD explainers, Jev-Omni, daily AI brief 2026-12-01 ecosystem commentary); no new arXiv IDs"
+    },
+    {
+      "platform": "新浪微博",
+      "query": "site:weibo.com Jev 决策模型 论文 arxiv + 微博 Jev 决策模型 System One 论文 12月",
+      "hits": "no new paper leads; resurfaces Deußer et al. (2609.37647) and November commentary ('知行不一' coverage, ecosystem stock notes), all catalogued or non-paper"
+    },
+    {
+      "platform": "X / Twitter",
+      "query": "site:x.com (\"Jev\" OR \"System One\" OR \"decision model\") (\"paper\" OR \"arxiv\") + @omarsar0 status 2128145167756697732",
+      "hits": "@omarsar0 (Elvis Saravia) 'new paper on decision models' (status 2128145167756697732) resolved via Ritvik Rastogi + Elvis Saravia to Small Heads, Strong Decisions (2611.15592, already catalogued); MemCredit (2611.15600) surfaced via Saravia/DAIR.AI summary and full-text checked -> zero Jev/System One/typed-decision content (out of scope); Artificial Analysis Decision Index v2 / SubQ Snap 1.2 news is leaderboard/ecosystem only"
+    },
+    {
+      "platform": "Web / arXiv cross-check",
+      "query": "(\"2612.\" OR \"2611.4\") (\"Jev\" OR \"System One\" OR \"decision model\") arxiv",
+      "hits": "CAUGHT 1 ABSTRACT-BLIND-SPOT PAPER: DiagTune — Diagnose Before You Tune: Agentic Bottleneck Diagnosis for Database Tuning (2612.01313, submitted 2026-12-01), which applies hosted JEV directly in its body (32 JEV hits, $0.003/session vs DeepSeek-V4.1-Flash ablation) with zero Jev/System One/decision-model tokens in its title or abstract"
+    },
+    {
+      "platform": "Jev Daily",
+      "query": "jevdaily.com homepage + issues/2026-12-01, /2026-12-02",
+      "hits": "12-01 and 12-02 daily issue URLs return 404; latest entry remains 'Week of November 30, 2026' weekly (ecosystem-only: Claude sabotage audit + Jev grading, Judgment Labs vendor claim); no papers"
+    },
+    {
+      "platform": "Datawhale Jev Cookbook",
+      "query": "datawhalechina.github.io/jev-cookbook newest materials",
+      "hits": "materials #40-#43 remain EmbodiedJev, open-annie, Jev 1.14.0 release notes, Hamel Husain eval methodology (same as round 27); only arXiv ID on page is LLM2Jev 2610.02076 (catalogued)"
+    },
+    {
+      "platform": "GitHub awesome lists",
+      "query": "eight-list raw-README ID diff (5 standing paper lists + 3 project lists; logicrw dropped after 404 in round 27)",
+      "hits": "279 unique IDs, 54 outside catalogue+ledger — zero in-window (>=2609); all 54 are pre-window historical references from Eurekaleo/andyrewlee/promethe"
+    }
+  ],
+  "paper_leads": [
+    {
+      "lead": "DiagTune: Diagnose Before You Tune: Agentic Bottleneck Diagnosis for Database Tuning (2612.01313) via web arXiv-HTML cross-check",
+      "resolution": "INCLUDED (direct, applications) — invisible to all 12 arXiv API queries and the 37-category listing net because title and abstract contain zero Jev/System One/decision-model tokens; HTML full text confirms DiagTune calls hosted JEV (Almeida, 2026) directly to score seven diagnostic evidence documents ($0.003/session, ablated against DeepSeek-V4.1-Flash)"
+    },
+    {
+      "lead": "@omarsar0 (Elvis Saravia) 'Excited to introduce our new paper on decision models' (status 2128145167756697732)",
+      "resolution": "resolved via co-author Ritvik Rastogi to Small Heads, Strong Decisions: A Controlled Study of Typed-Decision Models (2611.15592), already catalogued"
+    },
+    {
+      "lead": "MemCredit: From Relevance to Utility for Decision-Time Memory in Long-Horizon Web Agents (2611.15600) via Elvis Saravia/DAIR.AI summary",
+      "resolution": "fetched Atom metadata + 64KB HTML full text -> zero Jev, TypeSafe, System One, or typed-decision tokens anywhere; counterfactual memory utility estimator for web agents, out of scope"
+    },
+    {
+      "lead": "Decision and System One models in rheumatology (ResearchGate) & EDU-Jev (Hugging Face Papers)",
+      "resolution": "resolved to 2610.40318 and 2610.41079, both already catalogued"
+    }
+  ],
+  "non_paper_leads": [
+    {
+      "lead": "Artificial Analysis Decision Index v2 / v2.1 (SubQ Snap 1.2, Jev 1.14, Drex Max, Microsoft-Decision-1 vs Gemini Decision 1)",
+      "resolution": "leaderboard/benchmark release news (2026-12-02/03), no new arXiv paper"
+    },
+    {
+      "lead": "Existing watch leads (Sarvam Prism, Intern-Decision, Microsoft-Decision-1 / 1.1, HeyGen Decision 1, autotrust JEV-27B-VL, preprints.org 202611.2945 Jev-Style Decision Models survey)",
+      "resolution": "re-checked across web/arXiv; all still without independent arXiv records"
+    }
+  ],
+  "added_papers": [
+    "2612.01313"
+  ],
+  "note": "Web arXiv cross-check earned its keep again: caught 2612.01313 (DiagTune, direct), a pure body-only JEV pipeline paper invisible to every arXiv API query and listing net. The four social platforms themselves had no un-catalogued papers (@omarsar0's decision-models tweet resolved to catalogued 2611.15592; MemCredit 2611.15600 verified out of scope in full text); eight-list GitHub diff clean (0 in-window outside)."
+}

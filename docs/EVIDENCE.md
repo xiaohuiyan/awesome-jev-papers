@@ -3,6 +3,146 @@
 
 Short excerpts support relevance decisions, not paper quality or reproducibility. Scores measure topic fit and substantive contribution only. Abstract-level review is the default; targeted full-text checks are marked. 引文用于核实相关性，不是论文质量或模型性能评分。
 
+<a id="evidence-2612-02952"></a>
+## 2612.02952 — ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-03
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “background reflexes driven by a fast decision model” — [Abstract](https://arxiv.org/abs/2612.02952v1)
+- **contribution**: “composes a new reflex or task graph and has it running within seconds” — [Abstract](https://arxiv.org/abs/2612.02952v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.02952v1); first submitted 2026-12-02; updated 2026-12-02. Full authors: Jan Stiefel; Arthur Alleaume; Jonathan Allen; Qi Wu; Brendan Tidd; Jiajun Liu.
+
+<a id="evidence-2612-02918"></a>
+## 2612.02918 — Prune First, Optimize Globally: Scalable Semantic Query Processing with UniBays
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-03
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “couples high-throughput, non-generative decision models with principled pruning” — [Abstract](https://arxiv.org/abs/2612.02918v1)
+- **contribution**: “UniBays achieves the lowest latency on all 21 SemBench queries” — [Abstract](https://arxiv.org/abs/2612.02918v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.02918v1); first submitted 2026-12-02; updated 2026-12-02. Full authors: Zhengle Wang; Hanxu Yan; Weizheng Wang; Kyoungmin Kim; Fuheng Zhao; Chunwei Liu.
+
+<a id="evidence-2612-02014"></a>
+## 2612.02014 — Beyond Reweighting: Architectural Post-Training for Reasoning LLMs
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-03
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “Attaching a decision head to a long-context reasoning model” — [Abstract](https://arxiv.org/abs/2612.02014v1)
+- **contribution**: “We propose Architectural Post-Training (APT)” — [Abstract](https://arxiv.org/abs/2612.02014v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.02014v1); first submitted 2026-12-01; updated 2026-12-01. Full authors: BoHao Chen.
+
+<a id="evidence-2612-01313"></a>
+## 2612.01313 — Diagnose Before You Tune: Agentic Bottleneck Diagnosis for Database Tuning
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-03
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “DiagTune applies JEV (Almeida, 2026), a specialized judgment model” — [paper full text (§1, adaptive bottleneck selection)](https://arxiv.org/html/2612.01313v1)
+- **contribution**: “improves performance by an average of 106.72% and converges 2.3xfaster” — [Abstract](https://arxiv.org/abs/2612.01313v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.01313v1); first submitted 2026-12-01; updated 2026-12-01. Full authors: Xinyue Yang; Chaozheng Wang; Chen Zheng; Heng Zhang; Yanjun Wu.
+
+<a id="evidence-2612-01275"></a>
+## 2612.01275 — MobSys1-Bench: Benchmarking Decision Models for Next-Location Prediction
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-03
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “System One decision models offer a third route” — [Abstract](https://arxiv.org/abs/2612.01275v1)
+- **contribution**: “We introduce MobSys1-Bench, 54,177 decisions” — [Abstract](https://arxiv.org/abs/2612.01275v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.01275v1); first submitted 2026-12-01; updated 2026-12-01. Full authors: Ciro Beneduce; Bruno Lepri; Massimiliano Luca.
+
+<a id="evidence-2612-01182"></a>
+## 2612.01182 — Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-03
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “compare hosted Jev, four open Jev-style models” — [Abstract](https://arxiv.org/abs/2612.01182v1)
+- **contribution**: “open models are not reliably more faithful than their backbones” — [Abstract](https://arxiv.org/abs/2612.01182v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.01182v1); first submitted 2026-12-01; updated 2026-12-01. Full authors: Lovedeep Gondara; Jekaterina Novikova; Sagarika Suresh; Jack Ji; Jithin Pradeep.
+
+<a id="evidence-2612-00962"></a>
+## 2612.00962 — DecideSQL: Probabilistic Semantic Query Processing with Decision Models
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-03
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “Decision models, small models that return the probability of a yes” — [Abstract](https://arxiv.org/abs/2612.00962v1)
+- **contribution**: “We present DecideSQL, a semantic query engine on DuckDB” — [Abstract](https://arxiv.org/abs/2612.00962v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.00962v1); first submitted 2026-12-01; updated 2026-12-01. Full authors: Oktie Hassanzadeh; Long Vu; Dharmashankar Subramanian.
+
+<a id="evidence-2612-00949"></a>
+## 2612.00949 — Do Semantic Query Engines Need LLMs? An Experimental Study of Decision Models
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-03
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “decision models, small models that answer yes/no, choice and score questions” — [Abstract](https://arxiv.org/abs/2612.00949v1)
+- **contribution**: “a 9B decision model matches or beats a 120B LLM on most” — [Abstract](https://arxiv.org/abs/2612.00949v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.00949v1); first submitted 2026-12-01; updated 2026-12-01. Full authors: Oktie Hassanzadeh; Long Vu; Dharmashankar Subramanian.
+
+<a id="evidence-2612-00868"></a>
+## 2612.00868 — Instinct-Reranker: From Ranking to Decisions in Retrieval
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-03
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “a dedicated decision model decides well but ranks worse” — [Abstract](https://arxiv.org/abs/2612.00868v1)
+- **contribution**: “Instinct-Reranker (0.8B, 2B, and 4B) judges each candidate on its own” — [Abstract](https://arxiv.org/abs/2612.00868v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.00868v1); first submitted 2026-12-01; updated 2026-12-01. Full authors: Siqiao Xue; Zexian Zhang; Ning Hu.
+
+<a id="evidence-2612-00802"></a>
+## 2612.00802 — World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-03
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “predicts candidate-action effects via parallel typed decision queries” — [Abstract](https://arxiv.org/abs/2612.00802v1)
+- **contribution**: “achieving 91.03% AUROC and 73.81% TPR at FPR” — [Abstract](https://arxiv.org/abs/2612.00802v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.00802v1); first submitted 2026-12-01; updated 2026-12-01. Full authors: Bo Shen; Junjie Zhang; Peijie Gao; Yongjie Zeng; Shixin Hong; Lifeng Chang; Dehui Li.
+
 <a id="evidence-2612-00235"></a>
 ## 2612.00235 — Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage
 
@@ -43,7 +183,7 @@ A closely related decision model or method; no claim of reproducing proprietary 
 - **topic**: “we train AgentDoG2, AgentDoG-Jev, and AgentDoG-Step” — [Abstract](https://arxiv.org/abs/2611.41434v1)
 - **contribution**: “introduce goal manipulation attack methods” — [Abstract](https://arxiv.org/abs/2611.41434v1)
 
-Metadata: [reviewed v1](https://arxiv.org/abs/2611.41434v1); first submitted 2026-11-30; updated 2026-11-30. Full authors: Dongrui Liu; Qingyu Liu; Tianyi Zhou; Donghang Duan; Yilian Shi; Qinghua Mao; Yu Li; Xinhao Li; Haoyu Wang; Dadi Guo; Zhonghao Yang; Jiachen Ma; Peng Huang; Xingbang He; Ruiyang Qin; Peng Wang; Leitao Yuan; Yuejin Xie; Jinchen He; Ning Wu; Junfeng Fang; Yueming Lyu; Wen Shen; Wenjie Wang; Le Yang.
+Metadata: [reviewed v1](https://arxiv.org/abs/2611.41434v1); first submitted 2026-11-30; updated 2026-11-30. Full authors: Dongrui Liu; Qingyu Liu; Tianyi Zhou; Donghang Duan; Yilian Shi; Qinghua Mao; Yu Li; Xinhao Li; Haoyu Wang; Dadi Guo; Zhonghao Yang; Jiachen Ma; Peng Huang; Xingbang He; Ruiyang Qin; Peng Wang; Leitao Yuan; Yuejin Xie; Jinchen He; Ning Wu; Junfeng Fang; Yueming Lyu; Wen Shen; Wenjie Wang; Le Yang; Qiaosheng Zhang; Xiang Wang; Bo Zhang; Mingjie Li; Yinpeng Dong; Zhuosheng Zhang; Zhongjie Ba; Shangding Gu; Jie Zhang; Na Zou; Tianhang Zheng; Quanshi Zhang; Xingjun Ma; Hui Xue; Xiangnan He; Xia Hu.
 
 <a id="evidence-2611-41318"></a>
 ## 2611.41318 — ForensicJev: Adapting Jev-style decision models for image forgery detection and source attribution

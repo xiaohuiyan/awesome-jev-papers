@@ -1,5 +1,5 @@
 {
-  "screened_on": "2026-12-02",
+  "screened_on": "2026-12-03",
   "candidates": [
     {
       "arxiv_id": "2610.22276",
@@ -5880,6 +5880,118 @@
       "status": "included",
       "reason": "",
       "screened_on": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2612.02203",
+      "title": "Deep Learning Transfer and Multimodal Evidence for Sonar UXO Classification",
+      "source_url": "https://arxiv.org/abs/2612.02203v1",
+      "status": "excluded",
+      "reason": "Matched all:\"decision model\" only via arXiv stemming on \"class-decision modeling\" in the abstract; sonar UXO classification using CLIP and direct-LLM observation scores, zero Jev/System One/typed-decision content.",
+      "screened_on": "2026-12-03"
+    },
+    {
+      "arxiv_id": "2612.01644",
+      "title": "Manufactured Matches: Generative Face Restoration Inflates False Alarms in Open-Set Low-Resolution Recognition",
+      "source_url": "https://arxiv.org/abs/2612.01644v1",
+      "status": "excluded",
+      "reason": "Matched all:\"System 1\" via adjacent words across punctuation (\"than the system's 1% false-alarm rate allows\" in abstract); generative face restoration and open-set recognition, zero Jev/decision-model content.",
+      "screened_on": "2026-12-03"
+    },
+    {
+      "arxiv_id": "2612.01631",
+      "title": "From Process Logs to Overload Decisions: Modeling and Controlled Stress Probing",
+      "source_url": "https://arxiv.org/abs/2612.01631v1",
+      "status": "excluded",
+      "reason": "Matched all:\"decision model\" via adjacent words across punctuation (\"Overload Decisions: Modeling\" in title); process-mining overload response simulation, zero Jev/System One/typed-decision content.",
+      "screened_on": "2026-12-03"
+    },
+    {
+      "arxiv_id": "2612.00553",
+      "title": "Aria-Structure: Methods for Structural Reasoning in Music",
+      "source_url": "https://arxiv.org/abs/2612.00553v1",
+      "status": "excluded",
+      "reason": "Matched all:\"System 1\" via adjacent words across punctuation (\"for building this system: (1)\" in abstract); multi-turn interactive music generation, zero Jev/decision-model content.",
+      "screened_on": "2026-12-03"
+    },
+    {
+      "arxiv_id": "2612.02952",
+      "title": "ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems",
+      "source_url": "https://arxiv.org/abs/2612.02952v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-03"
+    },
+    {
+      "arxiv_id": "2612.02918",
+      "title": "Prune First, Optimize Globally: Scalable Semantic Query Processing with UniBays",
+      "source_url": "https://arxiv.org/abs/2612.02918v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-03"
+    },
+    {
+      "arxiv_id": "2612.01313",
+      "title": "Diagnose Before You Tune: Agentic Bottleneck Diagnosis for Database Tuning",
+      "source_url": "https://arxiv.org/abs/2612.01313v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-03"
+    },
+    {
+      "arxiv_id": "2612.01275",
+      "title": "MobSys1-Bench: Benchmarking Decision Models for Next-Location Prediction",
+      "source_url": "https://arxiv.org/abs/2612.01275v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-03"
+    },
+    {
+      "arxiv_id": "2612.01182",
+      "title": "Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection",
+      "source_url": "https://arxiv.org/abs/2612.01182v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-03"
+    },
+    {
+      "arxiv_id": "2612.00868",
+      "title": "Instinct-Reranker: From Ranking to Decisions in Retrieval",
+      "source_url": "https://arxiv.org/abs/2612.00868v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-03"
+    },
+    {
+      "arxiv_id": "2612.00802",
+      "title": "World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents",
+      "source_url": "https://arxiv.org/abs/2612.00802v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-03"
+    },
+    {
+      "arxiv_id": "2612.02014",
+      "title": "Beyond Reweighting: Architectural Post-Training for Reasoning LLMs",
+      "source_url": "https://arxiv.org/abs/2612.02014v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-03"
+    },
+    {
+      "arxiv_id": "2612.00962",
+      "title": "DecideSQL: Probabilistic Semantic Query Processing with Decision Models",
+      "source_url": "https://arxiv.org/abs/2612.00962v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-03"
+    },
+    {
+      "arxiv_id": "2612.00949",
+      "title": "Do Semantic Query Engines Need LLMs? An Experimental Study of Decision Models",
+      "source_url": "https://arxiv.org/abs/2612.00949v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-03"
     }
   ]
 }

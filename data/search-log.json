@@ -2391,6 +2391,96 @@
       "round": 27,
       "query": "external awesome-list diff against nine lists (five standing paper lists: Promethe-us/awesome-jev, andyrewlee/awesome-system-one, AnotiaWang/awesome-decision-models, Sarim-MBZUAI/awesome-jev-security, Eurekaleo/awesome-jev-survey; plus project lists yibie/awesome-jev, wh000wh000/awesome-jev-live, cobanov/awesome-jev, logicrw) - 279 unique IDs, 54 outside catalogue+ledger, ALL pre-window historical background (2018-2025 survey references); project lists fully covered; logicrw repo now 404s",
       "count": 279
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 28,
+      "query": "all:\"language model\" AND submittedDate:[202611280000 TO 202612032359] (sanity probe at 2026-12-03T01:47 UTC via export.arxiv.org Atom API — recovered from round-27 Fastly 403 block; index healthy, published dates present through 2026-12-01; 2026-12-02 batch began landing at ~02:07 UTC during the closing re-run)",
+      "count": 639
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 28,
+      "query": "fresh window, four standing queries plus eight token variants AND submittedDate:[202611280000 TO 202612032359] (36 unique pool records on initial sweep: 11 outside catalogue+ledger, first submissions 11-30..12-01; plus 2 mid-session 12-02 records caught by the closing re-run: 2612.02918 UniBays and 2612.02952 ReSOAR)",
+      "count": 38
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 28,
+      "query": "all:\"Jev\" AND submittedDate:[202609150000 TO 202612032359] (uncapped whole-window re-run, max_results=700, 292 read)",
+      "count": 292
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 28,
+      "query": "all:\"System One\" AND submittedDate:[202609150000 TO 202612032359] (uncapped whole-window re-run)",
+      "count": 138
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 28,
+      "query": "all:\"typed decision\" AND submittedDate:[202609150000 TO 202612032359] (uncapped whole-window re-run)",
+      "count": 99
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 28,
+      "query": "all:\"decision model\" AND submittedDate:[202609150000 TO 202612032359] (uncapped whole-window re-run: 351 initial -> 353 after mid-session 12-02 landing, stable on second fresh-cache pass)",
+      "count": 353
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 28,
+      "query": "all:\"decision models\" AND submittedDate:[202609150000 TO 202612032359] (uncapped whole-window re-run)",
+      "count": 352
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 28,
+      "query": "all:\"System-One\" AND submittedDate:[202609150000 TO 202612032359] (uncapped whole-window re-run)",
+      "count": 138
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 28,
+      "query": "all:\"System 1\" AND submittedDate:[202609150000 TO 202612032359] (uncapped whole-window re-run)",
+      "count": 83
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 28,
+      "query": "all:MedJev AND submittedDate:[202609150000 TO 202612032359] (whole-window re-run)",
+      "count": 2
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 28,
+      "query": "all:JevBench AND submittedDate:[202609150000 TO 202612032359] (whole-window re-run)",
+      "count": 12
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 28,
+      "query": "all:\"decision encoder\" AND submittedDate:[202609150000 TO 202612032359] (whole-window re-run)",
+      "count": 8
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 28,
+      "query": "all:\"decision head\" + all:\"decision heads\" AND submittedDate:[202609150000 TO 202612032359] (whole-window re-run)",
+      "count": 17
+    },
+    {
+      "engine": "arxiv-listing-net",
+      "round": 28,
+      "query": "37-category /list/<cat>/recent pages (show=2000, five announced days 11-25..12-02, 7,049 records parsed, 0 empty titles), title/author grep — 48 hits: 39 catalogued/ledger, 5 in API sweep pool, 4 recurring *-jevic surname false positives (2611.32823/2611.36039 Spasojevic, 2611.34825 Gjorgjevikj, 2611.36630 Djidjev — log-only)",
+      "count": 7049
+    },
+    {
+      "engine": "web-diff",
+      "round": 28,
+      "query": "external awesome-list diff against eight active lists (Promethe-us, andyrewlee, AnotiaWang, Sarim-MBZUAI, Eurekaleo, yibie, wh000wh000, cobanov; logicrw dropped after round-27 404) — 279 unique IDs, 54 outside catalogue+ledger, 0 in-window (>=2609); web arXiv cross-check caught 2612.01313 (DiagTune, body-only JEV pipeline paper invisible to API/listing)",
+      "count": 279
     }
   ],
   "web_discovery_queries": [
@@ -3367,10 +3457,10 @@
       "purpose": "Early Jev corpus and four foundational methods"
     }
   ],
-  "unique_candidates": 735,
+  "unique_candidates": 749,
   "outcomes": {
-    "included": 533,
-    "excluded": 200,
+    "included": 543,
+    "excluded": 204,
     "pending": 2
   },
   "limitations": [
@@ -3381,7 +3471,7 @@
     "Broad discovery ends on 2026-10-16. Later targeted additions are logged separately and do not imply a fresh search or re-verification of the entire corpus.",
     "2026-10-27 round: Zhihu and Weibo returned no usable public search results (403 or ignored site filters); WeChat coverage relied on the Sogou public index."
   ],
-  "updated_on": "2026-12-02",
+  "updated_on": "2026-12-03",
   "targeted_additions": [
     {
       "reviewed_on": "2026-10-17",
@@ -3715,6 +3805,23 @@
       ],
       "added_papers": 0,
       "note": "Silent social round run alongside the round-27 arXiv sweep: every resolvable lead (dair-ai Jev-as-a-Judge re-post, hbouammar 2611.16961, deliprao correlated-mistakes draft = 2609.29769, Zhihu REFLEX/RLCD explainers, Weibo launch-retrospective posts) verified as already catalogued; Jev Daily's Week-of-Nov-30 issue is ecosystem-only (Judgment Labs vendor claim, LangChain jev-as-a-judge integration). No new records from social; all 21 additions came from the arXiv HTML-search sweep of the 11-28..11-30 batch."
+    },
+    {
+      "searched_on": "2026-12-03",
+      "record": "data/social-search-2026-12-03.json",
+      "report": "docs/SOCIAL_SEARCH_2026-12-03.md",
+      "platforms": [
+        "WeChat 公众号",
+        "Zhihu",
+        "Sina Weibo",
+        "X / Twitter (cross-check)",
+        "Web / arXiv cross-check",
+        "Jev Daily (aggregator)",
+        "Datawhale Jev Cookbook (aggregator)",
+        "GitHub awesome lists (eight-list diff)"
+      ],
+      "added_papers": 1,
+      "note": "Web arXiv cross-check caught 2612.01313 (DiagTune, direct), a body-only hosted-JEV pipeline paper invisible to every arXiv API query and the 37-category listing net. All four social platforms had no un-catalogued papers (@omarsar0 tweet 2128145167756697732 resolved via co-author Ritvik Rastogi to catalogued 2611.15592; MemCredit 2611.15600 full-text verified out of scope); Jev Daily 12-01/12-02 404; eight-list GitHub diff clean (0 in-window outside)."
     }
   ],
   "targeted_rechecks": [

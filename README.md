@@ -12,9 +12,9 @@ This reading list asks a concrete question: given context and a set of options, 
 
 | Papers | Direct Jev | Related methods | Foundations | With verified code |
 | ---: | ---: | ---: | ---: | ---: |
-| **533** | 296 | 233 | 4 | 187 |
+| **543** | 303 | 236 | 4 | 192 |
 
-Updated **2026-12-02** · Main window **2025-10-16–2026-11-30** (first submission)
+Updated **2026-12-03** · Main window **2025-10-16–2026-12-02** (first submission)
 
 [Start with ten papers](#recommended-reading) · [Browse by question](#category-index) · [Foundations](#foundations) · [Data and maintenance](#reuse-and-updates)
 
@@ -50,12 +50,12 @@ Suggested path: **assess the evidence → compare capabilities → understand mo
 
 | Your question | Topic | Direct / related | Total |
 | --- | --- | ---: | ---: |
-| How do we train a model specifically to choose? | [Model architectures and training](#architecture) | 27 / 65 | 92 |
-| When are fast decisions good enough? | [Benchmarks and comparative evaluation](#evaluation) | 61 / 24 | 85 |
-| Can we trust the model's confidence? | [Calibration, reliability and selective decisions](#calibration) | 20 / 26 | 46 |
-| When should an agent search, use a tool, or delegate? | [Search, memory, tools and agent decisions](#agents) | 54 / 29 | 83 |
-| Can phrasing, option order, or attacks change the decision? | [Security, robustness and decision bias](#security) | 56 / 23 | 79 |
-| How do quality and speed trade off in real workflows? | [Domain applications and deployment efficiency](#applications) | 78 / 66 | 144 |
+| How do we train a model specifically to choose? | [Model architectures and training](#architecture) | 28 / 66 | 94 |
+| When are fast decisions good enough? | [Benchmarks and comparative evaluation](#evaluation) | 62 / 25 | 87 |
+| Can we trust the model's confidence? | [Calibration, reliability and selective decisions](#calibration) | 21 / 26 | 47 |
+| When should an agent search, use a tool, or delegate? | [Search, memory, tools and agent decisions](#agents) | 55 / 29 | 84 |
+| Can phrasing, option order, or attacks change the decision? | [Security, robustness and decision bias](#security) | 57 / 23 | 80 |
+| How do quality and speed trade off in real workflows? | [Domain applications and deployment efficiency](#applications) | 80 / 67 | 147 |
 
 Each paper has one primary category; 4 foundations are listed separately. Categories group direct Jev work before related methods, with newest first submissions first within each group. Entries keep published date, authors, affiliations, problem, and contribution; affiliations come from the papers themselves (HTML full text or PDF first page), and 31 papers that state none omit the field. Full author lists, tags, and verification records live in the [evidence ledger](docs/EVIDENCE.md) and [BibTeX](references.bib).
 
@@ -66,8 +66,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 27
+### Direct Jev · 28
 
+<a id="paper-2612-00868"></a>
+#### [Instinct-Reranker: From Ranking to Decisions in Retrieval](https://arxiv.org/abs/2612.00868v1) · [PDF](https://arxiv.org/pdf/2612.00868v1) · [Code](https://github.com/SerendipityOneInc/instinct-reranker)
+- **📅 Published**: 2026-12-01 (v1)
+- **👥 Authors**: Siqiao Xue; Zexian Zhang; Ning Hu
+- **🏢 Affiliations**: ZooWork.ai
+- **🎯 Problem**: Can one single-pass retrieval model both rank well and make threshold-stable keep/reject decisions?
+- **💡 Contribution**: Addresses the ranking-versus-decision trade-off in retrieval: rerankers order candidates well but fail at a fixed threshold, while dedicated decision models decide well but rank worse. Instinct-Reranker (0.8B/2B/4B) scores each candidate independently under a task instruction to output P(yes) in one forward pass, using an anchored objective so score levels stay stable across retrains. Evaluated across nine ranking benchmark families, Jev-Rerank-Bench, and direct held-out comparisons with TypeSafe's closed Jev-1.14 API (Table 1 and Appendix D.10), the 4B model matches or beats open rerankers while matching or surpassing frontier decision models on answer triggering and budgeted retrieval decisions.
+---
 <a id="paper-2611-40633"></a>
 #### [Tractus: Fast Dual-Mode Decision Foundation Models with Temperature-Guided Deliberation](https://arxiv.org/abs/2611.40633v1) · [PDF](https://arxiv.org/pdf/2611.40633v1) · [Code](https://github.com/XieShaocong33Ethan/Tractus)
 - **📅 Published**: 2026-11-30 (v1)
@@ -284,8 +292,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: What does an open-weight decision foundation model family need to serve reusable software judgments?
 - **💡 Contribution**: An open-weight family of decision foundation models that turns a textual state and runtime-defined questions into typed probability distributions through a Choice, Noul and Score interface, so applications can specify outcomes at inference time and compose predictions into agents and workflows without autoregressive text generation. Six models cover bidirectional-encoder and causal-decoder architectures, including a workflow specialist; training draws on verifiable tasks, natural-language annotations and workflow adaptation. Against the official Jev 1.13.0 service, English and multilingual Laya, Decider, three Kev sizes and untuned Qwen3.5 references, Lux-9B reaches 84.17% on explicit decisions and 91.25% on inference with a weighted overall score of 77.22%. Jev 1.13.0 still leads overall and on composition, reading and transfer, and is better calibrated (ECE 3.35% against 5.56%); the authors also point to gaps in composition, transfer and probability calibration.
 ---
-### Related model / method · 65
+### Related model / method · 66
 
+<a id="paper-2612-02014"></a>
+#### [Beyond Reweighting: Architectural Post-Training for Reasoning LLMs](https://arxiv.org/abs/2612.02014v1) · [PDF](https://arxiv.org/pdf/2612.02014v1)
+- **📅 Published**: 2026-12-01 (v1)
+- **👥 Authors**: BoHao Chen
+- **🏢 Affiliations**: Independent Researcher
+- **🎯 Problem**: Can rewiring a frozen reasoning LLM's computation graph turn it into a single-step decision model without pretraining?
+- **💡 Contribution**: Formulates Architectural Post-Training (APT), which freezes a pretrained reasoning LLM backbone, rewires its computation graph in place, and trains only inserted modules. Validates the framework on two instantiations—attaching a decision head to turn a 200k-context reasoning model into a single-step instant decision model over a small action set, and iterating a frozen middle core into a looped reasoner—and organizes the System One (Jev, AnyJev, Kev, Von, TypeLLM) and Recursive Language Model literatures into a unified taxonomy with a leaderboard and SWE-bench Verified protocol. Hosted Jev is positioned in the taxonomy but not evaluated.
+---
 <a id="paper-2611-39674"></a>
 #### [One Offset, Many Models: A Weight-Space Audit of Decision Models](https://arxiv.org/abs/2611.39674v1) · [PDF](https://arxiv.org/pdf/2611.39674v1)
 - **📅 Published**: 2026-11-29 (v1)
@@ -805,8 +821,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 61
+### Direct Jev · 62
 
+<a id="paper-2612-01275"></a>
+#### [MobSys1-Bench: Benchmarking Decision Models for Next-Location Prediction](https://arxiv.org/abs/2612.01275v1) · [PDF](https://arxiv.org/pdf/2612.01275v1) · [Code](https://github.com/ssai-trento/mobsys1-bench)
+- **📅 Published**: 2026-12-01 (v1)
+- **👥 Authors**: Ciro Beneduce; Bruno Lepri; Massimiliano Luca
+- **🏢 Affiliations**: Bruno Kessler Foundation; University of Trento
+- **🎯 Problem**: How accurately do System One decision models rank candidate next locations and abstain on unseen ones?
+- **💡 Contribution**: Introduces MobSys1-Bench, 54,177 next-location decisions from New York and Tokyo Foursquare check-ins (MobSys1-Semantic) and YJMob100K grid trajectories (MobSys1-Geo), each offering K retrieved candidates plus a 'new or unseen place' option. Evaluates 17 decision models zero-shot via OpenRouter—including hosted TypeSafe Jev-1.14, GPT-6 Luna Decisions, Cloudflare Clef, Respan Span-02, Gemini Decision 1, Drex Max Finance and Morph Reflex—against seven heuristics. The best models beat every heuristic at ranking (42.9% semantic / 63.1% geo top-1 at K=20) but rarely abstain and are severely overconfident (Jev-1.14 NLL 4.74, worse than uniform on semantic); a New York abstention threshold transfers to Tokyo for +9.0 to +24.4pp top-1 accuracy.
+---
 <a id="paper-2611-39712"></a>
 #### [Rules of Thumb for Decision Models: What Makes Performance Better (or Worse)](https://arxiv.org/abs/2611.39712v1) · [PDF](https://arxiv.org/pdf/2611.39712v1) · [Code](https://github.com/BjBodner/decision-levers)
 - **📅 Published**: 2026-11-29 (v1)
@@ -1291,8 +1315,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Which steps in an agent trajectory are redundant, and can they be detected automatically?
 - **💡 Contribution**: Includes Jev in a benchmark for detecting redundant steps in agent trajectories.
 ---
-### Related model / method · 24
+### Related model / method · 25
 
+<a id="paper-2612-00949"></a>
+#### [Do Semantic Query Engines Need LLMs? An Experimental Study of Decision Models](https://arxiv.org/abs/2612.00949v1) · [PDF](https://arxiv.org/pdf/2612.00949v1) · [Code 1](https://github.com/decidesql/decide-sql) · [Code 2](https://github.com/decidesql/decide-study)
+- **📅 Published**: 2026-12-01 (v1)
+- **👥 Authors**: Oktie Hassanzadeh; Long Vu; Dharmashankar Subramanian
+- **🏢 Affiliations**: IBM
+- **🎯 Problem**: Do semantic SQL query engines still need LLMs or LLM escalation once calibrated decision models are available?
+- **💡 Contribution**: Systematic experimental study in DecideSQL (2612.00962) across SemBench and DecideBench (joins, quantifiers, negation, aggregates), treating the evaluation reference—human gold labels versus what the text literally states—as an explicit variable. Compares three open-weight decision models (elephant-1 9B, pplx-decider-v1.2 26B, pplx-decider-flash-v1.2 4B) against open and hosted LLMs and escalation cascades: without labels elephant-1 matches or beats gpt-oss-120b on most SemBench queries at 1/12 the cost; with 200 labels per predicate, pplx-decider beats every open-weight LLM against gold labels and escalating uncertain decisions to an LLM mostly hurts. Hosted Jev is cited only as prior work.
+---
 <a id="paper-2611-41675"></a>
 #### [HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?](https://arxiv.org/abs/2611.41675v1) · [PDF](https://arxiv.org/pdf/2611.41675v1) · [Code](https://github.com/dengzhe-hou/HumanDec)
 - **📅 Published**: 2026-11-30 (v1)
@@ -1490,8 +1522,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 20
+### Direct Jev · 21
 
+<a id="paper-2612-01182"></a>
+#### [Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection](https://arxiv.org/abs/2612.01182v1) · [PDF](https://arxiv.org/pdf/2612.01182v1)
+- **📅 Published**: 2026-12-01 (v1)
+- **👥 Authors**: Lovedeep Gondara; Jekaterina Novikova; Sagarika Suresh et al. (5 authors)
+- **🏢 Affiliations**: The Vanguard Group, Inc.
+- **🎯 Problem**: Do Jev and open Jev-style decision models predict human-rated quality faithfully when selecting data?
+- **💡 Contribution**: Evaluates data-selection faithfulness on HelpSteer2 and MultiPref (retaining per-annotator disagreement), comparing hosted Jev (jev-1.13 and jev-1.14), four open Jev-style TDMs (JEV-9B, Kev-4B, MiniCPM5-2B-Jev, Jev-Omni), their matched backbones as option readouts and generative judges, and MiMo-V2.6-Flash. Every scorer overstates top-quarter quality; open imitations do not inherit hosted Jev's calibration (even JEV-9B distilled from jev-1.13), and the large LLM judge is more faithful than hosted Jev. Platt scaling on 100 items brings mean selection calibration error below 0.05 across all scorers, and a 4-12B backbone's single-pass option readout matches hosted Jev's selection quality at comparable latency.
+---
 <a id="paper-2611-40528"></a>
 #### [Typed Decision Probabilities Can Fail Silently](https://arxiv.org/abs/2611.40528v1) · [PDF](https://arxiv.org/pdf/2611.40528v1)
 - **📅 Published**: 2026-11-30 (v1)
@@ -1864,8 +1904,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 54
+### Direct Jev · 55
 
+<a id="paper-2612-02952"></a>
+#### [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952v1) · [PDF](https://arxiv.org/pdf/2612.02952v1)
+- **📅 Published**: 2026-12-02 (v1)
+- **👥 Authors**: Jan Stiefel; Arthur Alleaume; Jonathan Allen et al. (6 authors)
+- **🏢 Affiliations**: CSIRO Technology; École Centrale de Nantes; CentraleSupélec; The University of Adelaide; The University of Queensland +1 more
+- **🎯 Problem**: How can an LLM-planned physical robot react in sub-second time and learn new reflexes without retraining?
+- **💡 Contribution**: Presents ReSOAR, a hardware-agnostic framework keeping the MLLM planner out of the robot control loop: the planner compiles each task once at run time into a semi-formal task graph, while background reflexes and step guards driven by hosted Jev (typesafe/jev-1.14 via OpenRouter, ~0.6s cadence) plus an OS-style interrupt hierarchy halt, preempt or redirect the robot directly in code. From one sentence (optionally one demonstration), ReSOAR composes a new reflex or task graph in seconds without training. Deployed with the Razmo articulated sensor head on a Unitree G1 humanoid for real-time open-ended tasks.
+---
 <a id="paper-2611-40847"></a>
 #### [OLED: Online Latent Exception Detector via Semantic Rules and Jev for Embodied Tasks](https://arxiv.org/abs/2611.40847v1) · [PDF](https://arxiv.org/pdf/2611.40847v1)
 - **📅 Published**: 2026-11-30 (v1)
@@ -2534,8 +2582,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 56
+### Direct Jev · 57
 
+<a id="paper-2612-00802"></a>
+#### [World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents](https://arxiv.org/abs/2612.00802v1) · [PDF](https://arxiv.org/pdf/2612.00802v1)
+- **📅 Published**: 2026-12-01 (v1)
+- **👥 Authors**: Bo Shen; Junjie Zhang; Peijie Gao et al. (7 authors)
+- **🏢 Affiliations**: Novo Ordo for AI
+- **🎯 Problem**: How can an actor-independent runtime monitor catch cross-step risks in long-horizon agents without approving every action?
+- **💡 Contribution**: Introduces World Decision Model (WDM), an actor-independent runtime monitor for coding and computer-use agents built from three typed-decision stages: World maintains a Decision-Sufficient State (DSS) of entities, provenance and authorization scope; Dynamics predicts candidate-action effects via parallel typed decision queries; Decision evaluates the predicted state in one call, with Chain-of-Decision propagating state across steps. Trained as WDM-4B and WDM-27B and benchmarked against closed-source decision models (hosted Jev 1.14 and OpenAI Decisions) and open decision models (PPLX Decider Flash/v1.2) across four trajectory-audit benchmarks, WDM-27B leads all baselines at 91.03% AUROC and 73.81% TPR at <=5% FPR.
+---
 <a id="paper-2611-35673"></a>
 #### [Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass](https://arxiv.org/abs/2611.35673v1) · [PDF](https://arxiv.org/pdf/2611.35673v1)
 - **📅 Published**: 2026-11-26 (v1)
@@ -2984,7 +3040,7 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 <a id="paper-2611-41434"></a>
 #### [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://arxiv.org/abs/2611.41434v1) · [PDF](https://arxiv.org/pdf/2611.41434v1) · [Code](https://github.com/AI45Lab/AgentDoG)
 - **📅 Published**: 2026-11-30 (v1)
-- **👥 Authors**: Dongrui Liu; Qingyu Liu; Tianyi Zhou et al. (25 authors)
+- **👥 Authors**: Dongrui Liu; Qingyu Liu; Tianyi Zhou et al. (41 authors)
 - **🏢 Affiliations**: Shanghai Artificial Intelligence Laboratory
 - **🎯 Problem**: How can long-horizon agent risks be characterised, evaluated and caught efficiently?
 - **💡 Contribution**: Updates the agentic-safety taxonomy for emergent long-horizon risks (ATBench-Pro) and builds ManipulationArena with goal-manipulation attacks. For efficiency it trains the AgentDoG family (0.8B-9B): AgentDoG2 for trajectory-level guardrails, AgentDoG-Step for step-level, and AgentDoG-Jev - inspired by Jev, TypeSafe's System One model - which predicts type-safe decision fields (using TypeSafe's noul question type) in a single forward pass and emits structured JSON, outperforming closed-source models like GPT-6.1-Sol at ~100x lower cost. A Jev-paradigm application to safety guardrails; hosted Jev itself is not evaluated.
@@ -3172,8 +3228,24 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 78
+### Direct Jev · 80
 
+<a id="paper-2612-02918"></a>
+#### [Prune First, Optimize Globally: Scalable Semantic Query Processing with UniBays](https://arxiv.org/abs/2612.02918v1) · [PDF](https://arxiv.org/pdf/2612.02918v1)
+- **📅 Published**: 2026-12-02 (v1)
+- **👥 Authors**: Zhengle Wang; Hanxu Yan; Weizheng Wang et al. (6 authors)
+- **🏢 Affiliations**: Purdue University; KAIST; University of Utah
+- **🎯 Problem**: How can semantic SQL engines scale multi-join queries over unstructured data with global quality guarantees?
+- **💡 Contribution**: Follow-on to JEVDB (2610.02046): UniBays couples hosted Jev (and Liquid AI d1.2-ultra) with three stages—Yannakakis-inspired relational reduction, a reusable proposition-based semantic index, and a quality-aware global optimizer over Boolean query lineage using online score-bin calibration and selective gpt-6-luna escalation to meet precision/recall targets. On all 21 SemBench queries, UniBays-Flash with Jev runs 56.8x-82.4x faster and 3.2x-7.9x cheaper than Palimpzest, LOTUS and SEMA (40.99s, $1.20, 0.858 mean quality), and finishes all 27 billion-pair Shelob instances in 5.8-209.4s (F1 0.77-1.00).
+---
+<a id="paper-2612-01313"></a>
+#### [Diagnose Before You Tune: Agentic Bottleneck Diagnosis for Database Tuning](https://arxiv.org/abs/2612.01313v1) · [PDF](https://arxiv.org/pdf/2612.01313v1) · [Code](https://github.com/xinyueyangiscas/DiagTune)
+- **📅 Published**: 2026-12-01 (v1)
+- **👥 Authors**: Xinyue Yang; Chaozheng Wang; Chen Zheng et al. (5 authors)
+- **🏢 Affiliations**: University of Chinese Academy of Sciences; Institute of Software, Chinese Academy of Sciences; The Chinese University of Hong Kong
+- **🎯 Problem**: How can an agentic DBMS tuner identify the active runtime resource bottleneck before adjusting knobs?
+- **💡 Contribution**: DiagTune coordinates specialized LLM agents across seven DBMS resource categories to distill runtime state into structured evidence documents, then calls hosted JEV (Almeida, 2026) directly as its calibrated bottleneck-severity scorer. Combining JEV bottleneck probabilities with discounted historical reward and an exploration bonus selects the target bottleneck before an LLM decision agent recommends knob updates. Across four OLTP and two OLAP workloads on MySQL, DiagTune improves performance by 106.72% on average and converges 2.3x faster than SOTA baselines; replacing JEV with DeepSeek-V4.1-Flash is over 6x slower and nearly 4x costlier ($0.013 vs $0.003 per session).
+---
 <a id="paper-2611-41111"></a>
 #### [DecisionAD: Training-Free Anomaly Detection with Consistent Answers and Visual Evidence](https://arxiv.org/abs/2611.41111v1) · [PDF](https://arxiv.org/pdf/2611.41111v1)
 - **📅 Published**: 2026-11-30 (v1)
@@ -3797,8 +3869,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Can a low-latency decision model replace LLMs in edge service orchestration?
 - **💡 Contribution**: Integrates Jev into edge service orchestration and measures verified requests, admission behavior and execution outcomes.
 ---
-### Related model / method · 66
+### Related model / method · 67
 
+<a id="paper-2612-00962"></a>
+#### [DecideSQL: Probabilistic Semantic Query Processing with Decision Models](https://arxiv.org/abs/2612.00962v1) · [PDF](https://arxiv.org/pdf/2612.00962v1) · [Code](https://github.com/decidesql/decide-sql)
+- **📅 Published**: 2026-12-01 (v1)
+- **👥 Authors**: Oktie Hassanzadeh; Long Vu; Dharmashankar Subramanian
+- **🏢 Affiliations**: IBM
+- **🎯 Problem**: How can a SQL engine turn decision-model probabilities into calibrated, explainable semantic query answers?
+- **💡 Contribution**: Presents DecideSQL, an open-source semantic query engine built on DuckDB that models each natural-language predicate as a probabilistic relation supplied on demand by a decision model. Ships a cached decision store keyed by (decider, question, text), an exact Explain decision-count estimator, per-reference calibration maps (supporting gold labels or text-grounded readings), safe-plan SQL probability aggregates, and a lineage-guided label planner. Wraps open-weight decision models (elephant-1, pplx-decider-v1.2, pplx-decider-flash-v1.2) and serves as the testbed for 2612.00949; hosted Jev is cited only as background.
+---
 <a id="paper-2611-41318"></a>
 #### [ForensicJev: Adapting Jev-style decision models for image forgery detection and source attribution](https://arxiv.org/abs/2611.41318v1) · [PDF](https://arxiv.org/pdf/2611.41318v1)
 - **📅 Published**: 2026-11-30 (v1)
@@ -4370,7 +4450,7 @@ Earlier work on calibration, rejection, cascades, and generalist classification.
 | --- | --- |
 | Download and cite | [JSON](data/papers.json) · [BibTeX](references.bib) |
 | Check inclusion evidence | [Evidence ledger](docs/EVIDENCE.md) · [Selection rules](docs/METHODOLOGY.md) |
-| Understand search coverage | [Search log](docs/SEARCH_LOG.md) · [X and CN-platform search (12-02)](docs/SOCIAL_SEARCH_2026-12-02.md) · [arXiv search (12-02)](docs/ARXIV_SEARCH_2026-12-02.md) |
+| Understand search coverage | [Search log](docs/SEARCH_LOG.md) · [X and CN-platform search (12-03)](docs/SOCIAL_SEARCH_2026-12-03.md) · [arXiv search (12-03)](docs/ARXIV_SEARCH_2026-12-03.md) |
 | Inspect screening | [Screening ledger](data/screening.json) · [Pending](docs/PENDING.md) |
 | Contribute | [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) |
 

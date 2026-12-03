@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-02",
+  "updated_on": "2026-12-03",
   "window": {
     "start": "2025-10-16",
-    "end": "2026-11-30",
+    "end": "2026-12-02",
     "basis": "first submission; reviewed version and verification date recorded per paper"
   },
   "categories": {
@@ -49,6 +49,790 @@
     "2610.04345"
   ],
   "papers": [
+    {
+      "arxiv_id": "2612.02952",
+      "title": "ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems",
+      "authors": [
+        "Jan Stiefel",
+        "Arthur Alleaume",
+        "Jonathan Allen",
+        "Qi Wu",
+        "Brendan Tidd",
+        "Jiajun Liu"
+      ],
+      "affiliations": [
+        "CSIRO Technology",
+        "École Centrale de Nantes",
+        "CentraleSupélec",
+        "The University of Adelaide",
+        "The University of Queensland",
+        "Responsible AI Research Centre"
+      ],
+      "first_submitted": "2026-12-02",
+      "updated": "2026-12-02",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.02952",
+      "reviewed_url": "https://arxiv.org/abs/2612.02952v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02952v1",
+      "arxiv_categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "agents",
+      "relation_level": "direct",
+      "tags": [
+        "agents",
+        "robotics",
+        "embodied",
+        "reflexes"
+      ],
+      "summary": {
+        "en": "Presents ReSOAR, a hardware-agnostic framework keeping the MLLM planner out of the robot control loop: the planner compiles each task once at run time into a semi-formal task graph, while background reflexes and step guards driven by hosted Jev (typesafe/jev-1.14 via OpenRouter, ~0.6s cadence) plus an OS-style interrupt hierarchy halt, preempt or redirect the robot directly in code. From one sentence (optionally one demonstration), ReSOAR composes a new reflex or task graph in seconds without training. Deployed with the Razmo articulated sensor head on a Unitree G1 humanoid for real-time open-ended tasks.",
+        "zh": "提出硬件无关的具身机器人框架 ReSOAR,把多模态大模型规划器移出实时控制环:规划器在运行时一次性将任务组织为半形式化任务图,后台反射与步级门控由托管 Jev(经 OpenRouter 调用 typesafe/jev-1.14,约 0.6 秒周期)配合操作系统式中断层级直接在代码层启停、抢占或转向。仅凭一句话(可选加一次演示)即可在数秒内组合新反射或任务图而无需训练。系统携自研 Razmo 铰接传感头部署于 Unitree G1 人形机器人完成开放式任务。"
+      },
+      "problem": {
+        "en": "How can an LLM-planned physical robot react in sub-second time and learn new reflexes without retraining?",
+        "zh": "由大模型规划的实体机器人如何实现亚秒级响应,并在免训练下快速习得新反射?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "background reflexes driven by a fast decision model",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.02952v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "composes a new reflex or task graph and has it running within seconds",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.02952v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-03",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.02952v1",
+      "source_abstract_sha256": "595d3819a345d08c30d8a9b8a6f707322febe53dbdf2aac3a188ec6fc35a06ac"
+    },
+    {
+      "arxiv_id": "2612.02918",
+      "title": "Prune First, Optimize Globally: Scalable Semantic Query Processing with UniBays",
+      "authors": [
+        "Zhengle Wang",
+        "Hanxu Yan",
+        "Weizheng Wang",
+        "Kyoungmin Kim",
+        "Fuheng Zhao",
+        "Chunwei Liu"
+      ],
+      "affiliations": [
+        "Purdue University",
+        "KAIST",
+        "University of Utah"
+      ],
+      "first_submitted": "2026-12-02",
+      "updated": "2026-12-02",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.02918",
+      "reviewed_url": "https://arxiv.org/abs/2612.02918v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02918v1",
+      "arxiv_categories": [
+        "cs.DB",
+        "cs.AI"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "direct",
+      "tags": [
+        "applications",
+        "databases",
+        "semantic-queries",
+        "calibration"
+      ],
+      "summary": {
+        "en": "Follow-on to JEVDB (2610.02046): UniBays couples hosted Jev (and Liquid AI d1.2-ultra) with three stages—Yannakakis-inspired relational reduction, a reusable proposition-based semantic index, and a quality-aware global optimizer over Boolean query lineage using online score-bin calibration and selective gpt-6-luna escalation to meet precision/recall targets. On all 21 SemBench queries, UniBays-Flash with Jev runs 56.8x-82.4x faster and 3.2x-7.9x cheaper than Palimpzest, LOTUS and SEMA (40.99s, $1.20, 0.858 mean quality), and finishes all 27 billion-pair Shelob instances in 5.8-209.4s (F1 0.77-1.00).",
+        "zh": "JEVDB(2610.02046)团队的后续工作:UniBays 把托管 Jev(并对比 Liquid AI d1.2-ultra)纳入三阶段执行——Yannakakis 式关系归约、可复用命题语义索引,以及基于布尔查询血缘的质量感知全局优化器(在线分箱校准+按需升级至 gpt-6-luna 以达成精确率/召回率目标)。在全部 21 条 SemBench 查询上,使用 Jev 的 UniBays-Flash 比 Palimpzest/LOTUS/SEMA 快 56.8–82.4 倍、省 3.2–7.9 倍(40.99 秒、$1.20、均质 0.858),并在十亿级候选空间的 27 个 Shelob 实例上 5.8–209.4 秒全数跑完(F1 0.77–1.00)。"
+      },
+      "problem": {
+        "en": "How can semantic SQL engines scale multi-join queries over unstructured data with global quality guarantees?",
+        "zh": "语义 SQL 引擎如何在保证全局查询质量的同时扩展非结构化数据上的多连接查询?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "couples high-throughput, non-generative decision models with principled pruning",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.02918v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "UniBays achieves the lowest latency on all 21 SemBench queries",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.02918v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-03",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.02918v1",
+      "source_abstract_sha256": "6b8f96cbe53db45fea4a887ba35b480a1a3678d8af0fbf7101158e7f7eead915"
+    },
+    {
+      "arxiv_id": "2612.02014",
+      "title": "Beyond Reweighting: Architectural Post-Training for Reasoning LLMs",
+      "authors": [
+        "BoHao Chen"
+      ],
+      "affiliations": [
+        "Independent Researcher"
+      ],
+      "first_submitted": "2026-12-01",
+      "updated": "2026-12-01",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.02014",
+      "reviewed_url": "https://arxiv.org/abs/2612.02014v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02014v1",
+      "arxiv_categories": [
+        "cs.AI"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "architecture",
+      "relation_level": "related",
+      "tags": [
+        "architecture",
+        "post-training",
+        "decision-head",
+        "efficiency"
+      ],
+      "summary": {
+        "en": "Formulates Architectural Post-Training (APT), which freezes a pretrained reasoning LLM backbone, rewires its computation graph in place, and trains only inserted modules. Validates the framework on two instantiations—attaching a decision head to turn a 200k-context reasoning model into a single-step instant decision model over a small action set, and iterating a frozen middle core into a looped reasoner—and organizes the System One (Jev, AnyJev, Kev, Von, TypeLLM) and Recursive Language Model literatures into a unified taxonomy with a leaderboard and SWE-bench Verified protocol. Hosted Jev is positioned in the taxonomy but not evaluated.",
+        "zh": "提出架构后训练(APT)范式:冻结预训练推理 LLM 主干、原地改写计算图并只训练插入模块。论文以两个实例论证该范式——给 200k 上下文推理模型挂接决策头以在单步输出小动作集的显式概率(替代冗长思维链),以及循环迭代冻结中段构造潜步推理器——并将 System One(Jev、AnyJev、Kev、Von、TypeLLM)与递归语言模型文献整理为统一分类体系,给出公开榜单与 SWE-bench Verified 评测协议。托管 Jev 仅用于定位对比,未实测。"
+      },
+      "problem": {
+        "en": "Can rewiring a frozen reasoning LLM's computation graph turn it into a single-step decision model without pretraining?",
+        "zh": "能否在不重训底座的前提下,通过改写冻结推理 LLM 的计算图将其转为单步决策模型?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "Attaching a decision head to a long-context reasoning model",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.02014v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "We propose Architectural Post-Training (APT)",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.02014v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-03",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.02014v1",
+      "source_abstract_sha256": "578a5f25e2faa1bf097ca9f979539a3e5d96d1c7e4111d17e27bc4d776f8954a"
+    },
+    {
+      "arxiv_id": "2612.01313",
+      "title": "Diagnose Before You Tune: Agentic Bottleneck Diagnosis for Database Tuning",
+      "authors": [
+        "Xinyue Yang",
+        "Chaozheng Wang",
+        "Chen Zheng",
+        "Heng Zhang",
+        "Yanjun Wu"
+      ],
+      "affiliations": [
+        "University of Chinese Academy of Sciences",
+        "Institute of Software, Chinese Academy of Sciences",
+        "The Chinese University of Hong Kong"
+      ],
+      "first_submitted": "2026-12-01",
+      "updated": "2026-12-01",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.01313",
+      "reviewed_url": "https://arxiv.org/abs/2612.01313v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01313v1",
+      "arxiv_categories": [
+        "cs.DB"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "direct",
+      "tags": [
+        "applications",
+        "databases",
+        "agents",
+        "tuning"
+      ],
+      "summary": {
+        "en": "DiagTune coordinates specialized LLM agents across seven DBMS resource categories to distill runtime state into structured evidence documents, then calls hosted JEV (Almeida, 2026) directly as its calibrated bottleneck-severity scorer. Combining JEV bottleneck probabilities with discounted historical reward and an exploration bonus selects the target bottleneck before an LLM decision agent recommends knob updates. Across four OLTP and two OLAP workloads on MySQL, DiagTune improves performance by 106.72% on average and converges 2.3x faster than SOTA baselines; replacing JEV with DeepSeek-V4.1-Flash is over 6x slower and nearly 4x costlier ($0.013 vs $0.003 per session).",
+        "zh": "DiagTune 协调跨七类数据库资源的专用 LLM 智能体将运行时状态提炼为结构化证据文档,随后直接调用托管 JEV(Almeida, 2026)作为校准瓶颈严重度打分器。系统把 JEV 瓶颈概率、折扣历史收益与探索奖励结合选出目标瓶颈,再由 LLM 决策智能体给出参数调整。在 MySQL 的四个 OLTP 与两个 OLAP 负载上,DiagTune 平均提速 106.72%、收敛快 2.3 倍;消融把 JEV 换成 DeepSeek-V4.1-Flash 会慢逾 6 倍、费用贵近 4 倍(每轮会话 $0.013 对 $0.003)。"
+      },
+      "problem": {
+        "en": "How can an agentic DBMS tuner identify the active runtime resource bottleneck before adjusting knobs?",
+        "zh": "智能体数据库调优如何在调整参数前先定位当前的运行时资源瓶颈?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "DiagTune applies JEV (Almeida, 2026), a specialized judgment model",
+          "location": "paper full text (§1, adaptive bottleneck selection)",
+          "source_url": "https://arxiv.org/html/2612.01313v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "improves performance by an average of 106.72% and converges 2.3xfaster",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.01313v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-03",
+      "code": [
+        {
+          "url": "https://github.com/xinyueyangiscas/DiagTune",
+          "source_url": "https://arxiv.org/abs/2612.01313v1",
+          "source_location": "paper full text (§1, 'have been made available at')",
+          "verified_on": "2026-12-03",
+          "verification": "Author-linked repository; GitHub API confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2612.01313v1",
+      "source_abstract_sha256": "bf2fab199b4b093a9b316b73aaeeb6f47f319fdabf9e2d160b817fc1418d49d0"
+    },
+    {
+      "arxiv_id": "2612.01275",
+      "title": "MobSys1-Bench: Benchmarking Decision Models for Next-Location Prediction",
+      "authors": [
+        "Ciro Beneduce",
+        "Bruno Lepri",
+        "Massimiliano Luca"
+      ],
+      "affiliations": [
+        "Bruno Kessler Foundation",
+        "University of Trento"
+      ],
+      "first_submitted": "2026-12-01",
+      "updated": "2026-12-01",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.01275",
+      "reviewed_url": "https://arxiv.org/abs/2612.01275v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01275v1",
+      "arxiv_categories": [
+        "cs.AI"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "evaluation",
+      "relation_level": "direct",
+      "tags": [
+        "evaluation",
+        "benchmark",
+        "mobility",
+        "abstention"
+      ],
+      "summary": {
+        "en": "Introduces MobSys1-Bench, 54,177 next-location decisions from New York and Tokyo Foursquare check-ins (MobSys1-Semantic) and YJMob100K grid trajectories (MobSys1-Geo), each offering K retrieved candidates plus a 'new or unseen place' option. Evaluates 17 decision models zero-shot via OpenRouter—including hosted TypeSafe Jev-1.14, GPT-6 Luna Decisions, Cloudflare Clef, Respan Span-02, Gemini Decision 1, Drex Max Finance and Morph Reflex—against seven heuristics. The best models beat every heuristic at ranking (42.9% semantic / 63.1% geo top-1 at K=20) but rarely abstain and are severely overconfident (Jev-1.14 NLL 4.74, worse than uniform on semantic); a New York abstention threshold transfers to Tokyo for +9.0 to +24.4pp top-1 accuracy.",
+        "zh": "发布 MobSys1-Bench,包含来自纽约/东京 Foursquare 签到(MobSys1-Semantic)与 YJMob100K 网格轨迹(MobSys1-Geo)的 54,177 个下一地点决策,每题提供 K 个检索候选外加「未见新地点」选项。经 OpenRouter 零样本评测 17 个决策模型——含托管 TypeSafe Jev-1.14、GPT-6 Luna Decisions、Cloudflare Clef、Respan Span-02、Gemini Decision 1、Drex Max Finance 与 Morph Reflex——对比七种启发式基线。最优模型排序胜过所有启发式(K=20 时语义 42.9%/地理 63.1% Top-1),但极少拒答且严重过自信(Jev-1.14 语义 NLL 达 4.74,劣于均匀分布);在纽约拟合的拒答阈值迁至东京可提 Top-1 9.0–24.4 个百分点。"
+      },
+      "problem": {
+        "en": "How accurately do System One decision models rank candidate next locations and abstain on unseen ones?",
+        "zh": "System One 决策模型在下一地点预测中排序候选地点与拒答未见地点的表现如何?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "System One decision models offer a third route",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.01275v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "We introduce MobSys1-Bench, 54,177 decisions",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.01275v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-03",
+      "code": [
+        {
+          "url": "https://github.com/ssai-trento/mobsys1-bench",
+          "source_url": "https://arxiv.org/abs/2612.01275v1",
+          "source_location": "paper full text (§1, 'the evaluation is released at')",
+          "verified_on": "2026-12-03",
+          "verification": "Author-linked repository; GitHub API confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2612.01275v1",
+      "source_abstract_sha256": "a610a4117e4dcc2d2c3e8a0c45622944f99203cc284708077c8477254c6fabd4"
+    },
+    {
+      "arxiv_id": "2612.01182",
+      "title": "Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection",
+      "authors": [
+        "Lovedeep Gondara",
+        "Jekaterina Novikova",
+        "Sagarika Suresh",
+        "Jack Ji",
+        "Jithin Pradeep"
+      ],
+      "affiliations": [
+        "The Vanguard Group, Inc."
+      ],
+      "first_submitted": "2026-12-01",
+      "updated": "2026-12-01",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.01182",
+      "reviewed_url": "https://arxiv.org/abs/2612.01182v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01182v1",
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "calibration",
+      "relation_level": "direct",
+      "tags": [
+        "calibration",
+        "evaluation",
+        "data-selection",
+        "judges"
+      ],
+      "summary": {
+        "en": "Evaluates data-selection faithfulness on HelpSteer2 and MultiPref (retaining per-annotator disagreement), comparing hosted Jev (jev-1.13 and jev-1.14), four open Jev-style TDMs (JEV-9B, Kev-4B, MiniCPM5-2B-Jev, Jev-Omni), their matched backbones as option readouts and generative judges, and MiMo-V2.6-Flash. Every scorer overstates top-quarter quality; open imitations do not inherit hosted Jev's calibration (even JEV-9B distilled from jev-1.13), and the large LLM judge is more faithful than hosted Jev. Platt scaling on 100 items brings mean selection calibration error below 0.05 across all scorers, and a 4-12B backbone's single-pass option readout matches hosted Jev's selection quality at comparable latency.",
+        "zh": "在保留标注者分歧的 HelpSteer2 与 MultiPref 上评测数据筛选忠实度,对比托管 Jev(jev-1.13 与 jev-1.14)、四个开源 Jev 式决策模型(JEV-9B、Kev-4B、MiniCPM5-2B-Jev、Jev-Omni)、各自底座的选项读出/生成式裁判模式以及大型裁判模型 MiMo-V2.6-Flash。所有打分器均高估前 25% 选出数据的质量;开源仿品并未继承托管 Jev 的校准(即便是从 jev-1.13 蒸馏的 JEV-9B),且大 LLM 裁判比托管 Jev 更忠实。用 100 条样本做 Platt 校准即可将各模型平均筛选校准误差压到 0.05 以下,而 4–12B 开源底座的单遍选项读出就能以相近时延追平托管 Jev 的筛选质量。"
+      },
+      "problem": {
+        "en": "Do Jev and open Jev-style decision models predict human-rated quality faithfully when selecting data?",
+        "zh": "用于数据筛选时,Jev 与开源 Jev 式决策模型的概率能否忠实预测人工标注质量?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "compare hosted Jev, four open Jev-style models",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.01182v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "open models are not reliably more faithful than their backbones",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.01182v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-03",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.01182v1",
+      "source_abstract_sha256": "399187300ed71ffa6a8f9d83dea77f6bbe7ba82f52412ebbaf07207b0c505ce9"
+    },
+    {
+      "arxiv_id": "2612.00962",
+      "title": "DecideSQL: Probabilistic Semantic Query Processing with Decision Models",
+      "authors": [
+        "Oktie Hassanzadeh",
+        "Long Vu",
+        "Dharmashankar Subramanian"
+      ],
+      "affiliations": [
+        "IBM"
+      ],
+      "first_submitted": "2026-12-01",
+      "updated": "2026-12-01",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.00962",
+      "reviewed_url": "https://arxiv.org/abs/2612.00962v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.00962v1",
+      "arxiv_categories": [
+        "cs.DB",
+        "cs.AI"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "related",
+      "tags": [
+        "applications",
+        "databases",
+        "semantic-queries",
+        "calibration"
+      ],
+      "summary": {
+        "en": "Presents DecideSQL, an open-source semantic query engine built on DuckDB that models each natural-language predicate as a probabilistic relation supplied on demand by a decision model. Ships a cached decision store keyed by (decider, question, text), an exact Explain decision-count estimator, per-reference calibration maps (supporting gold labels or text-grounded readings), safe-plan SQL probability aggregates, and a lineage-guided label planner. Wraps open-weight decision models (elephant-1, pplx-decider-v1.2, pplx-decider-flash-v1.2) and serves as the testbed for 2612.00949; hosted Jev is cited only as background.",
+        "zh": "提出基于 DuckDB 的开源语义查询引擎 DecideSQL,把自然语言谓词建模为由决策模型按需供给概率的概率关系。系统包含按(决策器、问题、文本)索引的决策缓存库、精确预估调用次数的 Explain、面向不同参考真值(人工标注或文本直读)的校准映射、安全计划的 SQL 概率聚合及沿血缘定位高价值标注样本的标注规划器。封装开放权重决策模型(elephant-1、pplx-decider-v1.2、pplx-decider-flash-v1.2)并作为 2612.00949 的实验平台;托管 Jev 仅作背景引用。"
+      },
+      "problem": {
+        "en": "How can a SQL engine turn decision-model probabilities into calibrated, explainable semantic query answers?",
+        "zh": "SQL 引擎如何把决策模型输出的概率转化为经校准、可解释的语义查询结果?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "Decision models, small models that return the probability of a yes",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.00962v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "We present DecideSQL, a semantic query engine on DuckDB",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.00962v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-03",
+      "code": [
+        {
+          "url": "https://github.com/decidesql/decide-sql",
+          "source_url": "https://arxiv.org/abs/2612.00962v1",
+          "source_location": "paper full text (§10 Conclusion, 'are open source at')",
+          "verified_on": "2026-12-03",
+          "verification": "Author-linked repository; GitHub API confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2612.00962v1",
+      "source_abstract_sha256": "d9a1f738127cf69184199016005aa8ff56b67971b6d3a733f5421308b7adb45b"
+    },
+    {
+      "arxiv_id": "2612.00949",
+      "title": "Do Semantic Query Engines Need LLMs? An Experimental Study of Decision Models",
+      "authors": [
+        "Oktie Hassanzadeh",
+        "Long Vu",
+        "Dharmashankar Subramanian"
+      ],
+      "affiliations": [
+        "IBM"
+      ],
+      "first_submitted": "2026-12-01",
+      "updated": "2026-12-01",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.00949",
+      "reviewed_url": "https://arxiv.org/abs/2612.00949v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.00949v1",
+      "arxiv_categories": [
+        "cs.DB",
+        "cs.AI"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "evaluation",
+      "relation_level": "related",
+      "tags": [
+        "evaluation",
+        "databases",
+        "semantic-queries",
+        "benchmark"
+      ],
+      "summary": {
+        "en": "Systematic experimental study in DecideSQL (2612.00962) across SemBench and DecideBench (joins, quantifiers, negation, aggregates), treating the evaluation reference—human gold labels versus what the text literally states—as an explicit variable. Compares three open-weight decision models (elephant-1 9B, pplx-decider-v1.2 26B, pplx-decider-flash-v1.2 4B) against open and hosted LLMs and escalation cascades: without labels elephant-1 matches or beats gpt-oss-120b on most SemBench queries at 1/12 the cost; with 200 labels per predicate, pplx-decider beats every open-weight LLM against gold labels and escalating uncertain decisions to an LLM mostly hurts. Hosted Jev is cited only as prior work.",
+        "zh": "在 DecideSQL(2612.00962)中围绕 SemBench 与新建的 DecideBench(含连接、量词、否定与聚合)开展系统实验,将评测参考真值(数据自带人工金标 vs 文本字面含义)显式设为变量。对比三个开放权重决策模型(elephant-1 9B、pplx-decider-v1.2 26B、pplx-decider-flash-v1.2 4B)与开源/托管 LLM 及升级级联:无标注时 9B elephant-1 以十二分之一成本在多数 SemBench 查询追平或胜过 gpt-oss-120b;每谓词 200 条标注下 pplx-decider 在金标上超越全部开源 LLM,把不确定决策升级给 LLM 多数反而变差。托管 Jev 仅作背景引用。"
+      },
+      "problem": {
+        "en": "Do semantic SQL query engines still need LLMs or LLM escalation once calibrated decision models are available?",
+        "zh": "有了校准决策模型后,语义 SQL 查询引擎是否还需要大模型或向大模型升级级联?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "decision models, small models that answer yes/no, choice and score questions",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.00949v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "a 9B decision model matches or beats a 120B LLM on most",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.00949v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-03",
+      "code": [
+        {
+          "url": "https://github.com/decidesql/decide-sql",
+          "source_url": "https://arxiv.org/abs/2612.00949v1",
+          "source_location": "paper full text (Availability note, 'DecideSQL is available at')",
+          "verified_on": "2026-12-03",
+          "verification": "Author-linked repository; GitHub API confirmed public and accessible. Code not executed."
+        },
+        {
+          "url": "https://github.com/decidesql/decide-study",
+          "source_url": "https://arxiv.org/abs/2612.00949v1",
+          "source_location": "paper full text (Availability note, 'scripts of this paper are available at')",
+          "verified_on": "2026-12-03",
+          "verification": "Author-linked repository; GitHub API confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2612.00949v1",
+      "source_abstract_sha256": "a1b41b76df89c6e05963220aeb5dc4352fb3b5c11bd8f2f5d2221de022ec7b8d"
+    },
+    {
+      "arxiv_id": "2612.00868",
+      "title": "Instinct-Reranker: From Ranking to Decisions in Retrieval",
+      "authors": [
+        "Siqiao Xue",
+        "Zexian Zhang",
+        "Ning Hu"
+      ],
+      "affiliations": [
+        "ZooWork.ai"
+      ],
+      "first_submitted": "2026-12-01",
+      "updated": "2026-12-01",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.00868",
+      "reviewed_url": "https://arxiv.org/abs/2612.00868v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.00868v1",
+      "arxiv_categories": [
+        "cs.CL"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "architecture",
+      "relation_level": "direct",
+      "tags": [
+        "architecture",
+        "retrieval",
+        "reranking",
+        "calibration"
+      ],
+      "summary": {
+        "en": "Addresses the ranking-versus-decision trade-off in retrieval: rerankers order candidates well but fail at a fixed threshold, while dedicated decision models decide well but rank worse. Instinct-Reranker (0.8B/2B/4B) scores each candidate independently under a task instruction to output P(yes) in one forward pass, using an anchored objective so score levels stay stable across retrains. Evaluated across nine ranking benchmark families, Jev-Rerank-Bench, and direct held-out comparisons with TypeSafe's closed Jev-1.14 API (Table 1 and Appendix D.10), the 4B model matches or beats open rerankers while matching or surpassing frontier decision models on answer triggering and budgeted retrieval decisions.",
+        "zh": "针对检索中的排序与决策权衡——重排器排序强但单阈值决策差,专用决策模型决策稳但排序弱——提出 Instinct-Reranker(0.8B/2B/4B):在任务指令下独立评估每个候选并单次前向输出 P(yes),以锚定目标保持跨重训分值稳定。在九类排序基准、Jev-Rerank-Bench 及与 TypeSafe 闭源 Jev-1.14 API 的直接对比(表 1 与附录 D.10)中,4B 模型排序追平或超过同规模开源重排器,同时在答案触发与预算约束等检索决策上追平或超越前沿决策模型。"
+      },
+      "problem": {
+        "en": "Can one single-pass retrieval model both rank well and make threshold-stable keep/reject decisions?",
+        "zh": "单个单遍检索模型能否兼顾高质量重排与单阈值稳定的留存/拒答决策?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "a dedicated decision model decides well but ranks worse",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.00868v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "Instinct-Reranker (0.8B, 2B, and 4B) judges each candidate on its own",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.00868v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-03",
+      "code": [
+        {
+          "url": "https://github.com/SerendipityOneInc/instinct-reranker",
+          "source_url": "https://arxiv.org/abs/2612.00868v1",
+          "source_location": "paper title page (author-linked 'Code' link in header)",
+          "verified_on": "2026-12-03",
+          "verification": "Author-linked repository; GitHub API confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2612.00868v1",
+      "source_abstract_sha256": "09d9f962fee02867832908839c94526c94eeab4e37b1a546a32b2660c70e5b32"
+    },
+    {
+      "arxiv_id": "2612.00802",
+      "title": "World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents",
+      "authors": [
+        "Bo Shen",
+        "Junjie Zhang",
+        "Peijie Gao",
+        "Yongjie Zeng",
+        "Shixin Hong",
+        "Lifeng Chang",
+        "Dehui Li"
+      ],
+      "affiliations": [
+        "Novo Ordo for AI"
+      ],
+      "first_submitted": "2026-12-01",
+      "updated": "2026-12-01",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.00802",
+      "reviewed_url": "https://arxiv.org/abs/2612.00802v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.00802v1",
+      "arxiv_categories": [
+        "cs.AI"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "security",
+      "relation_level": "direct",
+      "tags": [
+        "security",
+        "agents",
+        "monitoring",
+        "world-model"
+      ],
+      "summary": {
+        "en": "Introduces World Decision Model (WDM), an actor-independent runtime monitor for coding and computer-use agents built from three typed-decision stages: World maintains a Decision-Sufficient State (DSS) of entities, provenance and authorization scope; Dynamics predicts candidate-action effects via parallel typed decision queries; Decision evaluates the predicted state in one call, with Chain-of-Decision propagating state across steps. Trained as WDM-4B and WDM-27B and benchmarked against closed-source decision models (hosted Jev 1.14 and OpenAI Decisions) and open decision models (PPLX Decider Flash/v1.2) across four trajectory-audit benchmarks, WDM-27B leads all baselines at 91.03% AUROC and 73.81% TPR at <=5% FPR.",
+        "zh": "提出面向编程与电脑操控智能体的独立运行时监控框架 World Decision Model(WDM):World 维护含实体、来源与授权范围的决策充分状态(DSS);Dynamics 用并行类型化决策查询更新 DSS 并预测候选动作后果;Decision 单次调用判定预测状态,再由 Chain-of-Decision 跨步传递状态。论文训练 WDM-4B/27B,并在四个轨迹审计基准上与闭源决策模型(托管 Jev 1.14、OpenAI Decisions)及开放决策模型(PPLX Decider Flash/v1.2)对比,WDM-27B 在全部六项宏平均指标领先(91.03% AUROC、FPR<=5% 时 73.81% TPR)。"
+      },
+      "problem": {
+        "en": "How can an actor-independent runtime monitor catch cross-step risks in long-horizon agents without approving every action?",
+        "zh": "独立于执行体的运行时监控器如何在不逐条审批的前提下拦截长程智能体的跨步风险?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "predicts candidate-action effects via parallel typed decision queries",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.00802v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "achieving 91.03% AUROC and 73.81% TPR at FPR",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.00802v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-03",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.00802v1",
+      "source_abstract_sha256": "48ebb2d318a5f5d27d32059b9c3f5d2fa52fcb78d08eb89864e2e800371b2da2"
+    },
     {
       "arxiv_id": "2612.00235",
       "title": "Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage",
@@ -223,7 +1007,23 @@
         "Yueming Lyu",
         "Wen Shen",
         "Wenjie Wang",
-        "Le Yang"
+        "Le Yang",
+        "Qiaosheng Zhang",
+        "Xiang Wang",
+        "Bo Zhang",
+        "Mingjie Li",
+        "Yinpeng Dong",
+        "Zhuosheng Zhang",
+        "Zhongjie Ba",
+        "Shangding Gu",
+        "Jie Zhang",
+        "Na Zou",
+        "Tianhang Zheng",
+        "Quanshi Zhang",
+        "Xingjun Ma",
+        "Hui Xue",
+        "Xiangnan He",
+        "Xia Hu"
       ],
       "affiliations": [
         "Shanghai Artificial Intelligence Laboratory"
@@ -1042,7 +1842,7 @@
         }
       ],
       "metadata_source": "https://arxiv.org/abs/2611.39842v1",
-      "source_abstract_sha256": "5bc7b3ec258d9c8ffad308cac1418aaa359b4e1c2d139f66f97b2e9274629429"
+      "source_abstract_sha256": "e326a4f50656c287d2e51dc246615df8f80642a2a920bd3e873b5b2135f14de5"
     },
     {
       "arxiv_id": "2611.39712",
