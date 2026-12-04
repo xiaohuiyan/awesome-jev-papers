@@ -1,5 +1,5 @@
 {
-  "screened_on": "2026-12-03",
+  "screened_on": "2026-12-04",
   "candidates": [
     {
       "arxiv_id": "2610.22276",
@@ -5992,6 +5992,86 @@
       "status": "included",
       "reason": "",
       "screened_on": "2026-12-03"
+    },
+    {
+      "arxiv_id": "2612.04053",
+      "title": "Mind the Manifold: Representation Choices in Learning Stable Full-Pose Dynamical Systems",
+      "source_url": "https://arxiv.org/abs/2612.04053v1",
+      "status": "excluded",
+      "reason": "Matched all:\"System One\" via adjacent words across punctuation (\"three full-pose dynamical systems: one without stability guarantees\" in abstract); robot-motion dynamical systems on manifolds, zero Jev/decision-model content.",
+      "screened_on": "2026-12-04"
+    },
+    {
+      "arxiv_id": "2612.02630",
+      "title": "Conservative dark-companion mass limits from partial astrometric orbits: a calibrated search strategy for Gaia DR4",
+      "source_url": "https://arxiv.org/abs/2612.02630v1",
+      "status": "excluded",
+      "reason": "Matched all:\"System 1\" via adjacent words across punctuation (\"of recognisable systems (1-3 kpc)\" in abstract, stemming \"systems\" to \"system\"); Gaia DR4 dark-companion astrometry, zero Jev/decision-model content.",
+      "screened_on": "2026-12-04"
+    },
+    {
+      "arxiv_id": "2612.03117",
+      "title": "High-Resolution and High-Precision CT Reconstruction Using Quantum Annealing under a Limited Qubit Budget",
+      "source_url": "https://arxiv.org/abs/2612.03117v1",
+      "status": "excluded",
+      "reason": "Matched all:\"decision encoder\" via arXiv stemming on \"Decision-encoded Quantum Reconstruction\" and \"this decision encoding\" in the abstract; CT reconstruction with quantum annealing, zero Jev/System One content.",
+      "screened_on": "2026-12-04"
+    },
+    {
+      "arxiv_id": "2612.02556",
+      "title": "SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation",
+      "source_url": "https://arxiv.org/abs/2612.02556v1",
+      "status": "excluded",
+      "reason": "Matched all:\"System 1\" as genuine dual-system robotics naming (System 1 task planner at 10Hz plus a System 0 interaction expert at 40Hz); VLA dexterous manipulation with no Jev, System One model or typed-decision interface anywhere in abstract or inspected body (embodied fast/slow policy framing precedent).",
+      "screened_on": "2026-12-04"
+    },
+    {
+      "arxiv_id": "2611.30989",
+      "title": "WorldLeague: Benchmarking Physical Agency",
+      "source_url": "https://arxiv.org/abs/2611.30989v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-04"
+    },
+    {
+      "arxiv_id": "2612.01514",
+      "title": "Mighty Models, Terrible Teammates",
+      "source_url": "https://arxiv.org/abs/2612.01514v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-04"
+    },
+    {
+      "arxiv_id": "2612.04177",
+      "title": "JeVLM: System 1.5 Made Easy for VLMs",
+      "source_url": "https://arxiv.org/abs/2612.04177v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-04"
+    },
+    {
+      "arxiv_id": "2612.04027",
+      "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
+      "source_url": "https://arxiv.org/abs/2612.04027v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-04"
+    },
+    {
+      "arxiv_id": "2612.03252",
+      "title": "Beyond Decodability: Visual-JEV for Auditing Frozen Multimodal Decisions",
+      "source_url": "https://arxiv.org/abs/2612.03252v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-04"
+    },
+    {
+      "arxiv_id": "2612.03130",
+      "title": "Jev Digital Twin: Accurate, Cheap Twins of Individuals for Millions, via Theory of Mind Learned from Choices",
+      "source_url": "https://arxiv.org/abs/2612.03130v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-04"
     }
   ]
 }

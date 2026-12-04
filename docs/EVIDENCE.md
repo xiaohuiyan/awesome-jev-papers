@@ -3,6 +3,62 @@
 
 Short excerpts support relevance decisions, not paper quality or reproducibility. Scores measure topic fit and substantive contribution only. Abstract-level review is the default; targeted full-text checks are marked. 引文用于核实相关性，不是论文质量或模型性能评分。
 
+<a id="evidence-2612-04177"></a>
+## 2612.04177 — JeVLM: System 1.5 Made Easy for VLMs
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-04
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “System 1 models offer fast, intuitive judgments without extended deliberation” — [Abstract](https://arxiv.org/abs/2612.04177v1)
+- **contribution**: “turns a single frozen VLM into a System 1.5 reasoner” — [Abstract](https://arxiv.org/abs/2612.04177v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.04177v1); first submitted 2026-12-02; updated 2026-12-02. Full authors: Shihua Zhang; Haiquan Lu; Xinchao Wang.
+
+<a id="evidence-2612-04027"></a>
+## 2612.04027 — Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-04
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “System One models such as Jev answer such questions in a single forward pass” — [Abstract](https://arxiv.org/abs/2612.04027v1)
+- **contribution**: “the first open family of System One models for audio” — [Abstract](https://arxiv.org/abs/2612.04027v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.04027v1); first submitted 2026-12-02; updated 2026-12-02. Full authors: Sergio Burdisso; Hasindri Watawana; Diego A. Moreno-Galván; Shashi Kumar; Yanis Labrak; Dairazalia Sánchez-Cortés; Esaú Villatoro-Tello; Petr Motlicek.
+
+<a id="evidence-2612-03252"></a>
+## 2612.03252 — Beyond Decodability: Visual-JEV for Auditing Frozen Multimodal Decisions
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-04
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “transferring external visual representations into frozen decision models” — [Abstract](https://arxiv.org/abs/2612.03252v1)
+- **contribution**: “maps encoder features into the image slots of an Open-JEV receiver” — [Abstract](https://arxiv.org/abs/2612.03252v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.03252v1); first submitted 2026-12-02; updated 2026-12-02. Full authors: Zhijie Zhu; Youshan Zhang.
+
+<a id="evidence-2612-03130"></a>
+## 2612.03130 — Jev Digital Twin: Accurate, Cheap Twins of Individuals for Millions, via Theory of Mind Learned from Choices
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-04
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “a 4B model that learns individual theory of mind from choices” — [Abstract](https://arxiv.org/abs/2612.03130v1)
+- **contribution**: “on 397 held-out people it reaches 92% of human retest agreement” — [Abstract](https://arxiv.org/abs/2612.03130v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.03130v1); first submitted 2026-12-02; updated 2026-12-02. Full authors: Wanghao Ye; Sihan Chen; Bowei Tian; Yiting Wang; Shwai He; Guoheng Sun; Ziyi Wang; Ziyao Wang; Yexiao He; Zheyu Shen; Meng Liu; Yuning Zhang; Meng Feng; Yanhong Qian; Siyuan Peng; Yilong Dai; Zhenle Duan; Joshua Liu; Lang Xiong; Zhaoyi Liu; Daeun Jung; Aditya Sarkar; Parastoo Pilevar; Xiaochuan Gong; Yancheng Zhu; Yingying Fan; Qiong Wang; Nikhil Shah; Florence Xini Doo; Hanzhang Qin; Ang Li.
+
 <a id="evidence-2612-02952"></a>
 ## 2612.02952 — ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems
 
@@ -44,6 +100,20 @@ A closely related decision model or method; no claim of reproducing proprietary 
 - **contribution**: “We propose Architectural Post-Training (APT)” — [Abstract](https://arxiv.org/abs/2612.02014v1)
 
 Metadata: [reviewed v1](https://arxiv.org/abs/2612.02014v1); first submitted 2026-12-01; updated 2026-12-01. Full authors: BoHao Chen.
+
+<a id="evidence-2612-01514"></a>
+## 2612.01514 — Mighty Models, Terrible Teammates
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-04
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “typesafe/jev-1.14, accessed via OpenRouter” — [paper full text (follow-up experiments, model groups)](https://arxiv.org/html/2612.01514v1)
+- **contribution**: “concise, proactive teammates enable low-cost worker models” — [Abstract](https://arxiv.org/abs/2612.01514v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.01514v1); first submitted 2026-12-01; updated 2026-12-01. Full authors: George Kaissis; Florian A. Hölzl.
 
 <a id="evidence-2612-01313"></a>
 ## 2612.01313 — Diagnose Before You Tune: Agentic Bottleneck Diagnosis for Database Tuning
@@ -870,6 +940,20 @@ Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipelin
 - **contribution**: “The best models triaged 72.1% of synthetic cases correctly” — [Abstract](https://arxiv.org/abs/2611.31012v1)
 
 Metadata: [reviewed v1](https://arxiv.org/abs/2611.31012v1); first submitted 2026-11-23; updated 2026-11-23. Full authors: Marvin Kopka; Austen El-Osta; Christoph Kollwitz; Felix Balzer; Florian Bontrup.
+
+<a id="evidence-2611-30989"></a>
+## 2611.30989 — WorldLeague: Benchmarking Physical Agency
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-04
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “Gemini and Jev use a fixed-choice interface” — [paper full text (§C.2, evaluated-system configuration)](https://arxiv.org/html/2611.30989v1)
+- **contribution**: “WorldLeague gives Embodied AI, Physical AI, and Agentic AI a shared basis” — [Abstract](https://arxiv.org/abs/2611.30989v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2611.30989v1); first submitted 2026-11-23; updated 2026-11-23. Full authors: Xinyang Zhou; Qi Li; Xinchao Wang.
 
 <a id="evidence-2611-30564"></a>
 ## 2611.30564 — Seeing Is Locating: Spatial Awareness and Geographic Bias in Decision Language Models

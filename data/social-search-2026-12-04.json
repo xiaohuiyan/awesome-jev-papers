@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "searched_on": "2026-12-04",
+  "time_zone": "UTC",
+  "purpose": "Four-platform social discovery round (WeChat, Zhihu, Sina Weibo, X/Twitter cross-check) plus web/HuggingFace arXiv check, Jev Daily aggregator, Datawhale Jev Cookbook aggregator, the eight-list exernal diff and two newly surfaced GitHub trackers, run alongside the 2026-12-04 arXiv API sweep.",
+  "recency": "posts and articles dated 2026-11-28 through 2026-12-04 (plus lead resolution for older items); arXiv first-submission dates kept authoritative and separate",
+  "queries": [
+    {
+      "platform": "Web / arXiv cross-check",
+      "query": "\"Jev\" OR \"System One\" OR \"decision model\" arXiv December 2026; \"SO-Arena\"; \"Jeveration\"; \"XDecideBench\"; \"StartLux\"; \"Qwen-Audio-Jev\"; \"MedDecider\"; arxivdaily trackers",
+      "hits": "2 abstract-blind-spot papers resolved via id_list: 2611.30989 WorldLeague (hosted Jev-1.14.0 evaluated as one of 13 acting systems; caught via SO-Arena citation chain) and 2612.01514 Mighty Models, Terrible Teammates (typesafe/jev-1.14 via OpenRouter Decisions API in follow-up experiments); plus 2612.04027 Optio-Audio-Jev (also in the API sweep) and follow-up checks that resolved Jeveration=2611.24738, SO-Arena=2611.15777, XDecideBench=2611.01370, StartLux-Decision=2610.17309, Qwen-Audio-Jev=2610.21614, Osler=2611.39842, 2612.01182 - all already catalogued"
+    },
+    {
+      "platform": "WeChat 公众号",
+      "query": "Jev 决策模型 微信公众号 12月 (腾讯技术工程/新智元/机器之心/量子位 lines)",
+      "hits": "No new paper leads; Qwen-Audio-Jev 12-01 open-source release coverage resolves to already-catalogued 2610.21614 (paper) + FunAudioLLM model cards (ecosystem); 昇腾 Jev adaptation competition is an event, not a paper; QQ 音乐 integration is ecosystem news"
+    },
+    {
+      "platform": "Zhihu",
+      "query": "site:zhuanlan.zhihu.com Jev TypeSafe 决策模型 最新 (2026-12 queries)",
+      "hits": "All resolvable leads are catalogued papers or non-paper ecosystem commentary (AutoTrust JEV-27B-VL comparison post, 北京通研院 System 1 open model post = model-card watch leads; Jev 工程学 series, 385ms browser-agent trace post etc. are blogs without arXiv IDs); no new arXiv IDs"
+    },
+    {
+      "platform": "Sina Weibo",
+      "query": "site:weibo.com Jev 决策模型 12月",
+      "hits": "No new paper leads; results are September-launch-era coverage (凤凰网/MIT 科技评论/51CTO) with no December paper claims"
+    },
+    {
+      "platform": "X / Twitter",
+      "query": "Jev paper new arXiv \"2612.\" decision; MedDecider; Gemini Decision 1 posts",
+      "hits": "2612.01182 (already catalogued) discussion; MedDecider resolves to catalogued Osler 2611.39842 plus thelion.ai model cards (MedDecider family = model-card watch lead); Gemini Decision 1 now in the Gemini API per @DanHMcInerney - still no arXiv report (watch lead); 2612.00235 audit and 2612.01514 teammate paper surfaced - the latter verified in full text as direct"
+    },
+    {
+      "platform": "Jev Daily (aggregator)",
+      "query": "jevdaily.com/issues/2026-12-03 (and 12-02)",
+      "hits": "12-03 issue exists but is ecosystem-only (Exa Search Jev decisions field, Parallel Decisions API, SideQuestions optimizer) - no papers"
+    },
+    {
+      "platform": "Datawhale Jev Cookbook (aggregator)",
+      "query": "datawhalechina/jev-cookbook course/08 前沿研究 releases December 2026",
+      "hits": "Course chapter 8 前沿研究 continues to catalogue preprints already tracked here; no new arXiv IDs"
+    },
+    {
+      "platform": "GitHub awesome lists (eight-list diff + two new trackers)",
+      "query": "Promethe-us/andyrewlee/AnotiaWang/Sarim-MBZUAI/Eurekaleo/yibie/wh000wh000/cobanov raw README ID diff (280 unique ids); plus newly surfaced Eliot5566/JEV-Paper-Radar (0 ids) and limafang/agent-arxiv-daily (5,151 ids, general agent tracker)",
+      "hits": "1 in-window outside ID from andyrewlee/awesome-system-one: 2612.04027 Optio-Audio-Jev (also caught by the same day's API sweep); limafang tracker's Jev-token lines yield only pre-window history or *-jevic surname FPs (Milivojevic); no other in-window misses"
+    }
+  ],
+  "paper_leads": [
+    {
+      "lead": "WorldLeague: Benchmarking Physical Agency (2611.30989, first submitted 11-23, zero standing tokens in title/abstract - surfaced via SO-Arena citation chain in web search)",
+      "resolution": "Full text verified: hosted Jev-1.14.0 (and Gemini-Decision-1) evaluated as two of 13 acting systems via a fixed-choice interface; INCLUDED as direct (evaluation)"
+    },
+    {
+      "lead": "Mighty Models, Terrible Teammates (2612.01514, 12-01, zero standing tokens - surfaced via X/web summary of OpenRouter Decisions jev.py usage)",
+      "resolution": "Full text verified: typesafe/jev-1.14 accessed via OpenRouter's Decisions API as one of three independent hosted decision models scoring seven communication dimensions; INCLUDED as direct (agents)"
+    },
+    {
+      "lead": "JeVLM: System 1.5 Made Easy for VLMs (2612.04177, 12-02, fused-title token - surfaced via web search before the API index served it)",
+      "resolution": "Also caught by the same sweep (fresh System 1); full text verified: hosted Jev-1.13.0 only inside official SOMA baseline config; INCLUDED as related (architecture)"
+    },
+    {
+      "lead": "Optio-Audio-Jev (2612.04027, 12-02, from andyrewlee/awesome-system-one diff)",
+      "resolution": "Also caught by the same sweep (fresh all:\"Jev\"); open audio System One family on Qwen backbones, hosted Jev background only; INCLUDED as related (architecture)"
+    },
+    {
+      "lead": "Visual-JEV (2612.03252, 12-02, from the API sweep)",
+      "resolution": "Full text verified: frozen Open-Jev 27B/9B receivers, hosted Jev not called; INCLUDED as related (architecture)"
+    },
+    {
+      "lead": "Jev Digital Twin (2612.03130, 12-02, from the API sweep)",
+      "resolution": "Full text verified: 4B twin on open Vev (Wang 2026, Qwen3.5-4B) with a shared persona adapter; hosted Jev not called; INCLUDED as related (applications)"
+    },
+    {
+      "lead": "Jeveration (December web mention)",
+      "resolution": "id_list resolves to 2611.24738 'Jeveration: System One Models Now Generate' - already catalogued"
+    },
+    {
+      "lead": "SO-Arena (2919-question System One benchmark)",
+      "resolution": "id_list resolves to 2611.15777 - already catalogued; its citation chain surfaced WorldLeague (handled above)"
+    },
+    {
+      "lead": "XDecideBench / StartLux-Decision / Qwen-Audio-Jev / Swapping Typed Decision Models (web mentions)",
+      "resolution": "Resolve to 2611.01370 / 2610.17309 / 2610.21614 / 2611.20191 - all already catalogued"
+    },
+    {
+      "lead": "MedDecider (open-weight medical decision models, @AlexObuchowski X post)",
+      "resolution": "Resolves to catalogued Osler 2611.39842 plus thelion.ai MedDecider-4B/9B/27B model cards - model-card-only watch lead, no arXiv report"
+    },
+    {
+      "lead": "PRiCE (2612.04273) and Gaia DR4 variable sources (2612.03624) from the 37-category listing net",
+      "resolution": "New *-jevic/Jevardat surname false positives (Tomas Kaljevic; G. Jevardat de Fombelle) - verified via id_list, logged not ledgered"
+    }
+  ],
+  "non_paper_leads": [
+    {
+      "lead": "Qwen-Audio-Jev Tiny/Base open-source release (12-01, WeChat/腾讯新闻)",
+      "resolution": "Ecosystem release of the already-catalogued 2610.21614 model family; no separate arXiv report"
+    },
+    {
+      "lead": "Gemini Decision 1 in the Gemini API (@DanHMcInerney X post)",
+      "resolution": "Watch lead unchanged (model-card/API-only, no arXiv report); now evaluated inside newly added WorldLeague 2611.30989"
+    },
+    {
+      "lead": "Exa Search Jev decisions field; Parallel Decisions API; SideQuestions optimizer (Jev Daily 12-03)",
+      "resolution": "Product/ecosystem news, no papers"
+    },
+    {
+      "lead": "Vev: Jev-like Decision Models that Can Also See Images (Xiaooolong/vev, cited as the base of Jev Digital Twin)",
+      "resolution": "GitHub-only reference with no arXiv report - added as a watch lead (same class as Sarvam Prism / Microsoft-Decision-1.1)"
+    },
+    {
+      "lead": "昇腾 Jev adaptation competition; QQ 音乐 Jev integration",
+      "resolution": "Event/ecosystem news, not papers"
+    }
+  ],
+  "added_papers": [
+    "2611.30989",
+    "2612.01514",
+    "2612.04177",
+    "2612.04027",
+    "2612.03252",
+    "2612.03130"
+  ],
+  "note": "The web cross-check earned its keep for the third consecutive round: WorldLeague (2611.30989, direct) is a pure body-only Jev paper - 19 hosted-Jev mentions including a Jev-1.14.0 system row, zero standing tokens in title/abstract - invisible to every arXiv API query and the title-grep listing net, first submitted 11-23 and never caught by the eight rounds that already covered its window; Mighty Models (2612.01514, direct) likewise has zero title/abstract tokens. The four platforms themselves contributed no un-catalogued paper of their own; the eight-list diff's single in-window ID (Optio-Audio-Jev) was already in the same sweep, and the two newly surfaced GitHub trackers (JEV-Paper-Radar: 0 IDs; agent-arxiv-daily: general agent tracker) yielded nothing beyond pre-window history and surname FPs. New watch leads: Vev (GitHub-only Jev-like model family)."
+}

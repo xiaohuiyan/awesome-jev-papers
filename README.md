@@ -12,9 +12,9 @@ This reading list asks a concrete question: given context and a set of options, 
 
 | Papers | Direct Jev | Related methods | Foundations | With verified code |
 | ---: | ---: | ---: | ---: | ---: |
-| **543** | 303 | 236 | 4 | 192 |
+| **549** | 305 | 240 | 4 | 196 |
 
-Updated **2026-12-03** · Main window **2025-10-16–2026-12-02** (first submission)
+Updated **2026-12-04** · Main window **2025-10-16–2026-12-02** (first submission)
 
 [Start with ten papers](#recommended-reading) · [Browse by question](#category-index) · [Foundations](#foundations) · [Data and maintenance](#reuse-and-updates)
 
@@ -50,12 +50,12 @@ Suggested path: **assess the evidence → compare capabilities → understand mo
 
 | Your question | Topic | Direct / related | Total |
 | --- | --- | ---: | ---: |
-| How do we train a model specifically to choose? | [Model architectures and training](#architecture) | 28 / 66 | 94 |
-| When are fast decisions good enough? | [Benchmarks and comparative evaluation](#evaluation) | 62 / 25 | 87 |
+| How do we train a model specifically to choose? | [Model architectures and training](#architecture) | 28 / 69 | 97 |
+| When are fast decisions good enough? | [Benchmarks and comparative evaluation](#evaluation) | 63 / 25 | 88 |
 | Can we trust the model's confidence? | [Calibration, reliability and selective decisions](#calibration) | 21 / 26 | 47 |
-| When should an agent search, use a tool, or delegate? | [Search, memory, tools and agent decisions](#agents) | 55 / 29 | 84 |
+| When should an agent search, use a tool, or delegate? | [Search, memory, tools and agent decisions](#agents) | 56 / 29 | 85 |
 | Can phrasing, option order, or attacks change the decision? | [Security, robustness and decision bias](#security) | 57 / 23 | 80 |
-| How do quality and speed trade off in real workflows? | [Domain applications and deployment efficiency](#applications) | 80 / 67 | 147 |
+| How do quality and speed trade off in real workflows? | [Domain applications and deployment efficiency](#applications) | 80 / 68 | 148 |
 
 Each paper has one primary category; 4 foundations are listed separately. Categories group direct Jev work before related methods, with newest first submissions first within each group. Entries keep published date, authors, affiliations, problem, and contribution; affiliations come from the papers themselves (HTML full text or PDF first page), and 31 papers that state none omit the field. Full author lists, tags, and verification records live in the [evidence ledger](docs/EVIDENCE.md) and [BibTeX](references.bib).
 
@@ -292,8 +292,32 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: What does an open-weight decision foundation model family need to serve reusable software judgments?
 - **💡 Contribution**: An open-weight family of decision foundation models that turns a textual state and runtime-defined questions into typed probability distributions through a Choice, Noul and Score interface, so applications can specify outcomes at inference time and compose predictions into agents and workflows without autoregressive text generation. Six models cover bidirectional-encoder and causal-decoder architectures, including a workflow specialist; training draws on verifiable tasks, natural-language annotations and workflow adaptation. Against the official Jev 1.13.0 service, English and multilingual Laya, Decider, three Kev sizes and untuned Qwen3.5 references, Lux-9B reaches 84.17% on explicit decisions and 91.25% on inference with a weighted overall score of 77.22%. Jev 1.13.0 still leads overall and on composition, reading and transfer, and is better calibrated (ECE 3.35% against 5.56%); the authors also point to gaps in composition, transfer and probability calibration.
 ---
-### Related model / method · 66
+### Related model / method · 69
 
+<a id="paper-2612-04177"></a>
+#### [JeVLM: System 1.5 Made Easy for VLMs](https://arxiv.org/abs/2612.04177v1) · [PDF](https://arxiv.org/pdf/2612.04177v1) · [Code](https://github.com/SuhZhang/JeVLM)
+- **📅 Published**: 2026-12-02 (v1)
+- **👥 Authors**: Shihua Zhang; Haiquan Lu; Xinchao Wang
+- **🏢 Affiliations**: National University of Singapore
+- **🎯 Problem**: Can a single frozen VLM use its own fast System 1-style decisions to steer its reasoning, with no extra training or auxiliary models?
+- **💡 Contribution**: Proposes JeVLM, a training-free System 1.5 paradigm that interleaves two modes on one frozen VLM: Pilot makes fast System 1-style decisions - when to start or stop chain-of-thought, and which visual evidence Jet gets - while Jet performs deliberate System 2-style reasoning and answering; Jet's evolving CoT trace feeds Pilot's next decisions in a closed loop. Across 3 VLM backbones and 10 image and video reasoning benchmarks, JeVLM rivals System 2 CoT and recent System 1.5 methods with substantial speedups, doing everything on one H100 with no auxiliary models or API calls. Hosted Jev (Jev-1.13.0 via the Jev API) appears only inside the official configuration of the third-party SOMA baseline.
+---
+<a id="paper-2612-04027"></a>
+#### [Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions](https://arxiv.org/abs/2612.04027v1) · [PDF](https://arxiv.org/pdf/2612.04027v1)
+- **📅 Published**: 2026-12-02 (v1)
+- **👥 Authors**: Sergio Burdisso; Hasindri Watawana; Diego A. Moreno-Galván et al. (8 authors)
+- **🏢 Affiliations**: Idiap Research Institute; EPFL; Centro de Investigación en Matemáticas (CIMAT); Brno University of Technology
+- **🎯 Problem**: Can an audio decision model serve every decision type at any number of options, without fixed-size heads?
+- **💡 Contribution**: Idiap proposes Optio, a unified readout in which nothing depends on the option count: each option in the prompt is followed by an [OPT] token and scored by matching it against the decoder state, so yes/no questions, choices and ratings all share one readout. Trained with the same data and recipe as the Qwen-Audio-Jev (2610.21614) head on Qwen2-Audio-7B and Qwen3-Omni-30B-A3B, Optio matches the Jev head in-domain and its advantage grows with option count - trained on at most 13 options, it keeps 86-90% accuracy on ESC-50 questions with 50 options (46 never seen in training; the Jev head falls to 22-24%) and still answers 73-81% of 219-option questions, far past the head's 64-option cap, while leaving the backbone's text generation intact. The paper documents every design choice with ablations and releases code, models and a server accepting the Jev request format; hosted Jev is cited only as background (its 255-choice two-stage interface).
+---
+<a id="paper-2612-03252"></a>
+#### [Beyond Decodability: Visual-JEV for Auditing Frozen Multimodal Decisions](https://arxiv.org/abs/2612.03252v1) · [PDF](https://arxiv.org/pdf/2612.03252v1) · [Code](https://github.com/staryzj/jev_visual)
+- **📅 Published**: 2026-12-02 (v1)
+- **👥 Authors**: Zhijie Zhu; Youshan Zhang
+- **🏢 Affiliations**: Chuzhou University
+- **🎯 Problem**: How can frozen Jev-style decision models receive external visual representations, and what do they actually use?
+- **💡 Contribution**: Visual-JEV transfers external visual representations into frozen decision models: a trainable interface maps encoder features into the image slots of an Open-Jev receiver (public Open-Jev 27B/9B releases, backbone, LoRA and candidate-scoring head untouched), separating spatial resampling from channel adaptation. Across four encoders on multiple VQA benchmarks it gains an average 40.31% relative accuracy over the source models' own outputs and an 11.61x mean end-to-end speedup over explicit rationale generation. Fixed-weight spatial interventions, validation-controlled probes and label-changing image pairs audit what the frozen receiver actually uses - spatial correspondence preservation improves transfer, and successful decisions depend on how the receiver consumes the transferred features. Hosted Jev is not called; the receivers are open Open-Jev releases.
+---
 <a id="paper-2612-02014"></a>
 #### [Beyond Reweighting: Architectural Post-Training for Reasoning LLMs](https://arxiv.org/abs/2612.02014v1) · [PDF](https://arxiv.org/pdf/2612.02014v1)
 - **📅 Published**: 2026-12-01 (v1)
@@ -821,7 +845,7 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 62
+### Direct Jev · 63
 
 <a id="paper-2612-01275"></a>
 #### [MobSys1-Bench: Benchmarking Decision Models for Next-Location Prediction](https://arxiv.org/abs/2612.01275v1) · [PDF](https://arxiv.org/pdf/2612.01275v1) · [Code](https://github.com/ssai-trento/mobsys1-bench)
@@ -878,6 +902,14 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🏢 Affiliations**: DOCYET GmbH; Charité-Universitätsmedizin Berlin; Imperial College London; Leuphana University Lüneburg
 - **🎯 Problem**: How accurately do decision models triage symptoms, and can they recognise emergencies early enough to assist safely?
 - **💡 Contribution**: Laypeople already ask LLMs for triage advice, but free-text answers are hard to evaluate for medical devices; decision models that assign a probability to each predefined triage category may be easier. This clinical-informatics team (DOCYET, Charite, Imperial, Leuphana) evaluated 16 decision models - 14 open-weight plus two proprietary comparators, gpt-6-luna-decisions and jev-1.14, all called through the OpenRouter API - on 233 synthetic and 10,000 real-world symptom-assessment cases, 163,728 total assessments. The best models triaged 72.1% of synthetic cases correctly and agreed with an existing algorithm on 56.1% of real-world cases - good enough to assist but not replace professionals. For early emergency recognition from demographics, chief complaints, risk factors and red-flag answers, the best model reached AUROC 0.87, and at a 5% error margin could decide for or against an emergency for about half of users.
+---
+<a id="paper-2611-30989"></a>
+#### [WorldLeague: Benchmarking Physical Agency](https://arxiv.org/abs/2611.30989v1) · [PDF](https://arxiv.org/pdf/2611.30989v1) · [Code](https://github.com/xyangzhou/WorldLeague)
+- **📅 Published**: 2026-11-23 (v1)
+- **👥 Authors**: Xinyang Zhou; Qi Li; Xinchao Wang
+- **🏢 Affiliations**: xML Lab, National University of Singapore
+- **🎯 Problem**: What range of physical goals can today's AI systems achieve autonomously, measured on a common basis?
+- **💡 Contribution**: Introduces WorldLeague, a benchmark of 60 simulated robot tasks across WorldSeek (scene exploration for evidence), WorldShape (object rearrangement) and WorldShift (change adaptation), scoring each system by trajectory-measured progress toward the physical goal (Interactive Score plus physical success rate, together a Physical Agency Profile). Thirteen systems are compared through one control interface, including Claude Fable 5.2 (best: 13/60 goals, 28.58/100 mean), GPT-6.1-Sol, GPT-6-Astra - and hosted decision models as actors: Jev-1.14.0 and Gemini-Decision-1 select a command plus repetition count from current views via a fixed-choice interface. Jev completes 95.26% of the motions it initiates yet succeeds only on T52, where the goal already holds at the start; even when VLMs answer every final question correctly they score zero Interactive Score in 71.8% of those episodes.
 ---
 <a id="paper-2611-30564"></a>
 #### [Seeing Is Locating: Spatial Awareness and Geographic Bias in Decision Language Models](https://arxiv.org/abs/2611.30564v1) · [PDF](https://arxiv.org/pdf/2611.30564v1) · [Code](https://github.com/cruiseresearchgroup/GeoDecisions)
@@ -1904,7 +1936,7 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 55
+### Direct Jev · 56
 
 <a id="paper-2612-02952"></a>
 #### [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952v1) · [PDF](https://arxiv.org/pdf/2612.02952v1)
@@ -1913,6 +1945,14 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🏢 Affiliations**: CSIRO Technology; École Centrale de Nantes; CentraleSupélec; The University of Adelaide; The University of Queensland +1 more
 - **🎯 Problem**: How can an LLM-planned physical robot react in sub-second time and learn new reflexes without retraining?
 - **💡 Contribution**: Presents ReSOAR, a hardware-agnostic framework keeping the MLLM planner out of the robot control loop: the planner compiles each task once at run time into a semi-formal task graph, while background reflexes and step guards driven by hosted Jev (typesafe/jev-1.14 via OpenRouter, ~0.6s cadence) plus an OS-style interrupt hierarchy halt, preempt or redirect the robot directly in code. From one sentence (optionally one demonstration), ReSOAR composes a new reflex or task graph in seconds without training. Deployed with the Razmo articulated sensor head on a Unitree G1 humanoid for real-time open-ended tasks.
+---
+<a id="paper-2612-01514"></a>
+#### [Mighty Models, Terrible Teammates](https://arxiv.org/abs/2612.01514v1) · [PDF](https://arxiv.org/pdf/2612.01514v1) · [Code](https://github.com/gkaissis/mighty-models-terrible-teammates)
+- **📅 Published**: 2026-12-01 (v1)
+- **👥 Authors**: George Kaissis; Florian A. Hölzl
+- **🏢 Affiliations**: Human-Centred Transformative AI Lab (HTAIL), Hasso-Plattner Institute
+- **🎯 Problem**: Why does model teamwork break down over communication even when every task score is perfect?
+- **💡 Contribution**: Pairs seven frontier models across four collaborative engineering tasks with private constraints (702 live episodes, 4,042 pairwise teammate preferences, 2,560 mid-task dropout handoffs) and isolates under-informing - giving a partner less information than the exchange requires - even on runs that finish at a perfect 1.00 score: anonymised peer preference drops sharply and mid-task takeovers collapse when private rules are omitted (inside GPT-6.2 Astra's runs, 100.0% to 45.6%, p = 0.0005). Controlled transcript crossovers show peers respond to omitted task-critical rules (+24.6pp), not tone or length. Follow-up experiments add three independent hosted decision models - liquid/d1.2, perplexity/pplx-decider-v1.2 and typesafe/jev-1.14 via OpenRouter's Decisions API - as single-pass judges scoring seven communication dimensions (e.g. Qwen4 Max is rewarded for length); under-informing and verbosity are contagious, and concise, proactive teammates let low-cost worker models match frontier takeover reliability.
 ---
 <a id="paper-2611-40847"></a>
 #### [OLED: Online Latent Exception Detector via Semantic Rules and Jev for Embodied Tasks](https://arxiv.org/abs/2611.40847v1) · [PDF](https://arxiv.org/pdf/2611.40847v1)
@@ -3869,8 +3909,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Can a low-latency decision model replace LLMs in edge service orchestration?
 - **💡 Contribution**: Integrates Jev into edge service orchestration and measures verified requests, admission behavior and execution outcomes.
 ---
-### Related model / method · 67
+### Related model / method · 68
 
+<a id="paper-2612-03130"></a>
+#### [Jev Digital Twin: Accurate, Cheap Twins of Individuals for Millions, via Theory of Mind Learned from Choices](https://arxiv.org/abs/2612.03130v1) · [PDF](https://arxiv.org/pdf/2612.03130v1)
+- **📅 Published**: 2026-12-02 (v1)
+- **👥 Authors**: Wanghao Ye; Sihan Chen; Bowei Tian et al. (31 authors)
+- **🏢 Affiliations**: University of Maryland, College Park; Carnegie Mellon University; Texas A&M University; The University of Alabama; Stanford University +3 more
+- **🎯 Problem**: How can individual choice prediction be accurate, calibrated and cheap enough to run for millions of people?
+- **💡 Contribution**: Builds Jev Digital Twin, a 4B model that learns an individual's theory of mind from their choices: the decision layer is the open Jev-like model Vev (Wang 2026, on Qwen3.5-4B), which scores each yes/no question in one forward pass, and one shared low-rank persona adapter is learned from the choices of 949 people - a profile plus past choices yields calibrated choice probabilities, and a new person needs only a few lines of text with no training. On 397 held-out people it reaches 92% of human retest agreement and tells people apart better than a Bayesian observer in a preregistered test, leading all 11 twins (GPT-4.1, Gemini, 70B Centaur included) by 5.7-32.0 normalized accuracy points in development. Hosted Jev is not called; the paper names the Jev paradigm and builds on the open Vev model, whose repo (Xiaooolong/vev, GitHub-only, no arXiv report) is cited as the base.
+---
 <a id="paper-2612-00962"></a>
 #### [DecideSQL: Probabilistic Semantic Query Processing with Decision Models](https://arxiv.org/abs/2612.00962v1) · [PDF](https://arxiv.org/pdf/2612.00962v1) · [Code](https://github.com/decidesql/decide-sql)
 - **📅 Published**: 2026-12-01 (v1)
@@ -4450,7 +4498,7 @@ Earlier work on calibration, rejection, cascades, and generalist classification.
 | --- | --- |
 | Download and cite | [JSON](data/papers.json) · [BibTeX](references.bib) |
 | Check inclusion evidence | [Evidence ledger](docs/EVIDENCE.md) · [Selection rules](docs/METHODOLOGY.md) |
-| Understand search coverage | [Search log](docs/SEARCH_LOG.md) · [X and CN-platform search (12-03)](docs/SOCIAL_SEARCH_2026-12-03.md) · [arXiv search (12-03)](docs/ARXIV_SEARCH_2026-12-03.md) |
+| Understand search coverage | [Search log](docs/SEARCH_LOG.md) · [X and CN-platform search (12-04)](docs/SOCIAL_SEARCH_2026-12-04.md) · [arXiv search (12-04)](docs/ARXIV_SEARCH_2026-12-04.md) |
 | Inspect screening | [Screening ledger](data/screening.json) · [Pending](docs/PENDING.md) |
 | Contribute | [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) |
 

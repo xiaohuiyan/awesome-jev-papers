@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-03",
+  "updated_on": "2026-12-04",
   "window": {
     "start": "2025-10-16",
     "end": "2026-12-02",
@@ -49,6 +49,356 @@
     "2610.04345"
   ],
   "papers": [
+    {
+      "arxiv_id": "2612.04177",
+      "title": "JeVLM: System 1.5 Made Easy for VLMs",
+      "authors": [
+        "Shihua Zhang",
+        "Haiquan Lu",
+        "Xinchao Wang"
+      ],
+      "affiliations": [
+        "National University of Singapore"
+      ],
+      "first_submitted": "2026-12-02",
+      "updated": "2026-12-02",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.04177",
+      "reviewed_url": "https://arxiv.org/abs/2612.04177v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04177v1",
+      "arxiv_categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "architecture",
+      "relation_level": "related",
+      "tags": [
+        "architecture",
+        "adaptive-reasoning",
+        "vision",
+        "multimodal",
+        "efficiency"
+      ],
+      "summary": {
+        "en": "Proposes JeVLM, a training-free System 1.5 paradigm that interleaves two modes on one frozen VLM: Pilot makes fast System 1-style decisions - when to start or stop chain-of-thought, and which visual evidence Jet gets - while Jet performs deliberate System 2-style reasoning and answering; Jet's evolving CoT trace feeds Pilot's next decisions in a closed loop. Across 3 VLM backbones and 10 image and video reasoning benchmarks, JeVLM rivals System 2 CoT and recent System 1.5 methods with substantial speedups, doing everything on one H100 with no auxiliary models or API calls. Hosted Jev (Jev-1.13.0 via the Jev API) appears only inside the official configuration of the third-party SOMA baseline.",
+        "zh": "提出免训练的 System 1.5 范式 JeVLM:在同一个冻结 VLM 上交替两种模式——Pilot 做快速 System 1 式决策(何时启动/终止思维链、给 Jet 哪些视觉证据),Jet 做深思型 System 2 推理与作答;Jet 演化中的思维链痕迹又反馈给 Pilot 的下一步决策,构成闭环。在 3 个 VLM 底座与 10 个图像/视频推理基准上,JeVLM 追平 System 2 思维链与近期的 System 1.5 方法并显著提速,全程单卡 H100、无辅助模型或 API 调用。托管 Jev(Jev-1.13.0,经 Jev API)仅出现在第三方 SOMA 基线的官方配置内部。"
+      },
+      "problem": {
+        "en": "Can a single frozen VLM use its own fast System 1-style decisions to steer its reasoning, with no extra training or auxiliary models?",
+        "zh": "单个冻结 VLM 能否用自身的快速 System 1 式决策来引导其推理,而无需额外训练或辅助模型?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "System 1 models offer fast, intuitive judgments without extended deliberation",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.04177v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "turns a single frozen VLM into a System 1.5 reasoner",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.04177v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-04",
+      "code": [
+        {
+          "url": "https://github.com/SuhZhang/JeVLM",
+          "source_url": "https://arxiv.org/abs/2612.04177v1",
+          "source_location": "Abstract project-page URL (suhzhang.github.io/JeVLM), mapped to its GitHub repository",
+          "verified_on": "2026-12-04",
+          "verification": "Author-linked repository; GitHub API confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2612.04177v1",
+      "source_abstract_sha256": "f1efddf5f2e6c5a9484e246eba919dfcbe5f9f15e419b6a62989f9cb04b667ac"
+    },
+    {
+      "arxiv_id": "2612.04027",
+      "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
+      "authors": [
+        "Sergio Burdisso",
+        "Hasindri Watawana",
+        "Diego A. Moreno-Galván",
+        "Shashi Kumar",
+        "Yanis Labrak",
+        "Dairazalia Sánchez-Cortés",
+        "Esaú Villatoro-Tello",
+        "Petr Motlicek"
+      ],
+      "affiliations": [
+        "Idiap Research Institute",
+        "EPFL",
+        "Centro de Investigación en Matemáticas (CIMAT)",
+        "Brno University of Technology"
+      ],
+      "first_submitted": "2026-12-02",
+      "updated": "2026-12-02",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.04027",
+      "reviewed_url": "https://arxiv.org/abs/2612.04027v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04027v1",
+      "arxiv_categories": [
+        "cs.SD",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "architecture",
+      "relation_level": "related",
+      "tags": [
+        "architecture",
+        "audio",
+        "system-one",
+        "option-sensitivity",
+        "calibration"
+      ],
+      "summary": {
+        "en": "Idiap proposes Optio, a unified readout in which nothing depends on the option count: each option in the prompt is followed by an [OPT] token and scored by matching it against the decoder state, so yes/no questions, choices and ratings all share one readout. Trained with the same data and recipe as the Qwen-Audio-Jev (2610.21614) head on Qwen2-Audio-7B and Qwen3-Omni-30B-A3B, Optio matches the Jev head in-domain and its advantage grows with option count - trained on at most 13 options, it keeps 86-90% accuracy on ESC-50 questions with 50 options (46 never seen in training; the Jev head falls to 22-24%) and still answers 73-81% of 219-option questions, far past the head's 64-option cap, while leaving the backbone's text generation intact. The paper documents every design choice with ablations and releases code, models and a server accepting the Jev request format; hosted Jev is cited only as background (its 255-choice two-stage interface).",
+        "zh": "Idiap 提出与选项数完全解耦的统一读出 Optio:提示中每个选项后跟一个 [OPT] 词元,用其与解码器状态的匹配度打分,使是非题、选择题与评分题共用同一读出。在 Qwen2-Audio-7B 与 Qwen3-Omni-30B-A3B 上,以与 Qwen-Audio-Jev(2610.21614)决策头相同的数据与配方训练,Optio 在域内追平 Jev 头,且优势随选项数增大——仅见过至多 13 个选项的训练题,却在 50 选项的 ESC-50 上保住 86–90% 准确率(其中 46 个选项训练中从未出现;Jev 头跌至 22–24%),还能回答 73–81% 的 219 选项问题,远超该头 64 选项的硬上限,同时不影响底座的文本生成。论文以消融记录全部设计选择,并发布代码、模型与兼容 Jev 请求格式的服务端;托管 Jev 仅作背景引用(其 255 选项两段式接口)。"
+      },
+      "problem": {
+        "en": "Can an audio decision model serve every decision type at any number of options, without fixed-size heads?",
+        "zh": "音频决策模型能否摆脱固定尺寸的决策头,以单一读出服务所有决策类型与任意选项数?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "System One models such as Jev answer such questions in a single forward pass",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.04027v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "the first open family of System One models for audio",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.04027v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-04",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.04027v1",
+      "source_abstract_sha256": "9845f8da2398a7fd3076d34568588a8cfeab42cde87fdbb6ee5771103c0b5499"
+    },
+    {
+      "arxiv_id": "2612.03252",
+      "title": "Beyond Decodability: Visual-JEV for Auditing Frozen Multimodal Decisions",
+      "authors": [
+        "Zhijie Zhu",
+        "Youshan Zhang"
+      ],
+      "affiliations": [
+        "Chuzhou University"
+      ],
+      "first_submitted": "2026-12-02",
+      "updated": "2026-12-02",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.03252",
+      "reviewed_url": "https://arxiv.org/abs/2612.03252v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03252v1",
+      "arxiv_categories": [
+        "cs.CV",
+        "cs.CL"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "architecture",
+      "relation_level": "related",
+      "tags": [
+        "architecture",
+        "multimodal",
+        "vision",
+        "transfer",
+        "open-models"
+      ],
+      "summary": {
+        "en": "Visual-JEV transfers external visual representations into frozen decision models: a trainable interface maps encoder features into the image slots of an Open-Jev receiver (public Open-Jev 27B/9B releases, backbone, LoRA and candidate-scoring head untouched), separating spatial resampling from channel adaptation. Across four encoders on multiple VQA benchmarks it gains an average 40.31% relative accuracy over the source models' own outputs and an 11.61x mean end-to-end speedup over explicit rationale generation. Fixed-weight spatial interventions, validation-controlled probes and label-changing image pairs audit what the frozen receiver actually uses - spatial correspondence preservation improves transfer, and successful decisions depend on how the receiver consumes the transferred features. Hosted Jev is not called; the receivers are open Open-Jev releases.",
+        "zh": "Visual-JEV 把外部视觉表征迁移进冻结决策模型:可训练接口把编码器特征映射到 Open-Jev 接收器的图像槽位(公开的 Open-Jev 27B/9B 版本,底座、LoRA 与候选打分头全部不动),并将空间重采样与通道适配解耦。在多个 VQA 基准、四种编码器上,较源模型自身输出平均相对提升 40.31%,端到端时延较显式理由生成快 11.61 倍。固定权重的空间干预、受验证控制的探针与换标签图像对共同审计冻结接收器真正使用的内容——保持空间对应可改善迁移,决策成败取决于接收器如何消费被迁移的特征。全文不调用托管 Jev;接收器均为开源 Open-Jev 版本。"
+      },
+      "problem": {
+        "en": "How can frozen Jev-style decision models receive external visual representations, and what do they actually use?",
+        "zh": "冻结的 Jev 式决策模型如何接收外部视觉表征,又究竟用了其中的什么?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "transferring external visual representations into frozen decision models",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.03252v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "maps encoder features into the image slots of an Open-JEV receiver",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.03252v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-04",
+      "code": [
+        {
+          "url": "https://github.com/staryzj/jev_visual",
+          "source_url": "https://arxiv.org/abs/2612.03252v1",
+          "source_location": "paper full text (§1, 'Source code is available at')",
+          "verified_on": "2026-12-04",
+          "verification": "Author-linked repository; GitHub API confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2612.03252v1",
+      "source_abstract_sha256": "fe40d566bc67d1f172276d68330104ba306bb7cbdd98675cad5213d7f4eaff68"
+    },
+    {
+      "arxiv_id": "2612.03130",
+      "title": "Jev Digital Twin: Accurate, Cheap Twins of Individuals for Millions, via Theory of Mind Learned from Choices",
+      "authors": [
+        "Wanghao Ye",
+        "Sihan Chen",
+        "Bowei Tian",
+        "Yiting Wang",
+        "Shwai He",
+        "Guoheng Sun",
+        "Ziyi Wang",
+        "Ziyao Wang",
+        "Yexiao He",
+        "Zheyu Shen",
+        "Meng Liu",
+        "Yuning Zhang",
+        "Meng Feng",
+        "Yanhong Qian",
+        "Siyuan Peng",
+        "Yilong Dai",
+        "Zhenle Duan",
+        "Joshua Liu",
+        "Lang Xiong",
+        "Zhaoyi Liu",
+        "Daeun Jung",
+        "Aditya Sarkar",
+        "Parastoo Pilevar",
+        "Xiaochuan Gong",
+        "Yancheng Zhu",
+        "Yingying Fan",
+        "Qiong Wang",
+        "Nikhil Shah",
+        "Florence Xini Doo",
+        "Hanzhang Qin",
+        "Ang Li"
+      ],
+      "affiliations": [
+        "University of Maryland, College Park",
+        "Carnegie Mellon University",
+        "Texas A&M University",
+        "The University of Alabama",
+        "Stanford University",
+        "National University of Singapore",
+        "University of Maryland Institute for Health Computing",
+        "University of Maryland School of Medicine"
+      ],
+      "first_submitted": "2026-12-02",
+      "updated": "2026-12-02",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.03130",
+      "reviewed_url": "https://arxiv.org/abs/2612.03130v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03130v1",
+      "arxiv_categories": [
+        "cs.AI"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "related",
+      "tags": [
+        "applications",
+        "social-science",
+        "calibration",
+        "theory-of-mind",
+        "personalization"
+      ],
+      "summary": {
+        "en": "Builds Jev Digital Twin, a 4B model that learns an individual's theory of mind from their choices: the decision layer is the open Jev-like model Vev (Wang 2026, on Qwen3.5-4B), which scores each yes/no question in one forward pass, and one shared low-rank persona adapter is learned from the choices of 949 people - a profile plus past choices yields calibrated choice probabilities, and a new person needs only a few lines of text with no training. On 397 held-out people it reaches 92% of human retest agreement and tells people apart better than a Bayesian observer in a preregistered test, leading all 11 twins (GPT-4.1, Gemini, 70B Centaur included) by 5.7-32.0 normalized accuracy points in development. Hosted Jev is not called; the paper names the Jev paradigm and builds on the open Vev model, whose repo (Xiaooolong/vev, GitHub-only, no arXiv report) is cited as the base.",
+        "zh": "构建 Jev Digital Twin:以开源 Jev 式模型 Vev(Wang 2026,基于 Qwen3.5-4B)为决策层,单次前向对每道是非题打分,再从 949 人的选择中学出一个共享低秩人设适配器——给定个人档案与既往选择即输出校准的选择概率,新用户只需几行文字、无需训练。在 397 名留出人员上达到人类重测一致性的 92%,并在预注册测试中区分个体的能力超过贝叶斯观测器;开发集上领先全部 11 个对照组(含 GPT-4.1、Gemini、70B Centaur)5.7–32.0 个归一化准确率点。全文不调用托管 Jev;论文以 Jev 范式命名,底层为开源 Vev 模型(其仓库 Xiaooolong/vev 仅见 GitHub,无 arXiv 报告,作为基础被引用)。"
+      },
+      "problem": {
+        "en": "How can individual choice prediction be accurate, calibrated and cheap enough to run for millions of people?",
+        "zh": "个体选择预测如何做到准确、校准且便宜到能为数百万人运行?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "a 4B model that learns individual theory of mind from choices",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.03130v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "on 397 held-out people it reaches 92% of human retest agreement",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.03130v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-04",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.03130v1",
+      "source_abstract_sha256": "2c477fa2d701029eaadbed9550b7906835cc70b7cdd3574d9ef6787cf6d1664a"
+    },
     {
       "arxiv_id": "2612.02952",
       "title": "ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems",
@@ -274,6 +624,87 @@
       "code": [],
       "metadata_source": "https://arxiv.org/abs/2612.02014v1",
       "source_abstract_sha256": "578a5f25e2faa1bf097ca9f979539a3e5d96d1c7e4111d17e27bc4d776f8954a"
+    },
+    {
+      "arxiv_id": "2612.01514",
+      "title": "Mighty Models, Terrible Teammates",
+      "authors": [
+        "George Kaissis",
+        "Florian A. Hölzl"
+      ],
+      "affiliations": [
+        "Human-Centred Transformative AI Lab (HTAIL), Hasso-Plattner Institute"
+      ],
+      "first_submitted": "2026-12-01",
+      "updated": "2026-12-01",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.01514",
+      "reviewed_url": "https://arxiv.org/abs/2612.01514v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01514v1",
+      "arxiv_categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "agents",
+      "relation_level": "direct",
+      "tags": [
+        "agents",
+        "collaboration",
+        "judging",
+        "communication",
+        "evaluation"
+      ],
+      "summary": {
+        "en": "Pairs seven frontier models across four collaborative engineering tasks with private constraints (702 live episodes, 4,042 pairwise teammate preferences, 2,560 mid-task dropout handoffs) and isolates under-informing - giving a partner less information than the exchange requires - even on runs that finish at a perfect 1.00 score: anonymised peer preference drops sharply and mid-task takeovers collapse when private rules are omitted (inside GPT-6.2 Astra's runs, 100.0% to 45.6%, p = 0.0005). Controlled transcript crossovers show peers respond to omitted task-critical rules (+24.6pp), not tone or length. Follow-up experiments add three independent hosted decision models - liquid/d1.2, perplexity/pplx-decider-v1.2 and typesafe/jev-1.14 via OpenRouter's Decisions API - as single-pass judges scoring seven communication dimensions (e.g. Qwen4 Max is rewarded for length); under-informing and verbosity are contagious, and concise, proactive teammates let low-cost worker models match frontier takeover reliability.",
+        "zh": "让七个前沿模型在四个带私有约束的协作工程任务上组队(702 次实测回合、4,042 条成对队友偏好、2,560 次中途接管交接),分离出「信息不足」——给队友的信息少于交换所需——即便在满分 1.00 完赛的回合同样发生:匿名队友偏好骤降,上游模型略去私有规则时中途接管崩塌(GPT-6.2 Astra 自身回合内 100.0% 降至 45.6%,p=0.0005)。转录交叉实验证明队友回应的是缺失的关键规则(+24.6 个百分点)而非语气或篇幅。后续实验加入三个独立托管决策模型——liquid/d1.2、perplexity/pplx-decider-v1.2 与经 OpenRouter Decisions API 调用的 typesafe/jev-1.14——作为单遍裁判对七个沟通维度打分(如发现 Qwen4 Max 因长文本被奖励);信息不足与冗长都具有传染性,而简洁主动的队友能让低成本工作模型追平前沿模型的接管可靠性。"
+      },
+      "problem": {
+        "en": "Why does model teamwork break down over communication even when every task score is perfect?",
+        "zh": "即便任务分数完美,模型间的协作为何仍因沟通问题而崩溃?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "typesafe/jev-1.14, accessed via OpenRouter",
+          "location": "paper full text (follow-up experiments, model groups)",
+          "source_url": "https://arxiv.org/html/2612.01514v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "concise, proactive teammates enable low-cost worker models",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.01514v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-04",
+      "code": [
+        {
+          "url": "https://github.com/gkaissis/mighty-models-terrible-teammates",
+          "source_url": "https://arxiv.org/abs/2612.01514v1",
+          "source_location": "paper title page (author-linked 'Code:' link in header)",
+          "verified_on": "2026-12-04",
+          "verification": "Author-linked repository; GitHub API confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2612.01514v1",
+      "source_abstract_sha256": "d599e3a97857660d2fc2d25fac669e484facc2d4ebd9db72223b4393bca22e14"
     },
     {
       "arxiv_id": "2612.01313",
@@ -4809,6 +5240,86 @@
       "code": [],
       "metadata_source": "https://export.arxiv.org/api/query?id_list=2611.31012v1",
       "source_abstract_sha256": "35503c9efc2557d1b87d79e4480ebb9aa0a9fe8d86d22256e6309751a2b31d3d"
+    },
+    {
+      "arxiv_id": "2611.30989",
+      "title": "WorldLeague: Benchmarking Physical Agency",
+      "authors": [
+        "Xinyang Zhou",
+        "Qi Li",
+        "Xinchao Wang"
+      ],
+      "affiliations": [
+        "xML Lab, National University of Singapore"
+      ],
+      "first_submitted": "2026-11-23",
+      "updated": "2026-11-23",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2611.30989",
+      "reviewed_url": "https://arxiv.org/abs/2611.30989v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.30989v1",
+      "arxiv_categories": [
+        "cs.RO"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "evaluation",
+      "relation_level": "direct",
+      "tags": [
+        "evaluation",
+        "benchmark",
+        "robotics",
+        "agents",
+        "embodied"
+      ],
+      "summary": {
+        "en": "Introduces WorldLeague, a benchmark of 60 simulated robot tasks across WorldSeek (scene exploration for evidence), WorldShape (object rearrangement) and WorldShift (change adaptation), scoring each system by trajectory-measured progress toward the physical goal (Interactive Score plus physical success rate, together a Physical Agency Profile). Thirteen systems are compared through one control interface, including Claude Fable 5.2 (best: 13/60 goals, 28.58/100 mean), GPT-6.1-Sol, GPT-6-Astra - and hosted decision models as actors: Jev-1.14.0 and Gemini-Decision-1 select a command plus repetition count from current views via a fixed-choice interface. Jev completes 95.26% of the motions it initiates yet succeeds only on T52, where the goal already holds at the start; even when VLMs answer every final question correctly they score zero Interactive Score in 71.8% of those episodes.",
+        "zh": "发布 WorldLeague 基准:60 个仿真机器人任务分属 WorldSeek(探索取证)、WorldShape(物体重排)与 WorldShift(变化适应),以轨迹对物理目标的推进度打分(Interactive Score + 物理成功率),合称 Physical Agency Profile。13 个系统经统一控制接口对比,含 Claude Fable 5.2(最优:13/60 目标、均分 28.58/100)、GPT-6.1-Sol、GPT-6-Astra,以及作为执行体的托管决策模型——Jev-1.14.0 与 Gemini-Decision-1 经固定选项接口从当前视图选择指令与重复次数。Jev 完成了其发起动作的 95.26%,却仅在目标开局即已达成的 T52 上成功;即使 VLM 答对全部收尾问题,仍有 71.8% 的回合 Interactive Score 为零。"
+      },
+      "problem": {
+        "en": "What range of physical goals can today's AI systems achieve autonomously, measured on a common basis?",
+        "zh": "以统一口径衡量,当今 AI 系统能自主完成多大范围的物理目标?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "Gemini and Jev use a fixed-choice interface",
+          "location": "paper full text (§C.2, evaluated-system configuration)",
+          "source_url": "https://arxiv.org/html/2611.30989v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "WorldLeague gives Embodied AI, Physical AI, and Agentic AI a shared basis",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2611.30989v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-04",
+      "code": [
+        {
+          "url": "https://github.com/xyangzhou/WorldLeague",
+          "source_url": "https://arxiv.org/abs/2611.30989v1",
+          "source_location": "Abstract project-page URL (xyangzhou.github.io/WorldLeague), mapped to its GitHub repository",
+          "verified_on": "2026-12-04",
+          "verification": "Author-linked repository; GitHub API confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2611.30989v1",
+      "source_abstract_sha256": "ad93305e11e4a47317a37156850d131fbe7e8dfa19ba3ca4841ac6eac4c7c1d6"
     },
     {
       "arxiv_id": "2611.30564",

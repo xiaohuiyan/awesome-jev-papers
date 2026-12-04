@@ -12,9 +12,9 @@
 
 | 收录论文 | Jev 直接相关 | 同类模型与方法 | 基础背景 | 含已核实代码 |
 | ---: | ---: | ---: | ---: | ---: |
-| **543** | 303 | 236 | 4 | 192 |
+| **549** | 305 | 240 | 4 | 196 |
 
-更新于 **2026-12-03** · 主要收录窗口 **2025-10-16—2026-12-02**（首次提交日期）
+更新于 **2026-12-04** · 主要收录窗口 **2025-10-16—2026-12-02**（首次提交日期）
 
 [十篇入门](#recommended-reading) · [按问题选文](#category-index) · [基础背景](#foundations) · [数据与维护](#reuse-and-updates)
 
@@ -50,12 +50,12 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 
 | 你想了解什么？ | 主题 | 直接 / 相关 | 合计 |
 | --- | --- | ---: | ---: |
-| 怎样训练一个专门做选择的模型？ | [模型架构与训练方法](#architecture) | 28 / 66 | 94 |
-| 快决策在哪些任务上够用？ | [基准测试与比较评估](#evaluation) | 62 / 25 | 87 |
+| 怎样训练一个专门做选择的模型？ | [模型架构与训练方法](#architecture) | 28 / 69 | 97 |
+| 快决策在哪些任务上够用？ | [基准测试与比较评估](#evaluation) | 63 / 25 | 88 |
 | 模型说有把握，真的可靠吗？ | [概率校准、可靠性与选择性决策](#calibration) | 21 / 26 | 47 |
-| 何时搜索、调用工具或交给更强的模型？ | [搜索、记忆、工具与智能体决策](#agents) | 55 / 29 | 84 |
+| 何时搜索、调用工具或交给更强的模型？ | [搜索、记忆、工具与智能体决策](#agents) | 56 / 29 | 85 |
 | 换个问法或选项顺序，会不会改变判断？ | [安全、鲁棒性与决策偏置](#security) | 57 / 23 | 80 |
-| 放进真实工作流，质量与速度如何取舍？ | [领域应用与部署效率](#applications) | 80 / 67 | 147 |
+| 放进真实工作流，质量与速度如何取舍？ | [领域应用与部署效率](#applications) | 80 / 68 | 148 |
 
 每篇只计入一个主分类；另有 4 篇基础背景。每类先列 Jev 直接相关，再列同类方法；组内按首次提交日期倒序排列。条目保留发表时间、作者、单位、解决问题与核心贡献；单位取自论文原文（HTML 全文或 PDF 首页），31 篇未署名单位的论文不展示该项。完整作者名单、标签与核实记录见[证据台账](docs/EVIDENCE.md)与 [BibTeX](references.bib)。
 
@@ -292,8 +292,32 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 - **🎯 解决问题**：开放权重的决策基础模型家族需要具备什么,才能承担软件中可复用的判断?
 - **💡 核心贡献**：一族开放权重的决策基础模型:把文本状态与运行时定义的问题,经 Choice、Noul、Score 接口变成类型化概率分布,应用可在推理时指定结果,并把预测组合进智能体与工作流,无需自回归文本生成。六个模型覆盖双向编码器与因果解码器架构,含一个工作流专用模型;训练取材于可验证任务、自然语言标注与工作流适配。对比官方 Jev 1.13.0 服务、英文与多语言 Laya、Decider、三个尺寸的 Kev 以及未微调的 Qwen3.5 参照,Lux-9B 在显式决策上达 84.17%、推理上 91.25%,加权总分 77.22%。Jev 1.13.0 在总分以及组合、阅读、迁移上仍然领先,校准也更好(ECE 3.35% 对 5.56%);作者同时指出组合、迁移与概率校准上的缺口。
 ---
-### 同类模型与方法 · 66
+### 同类模型与方法 · 69
 
+<a id="paper-2612-04177"></a>
+#### [JeVLM: System 1.5 Made Easy for VLMs](https://arxiv.org/abs/2612.04177v1) · [PDF](https://arxiv.org/pdf/2612.04177v1) · [代码](https://github.com/SuhZhang/JeVLM)
+- **📅 发表时间**：2026-12-02（v1）
+- **👥 作者**：Shihua Zhang；Haiquan Lu；Xinchao Wang
+- **🏢 单位**：National University of Singapore
+- **🎯 解决问题**：单个冻结 VLM 能否用自身的快速 System 1 式决策来引导其推理,而无需额外训练或辅助模型?
+- **💡 核心贡献**：提出免训练的 System 1.5 范式 JeVLM:在同一个冻结 VLM 上交替两种模式——Pilot 做快速 System 1 式决策(何时启动/终止思维链、给 Jet 哪些视觉证据),Jet 做深思型 System 2 推理与作答;Jet 演化中的思维链痕迹又反馈给 Pilot 的下一步决策,构成闭环。在 3 个 VLM 底座与 10 个图像/视频推理基准上,JeVLM 追平 System 2 思维链与近期的 System 1.5 方法并显著提速,全程单卡 H100、无辅助模型或 API 调用。托管 Jev(Jev-1.13.0,经 Jev API)仅出现在第三方 SOMA 基线的官方配置内部。
+---
+<a id="paper-2612-04027"></a>
+#### [Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions](https://arxiv.org/abs/2612.04027v1) · [PDF](https://arxiv.org/pdf/2612.04027v1)
+- **📅 发表时间**：2026-12-02（v1）
+- **👥 作者**：Sergio Burdisso；Hasindri Watawana；Diego A. Moreno-Galván 等（共 8 位）
+- **🏢 单位**：Idiap Research Institute；EPFL；Centro de Investigación en Matemáticas (CIMAT)；Brno University of Technology
+- **🎯 解决问题**：音频决策模型能否摆脱固定尺寸的决策头,以单一读出服务所有决策类型与任意选项数?
+- **💡 核心贡献**：Idiap 提出与选项数完全解耦的统一读出 Optio:提示中每个选项后跟一个 [OPT] 词元,用其与解码器状态的匹配度打分,使是非题、选择题与评分题共用同一读出。在 Qwen2-Audio-7B 与 Qwen3-Omni-30B-A3B 上,以与 Qwen-Audio-Jev(2610.21614)决策头相同的数据与配方训练,Optio 在域内追平 Jev 头,且优势随选项数增大——仅见过至多 13 个选项的训练题,却在 50 选项的 ESC-50 上保住 86–90% 准确率(其中 46 个选项训练中从未出现;Jev 头跌至 22–24%),还能回答 73–81% 的 219 选项问题,远超该头 64 选项的硬上限,同时不影响底座的文本生成。论文以消融记录全部设计选择,并发布代码、模型与兼容 Jev 请求格式的服务端;托管 Jev 仅作背景引用(其 255 选项两段式接口)。
+---
+<a id="paper-2612-03252"></a>
+#### [Beyond Decodability: Visual-JEV for Auditing Frozen Multimodal Decisions](https://arxiv.org/abs/2612.03252v1) · [PDF](https://arxiv.org/pdf/2612.03252v1) · [代码](https://github.com/staryzj/jev_visual)
+- **📅 发表时间**：2026-12-02（v1）
+- **👥 作者**：Zhijie Zhu；Youshan Zhang
+- **🏢 单位**：Chuzhou University
+- **🎯 解决问题**：冻结的 Jev 式决策模型如何接收外部视觉表征,又究竟用了其中的什么?
+- **💡 核心贡献**：Visual-JEV 把外部视觉表征迁移进冻结决策模型:可训练接口把编码器特征映射到 Open-Jev 接收器的图像槽位(公开的 Open-Jev 27B/9B 版本,底座、LoRA 与候选打分头全部不动),并将空间重采样与通道适配解耦。在多个 VQA 基准、四种编码器上,较源模型自身输出平均相对提升 40.31%,端到端时延较显式理由生成快 11.61 倍。固定权重的空间干预、受验证控制的探针与换标签图像对共同审计冻结接收器真正使用的内容——保持空间对应可改善迁移,决策成败取决于接收器如何消费被迁移的特征。全文不调用托管 Jev;接收器均为开源 Open-Jev 版本。
+---
 <a id="paper-2612-02014"></a>
 #### [Beyond Reweighting: Architectural Post-Training for Reasoning LLMs](https://arxiv.org/abs/2612.02014v1) · [PDF](https://arxiv.org/pdf/2612.02014v1)
 - **📅 发表时间**：2026-12-01（v1）
@@ -821,7 +845,7 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 
 [返回分类导航](#category-index)
 
-### Jev 直接相关 · 62
+### Jev 直接相关 · 63
 
 <a id="paper-2612-01275"></a>
 #### [MobSys1-Bench: Benchmarking Decision Models for Next-Location Prediction](https://arxiv.org/abs/2612.01275v1) · [PDF](https://arxiv.org/pdf/2612.01275v1) · [代码](https://github.com/ssai-trento/mobsys1-bench)
@@ -878,6 +902,14 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 - **🏢 单位**：DOCYET GmbH；Charité-Universitätsmedizin Berlin；Imperial College London；Leuphana University Lüneburg
 - **🎯 解决问题**：决策模型分诊症状的准确度如何,能否足够早地识别急症以安全地辅助用户?
 - **💡 核心贡献**：普通人已经在向 LLM 寻求分诊建议,但自由文本答案难以按医疗器械标准评估;给每个预定义分诊类别输出概率的决策模型可能更容易评估。这个临床信息学团队(DOCYET、夏里特医学院、帝国理工、莱普哈纳)评估了 16 个决策模型——14 个开放权重加两个闭源对照 gpt-6-luna-decisions 与 jev-1.14,全部经 OpenRouter API 调用——在 233 条合成与 10,000 条真实症状评估案例上共 163,728 次评估。最好的模型在合成案例上正确分诊 72.1%,与既有算法在真实案例上的一致率为 56.1%——足以辅助、不足以替代专业人员。在仅凭人口学信息、主诉、危险因素与红旗问答做早期急症识别时,最佳模型 AUROC 达 0.87,在 5% 误差容忍下可对约半数用户作出「是/否急症」的判定。
+---
+<a id="paper-2611-30989"></a>
+#### [WorldLeague: Benchmarking Physical Agency](https://arxiv.org/abs/2611.30989v1) · [PDF](https://arxiv.org/pdf/2611.30989v1) · [代码](https://github.com/xyangzhou/WorldLeague)
+- **📅 发表时间**：2026-11-23（v1）
+- **👥 作者**：Xinyang Zhou；Qi Li；Xinchao Wang
+- **🏢 单位**：xML Lab, National University of Singapore
+- **🎯 解决问题**：以统一口径衡量,当今 AI 系统能自主完成多大范围的物理目标?
+- **💡 核心贡献**：发布 WorldLeague 基准:60 个仿真机器人任务分属 WorldSeek(探索取证)、WorldShape(物体重排)与 WorldShift(变化适应),以轨迹对物理目标的推进度打分(Interactive Score + 物理成功率),合称 Physical Agency Profile。13 个系统经统一控制接口对比,含 Claude Fable 5.2(最优:13/60 目标、均分 28.58/100)、GPT-6.1-Sol、GPT-6-Astra,以及作为执行体的托管决策模型——Jev-1.14.0 与 Gemini-Decision-1 经固定选项接口从当前视图选择指令与重复次数。Jev 完成了其发起动作的 95.26%,却仅在目标开局即已达成的 T52 上成功;即使 VLM 答对全部收尾问题,仍有 71.8% 的回合 Interactive Score 为零。
 ---
 <a id="paper-2611-30564"></a>
 #### [Seeing Is Locating: Spatial Awareness and Geographic Bias in Decision Language Models](https://arxiv.org/abs/2611.30564v1) · [PDF](https://arxiv.org/pdf/2611.30564v1) · [代码](https://github.com/cruiseresearchgroup/GeoDecisions)
@@ -1904,7 +1936,7 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 
 [返回分类导航](#category-index)
 
-### Jev 直接相关 · 55
+### Jev 直接相关 · 56
 
 <a id="paper-2612-02952"></a>
 #### [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952v1) · [PDF](https://arxiv.org/pdf/2612.02952v1)
@@ -1913,6 +1945,14 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 - **🏢 单位**：CSIRO Technology；École Centrale de Nantes；CentraleSupélec；The University of Adelaide；The University of Queensland 等（共 6 家）
 - **🎯 解决问题**：由大模型规划的实体机器人如何实现亚秒级响应,并在免训练下快速习得新反射?
 - **💡 核心贡献**：提出硬件无关的具身机器人框架 ReSOAR,把多模态大模型规划器移出实时控制环:规划器在运行时一次性将任务组织为半形式化任务图,后台反射与步级门控由托管 Jev(经 OpenRouter 调用 typesafe/jev-1.14,约 0.6 秒周期)配合操作系统式中断层级直接在代码层启停、抢占或转向。仅凭一句话(可选加一次演示)即可在数秒内组合新反射或任务图而无需训练。系统携自研 Razmo 铰接传感头部署于 Unitree G1 人形机器人完成开放式任务。
+---
+<a id="paper-2612-01514"></a>
+#### [Mighty Models, Terrible Teammates](https://arxiv.org/abs/2612.01514v1) · [PDF](https://arxiv.org/pdf/2612.01514v1) · [代码](https://github.com/gkaissis/mighty-models-terrible-teammates)
+- **📅 发表时间**：2026-12-01（v1）
+- **👥 作者**：George Kaissis；Florian A. Hölzl
+- **🏢 单位**：Human-Centred Transformative AI Lab (HTAIL), Hasso-Plattner Institute
+- **🎯 解决问题**：即便任务分数完美,模型间的协作为何仍因沟通问题而崩溃?
+- **💡 核心贡献**：让七个前沿模型在四个带私有约束的协作工程任务上组队(702 次实测回合、4,042 条成对队友偏好、2,560 次中途接管交接),分离出「信息不足」——给队友的信息少于交换所需——即便在满分 1.00 完赛的回合同样发生:匿名队友偏好骤降,上游模型略去私有规则时中途接管崩塌(GPT-6.2 Astra 自身回合内 100.0% 降至 45.6%,p=0.0005)。转录交叉实验证明队友回应的是缺失的关键规则(+24.6 个百分点)而非语气或篇幅。后续实验加入三个独立托管决策模型——liquid/d1.2、perplexity/pplx-decider-v1.2 与经 OpenRouter Decisions API 调用的 typesafe/jev-1.14——作为单遍裁判对七个沟通维度打分(如发现 Qwen4 Max 因长文本被奖励);信息不足与冗长都具有传染性,而简洁主动的队友能让低成本工作模型追平前沿模型的接管可靠性。
 ---
 <a id="paper-2611-40847"></a>
 #### [OLED: Online Latent Exception Detector via Semantic Rules and Jev for Embodied Tasks](https://arxiv.org/abs/2611.40847v1) · [PDF](https://arxiv.org/pdf/2611.40847v1)
@@ -3869,8 +3909,16 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 - **🎯 解决问题**：边缘服务编排能否用低延迟决策模型替代 LLM？
 - **💡 核心贡献**：将 Jev 接入边缘服务编排，测量经核验请求、准入行为和执行结果。
 ---
-### 同类模型与方法 · 67
+### 同类模型与方法 · 68
 
+<a id="paper-2612-03130"></a>
+#### [Jev Digital Twin: Accurate, Cheap Twins of Individuals for Millions, via Theory of Mind Learned from Choices](https://arxiv.org/abs/2612.03130v1) · [PDF](https://arxiv.org/pdf/2612.03130v1)
+- **📅 发表时间**：2026-12-02（v1）
+- **👥 作者**：Wanghao Ye；Sihan Chen；Bowei Tian 等（共 31 位）
+- **🏢 单位**：University of Maryland, College Park；Carnegie Mellon University；Texas A&M University；The University of Alabama；Stanford University 等（共 8 家）
+- **🎯 解决问题**：个体选择预测如何做到准确、校准且便宜到能为数百万人运行?
+- **💡 核心贡献**：构建 Jev Digital Twin:以开源 Jev 式模型 Vev(Wang 2026,基于 Qwen3.5-4B)为决策层,单次前向对每道是非题打分,再从 949 人的选择中学出一个共享低秩人设适配器——给定个人档案与既往选择即输出校准的选择概率,新用户只需几行文字、无需训练。在 397 名留出人员上达到人类重测一致性的 92%,并在预注册测试中区分个体的能力超过贝叶斯观测器;开发集上领先全部 11 个对照组(含 GPT-4.1、Gemini、70B Centaur)5.7–32.0 个归一化准确率点。全文不调用托管 Jev;论文以 Jev 范式命名,底层为开源 Vev 模型(其仓库 Xiaooolong/vev 仅见 GitHub,无 arXiv 报告,作为基础被引用)。
+---
 <a id="paper-2612-00962"></a>
 #### [DecideSQL: Probabilistic Semantic Query Processing with Decision Models](https://arxiv.org/abs/2612.00962v1) · [PDF](https://arxiv.org/pdf/2612.00962v1) · [代码](https://github.com/decidesql/decide-sql)
 - **📅 发表时间**：2026-12-01（v1）
@@ -4450,7 +4498,7 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 | --- | --- |
 | 下载与引用 | [结构化 JSON](data/papers.json) · [BibTeX](references.bib) |
 | 核实收录依据 | [证据台账](docs/EVIDENCE.md) · [收录规则](docs/METHODOLOGY.md) |
-| 了解检索覆盖 | [检索记录](docs/SEARCH_LOG.md) · [X 与中文平台检索（12-03）](docs/SOCIAL_SEARCH_2026-12-03.md) · [arXiv 检索（12-03）](docs/ARXIV_SEARCH_2026-12-03.md) |
+| 了解检索覆盖 | [检索记录](docs/SEARCH_LOG.md) · [X 与中文平台检索（12-04）](docs/SOCIAL_SEARCH_2026-12-04.md) · [arXiv 检索（12-04）](docs/ARXIV_SEARCH_2026-12-04.md) |
 | 查看筛选过程 | [筛选台账](data/screening.json) · [待核实](docs/PENDING.md) |
 | 参与维护 | [贡献指南](CONTRIBUTING.md) · [更新记录](CHANGELOG.md) |
 
