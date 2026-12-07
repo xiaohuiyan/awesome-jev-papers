@@ -1,0 +1,63 @@
+{
+  "searched_on": "2026-12-07",
+  "round": 30,
+  "window": {
+    "start": "2026-12-01",
+    "end": "2026-12-07"
+  },
+  "platforms": [
+    "WeChat 公众号",
+    "Zhihu",
+    "Sina Weibo",
+    "X / Twitter (cross-check)",
+    "Web / arXiv cross-check",
+    "Jev Daily (aggregator)",
+    "GitHub awesome lists (eight-list diff)"
+  ],
+  "paper_leads": [
+    {
+      "lead": "Pebblous blog 'Jev vs LLM Judges: Data Selection Calibration'",
+      "resolution": "arXiv 2612.01182 (Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection) - already catalogued; cited 2611.00505 also catalogued"
+    },
+    {
+      "lead": "Web summary: 'Checking Training Labels with LLM Judges on Verifiable Financial QA' uses jev-1.14.0 as main judge",
+      "resolution": "arXiv 2612.04322 - abstract blind spot (zero Jev tokens in title/abstract; 'Five LLM judges' phrasing), full text confirms 'The main judge is Jev (jev-1.14.0)' -> INCLUDED direct (web cross-check catch, 4th consecutive round)"
+    },
+    {
+      "lead": "Web results naming 2612.02014 / 2612.00802 / 2611.39088 / 2612.04177 (JeVLM) / 2609.26550",
+      "resolution": "all already catalogued"
+    },
+    {
+      "lead": "andyrewlee/awesome-system-one in-window IDs 2612.04416 / 2612.05872 / 2612.06122",
+      "resolution": "2612.04416 Objev (fused title, invisible to all:\"Jev\"; also caught by fresh all:\"decision model\") -> INCLUDED related; 2612.05872 MedDM-Bench (same batch as sweep) -> INCLUDED direct; 2612.06122 Drift Monitor (zero ecosystem tokens in title/abstract/body, verified by full-text grep) -> EXCLUDED, ledgered"
+    },
+    {
+      "lead": "Zhihu OneJev1.5-0.8B training retrospective / SO-Arena explainer / AgenticOps实测",
+      "resolution": "model-release ecosystem content or already-catalogued papers; no new arXiv IDs"
+    }
+  ],
+  "non_paper_leads": [
+    {
+      "lead": "LingDT-Decision-1.0 (蚂蚁数科, 4B/27B; native multi-select, ordered decisions, information extraction)",
+      "resolution": "NEW watch lead - news/model-card only, no arXiv report (Zhihu/InfoQ/IT之家 coverage; claims > Jev 1.13.0 on 23 open benchmarks)"
+    },
+    {
+      "lead": "阿里云百炼正式版决策模型 (Bailian stable decision-model; HiRoute higress-group routing-engine integration reports 79.81%->96%+ group-selection accuracy)",
+      "resolution": "NEW watch lead - product/API release, no arXiv report; HiRoute name-collides with unrelated arXiv 2608.12821 (safety alignment), verified distinct"
+    },
+    {
+      "lead": "autotrust JEV-27B-VL",
+      "resolution": "existing watch lead (GitHub-only since round 13); NOW cited as the post-training base of newly catalogued Cutivis 2612.05874 (ref [2] 'autotrust/jev-27b') - still no own arXiv report"
+    },
+    {
+      "lead": "Jev Daily issues 2026-12-05/06/07",
+      "resolution": "not yet published (404); 12-04 issue ecosystem-only (jevmem blocks a Claude Code delete)"
+    },
+    {
+      "lead": "OmniJev (tinnel123666888/OmniJev, omnijev.net)",
+      "resolution": "standing GitHub/HF-only watch item (no arXiv report); cited as the Memory Driller base of close-re-run catch DrillMem 2612.06747 (OmniJev-4B v1.1, fine-tuned from Qwen3.5-4B) and already the code org of catalogued Flide 2610.42148"
+    }
+  ],
+  "added_papers": 8,
+  "note": "Web cross-check caught the round's key abstract-blind-spot direct paper for the fourth consecutive round (2612.04322 - 'Five LLM judges' abstract hides that the main judge is hosted jev-1.14.0). The eight-list diff contributed the fused-title Objev 2612.04416 (also caught by fresh all:\"decision model\") and the zero-token Drift Monitor 2612.06122 (excluded after full-text grep showed no ecosystem tokens anywhere). Four social platforms: no un-catalogued papers. Two new watch leads: LingDT-Decision-1.0 (Ant Group) and Bailian stable decision-model (HiRoute integration). Jev Daily 12-04 ecosystem-only; 12-05..07 unpublished. Pre-push closing re-run (02:17 UTC) caught 3 in-session stragglers (4th consecutive round of ~2h index movement): JASCO 2612.06384 (direct - JEV Choice API cascade with online error control), DrillMem 2612.06747 (related - open OmniJev-4B Memory Driller, first 12-04 first-submission seen), BRYCE 2612.06564 (excluded - classical Bayesian decision models). Final round tally: 8 added (3 direct, 5 related), 8 excluded; catalogue 557."
+}

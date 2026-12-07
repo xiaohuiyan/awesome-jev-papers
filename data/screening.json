@@ -1,5 +1,5 @@
 {
-  "screened_on": "2026-12-04",
+  "screened_on": "2026-12-07",
   "candidates": [
     {
       "arxiv_id": "2610.22276",
@@ -6072,6 +6072,134 @@
       "status": "included",
       "reason": "",
       "screened_on": "2026-12-04"
+    },
+    {
+      "arxiv_id": "2612.04503",
+      "title": "Two-dimensional Coherent Spectroscopy of Composite Collective Excitations",
+      "source_url": "https://arxiv.org/abs/2612.04503v1",
+      "status": "excluded",
+      "reason": "Matched all:\"System One\" via adjacent words across punctuation (\"the nonlinear response of a system. One route to the ultrafast control\" in abstract); two-dimensional coherent spectroscopy of quantum-material phonon excitations, zero Jev/decision-model content.",
+      "screened_on": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.06107",
+      "title": "Efficient Sample Size Determination with Net Benefit",
+      "source_url": "https://arxiv.org/abs/2612.06107v1",
+      "status": "excluded",
+      "reason": "Matched all:\"decision model\" in \"clinical risk prediction, Markov decision models, and nonparametric health economics analyses\"; classical decision-analytic health-economics modelling, not the Jev/System One model class.",
+      "screened_on": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.05290",
+      "title": "ExAb-OPT: Reducing Exact-Payload Exposure in LLM-Based Optimization through Executable Abstraction",
+      "source_url": "https://arxiv.org/abs/2612.05290v1",
+      "status": "excluded",
+      "reason": "Matched all:\"decision model\" in \"the expert effort required to deploy decision models across supply chains\"; \"decision models\" denotes operational optimization programs (OR), zero Jev/System One content.",
+      "screened_on": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.04450",
+      "title": "A Bayesian Learning-to-Rank Pipeline for Narrative-Based Data Envelopment Analysis",
+      "source_url": "https://arxiv.org/abs/2612.04450v1",
+      "status": "excluded",
+      "reason": "Matched all:\"decision model\" via arXiv stemming on \"a synthetic decision-modeling approach\" in the abstract; Bayesian learning-to-rank for narrative-based data envelopment analysis (OR), zero Jev/System One content.",
+      "screened_on": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.04982",
+      "title": "Learning Spatial Representations with Distance Fields for Diffusion-Based Local Navigation",
+      "source_url": "https://arxiv.org/abs/2612.04982v1",
+      "status": "excluded",
+      "reason": "Matched all:\"System 1\" only as the InternVLA-N1 \"System-1 benchmark\" it evaluates on; diffusion-based robot local navigation with no Jev, System One model or typed-decision interface anywhere (embodied fast/slow precedent).",
+      "screened_on": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.04415",
+      "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
+      "source_url": "https://arxiv.org/abs/2612.04415v1",
+      "status": "excluded",
+      "reason": "Genuine dual-system robotics naming (System 2 VLM planners with System 1 low-level policies) with no Jev, System One model or typed-decision interface anywhere in abstract or inspected body (embodied fast/slow precedent).",
+      "screened_on": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.06122",
+      "title": "Drift Monitor: Calling a Smarter Model Only When a Cheaper Agent Drifts",
+      "source_url": "https://arxiv.org/abs/2612.06122v1",
+      "status": "excluded",
+      "reason": "Zero Jev/System One/decision-model/typed tokens in title, abstract or inspected body (verified via full-text grep); fine-tuned 3.35B agent-drift classifier emitting one digit, listed by an external awesome list for its single-digit scoring shape but never framed as decision-model work by the authors.",
+      "screened_on": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.04322",
+      "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
+      "source_url": "https://arxiv.org/abs/2612.04322v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.05872",
+      "title": "MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine",
+      "source_url": "https://arxiv.org/abs/2612.05872v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.05874",
+      "title": "Cutivis: Multimodal Decision Making for Dermatological Disease Recognition and Diagnostic Support",
+      "source_url": "https://arxiv.org/abs/2612.05874v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.04935",
+      "title": "PingParty: Real-Time Coordination of Embodied Agent Teams",
+      "source_url": "https://arxiv.org/abs/2612.04935v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.05833",
+      "title": "ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors",
+      "source_url": "https://arxiv.org/abs/2612.05833v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.04416",
+      "title": "Objev: A Unified Object-Centric Decision Model",
+      "source_url": "https://arxiv.org/abs/2612.04416v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.06564",
+      "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+      "source_url": "https://arxiv.org/abs/2612.06564v1",
+      "status": "excluded",
+      "reason": "Matched all:\"decision model\" via \"studies comparing them with Bayesian decision models\" in the abstract; classical Bayesian-network clinical decision analysis vs MedGemma in oncology, no Jev, System One model or typed-decision interface anywhere (same decision-analytic class as 2612.06107 this round).",
+      "screened_on": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.06384",
+      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+      "source_url": "https://arxiv.org/abs/2612.06384v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.06747",
+      "title": "DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation",
+      "source_url": "https://arxiv.org/abs/2612.06747v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-07"
     }
   ]
 }

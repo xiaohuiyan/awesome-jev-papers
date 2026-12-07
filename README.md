@@ -12,9 +12,9 @@ This reading list asks a concrete question: given context and a set of options, 
 
 | Papers | Direct Jev | Related methods | Foundations | With verified code |
 | ---: | ---: | ---: | ---: | ---: |
-| **549** | 305 | 240 | 4 | 196 |
+| **557** | 308 | 245 | 4 | 199 |
 
-Updated **2026-12-04** · Main window **2025-10-16–2026-12-02** (first submission)
+Updated **2026-12-07** · Main window **2025-10-16–2026-12-04** (first submission)
 
 [Start with ten papers](#recommended-reading) · [Browse by question](#category-index) · [Foundations](#foundations) · [Data and maintenance](#reuse-and-updates)
 
@@ -50,12 +50,12 @@ Suggested path: **assess the evidence → compare capabilities → understand mo
 
 | Your question | Topic | Direct / related | Total |
 | --- | --- | ---: | ---: |
-| How do we train a model specifically to choose? | [Model architectures and training](#architecture) | 28 / 69 | 97 |
-| When are fast decisions good enough? | [Benchmarks and comparative evaluation](#evaluation) | 63 / 25 | 88 |
-| Can we trust the model's confidence? | [Calibration, reliability and selective decisions](#calibration) | 21 / 26 | 47 |
-| When should an agent search, use a tool, or delegate? | [Search, memory, tools and agent decisions](#agents) | 56 / 29 | 85 |
+| How do we train a model specifically to choose? | [Model architectures and training](#architecture) | 28 / 70 | 98 |
+| When are fast decisions good enough? | [Benchmarks and comparative evaluation](#evaluation) | 65 / 25 | 90 |
+| Can we trust the model's confidence? | [Calibration, reliability and selective decisions](#calibration) | 22 / 26 | 48 |
+| When should an agent search, use a tool, or delegate? | [Search, memory, tools and agent decisions](#agents) | 56 / 30 | 86 |
 | Can phrasing, option order, or attacks change the decision? | [Security, robustness and decision bias](#security) | 57 / 23 | 80 |
-| How do quality and speed trade off in real workflows? | [Domain applications and deployment efficiency](#applications) | 80 / 68 | 148 |
+| How do quality and speed trade off in real workflows? | [Domain applications and deployment efficiency](#applications) | 80 / 71 | 151 |
 
 Each paper has one primary category; 4 foundations are listed separately. Categories group direct Jev work before related methods, with newest first submissions first within each group. Entries keep published date, authors, affiliations, problem, and contribution; affiliations come from the papers themselves (HTML full text or PDF first page), and 31 papers that state none omit the field. Full author lists, tags, and verification records live in the [evidence ledger](docs/EVIDENCE.md) and [BibTeX](references.bib).
 
@@ -292,7 +292,7 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: What does an open-weight decision foundation model family need to serve reusable software judgments?
 - **💡 Contribution**: An open-weight family of decision foundation models that turns a textual state and runtime-defined questions into typed probability distributions through a Choice, Noul and Score interface, so applications can specify outcomes at inference time and compose predictions into agents and workflows without autoregressive text generation. Six models cover bidirectional-encoder and causal-decoder architectures, including a workflow specialist; training draws on verifiable tasks, natural-language annotations and workflow adaptation. Against the official Jev 1.13.0 service, English and multilingual Laya, Decider, three Kev sizes and untuned Qwen3.5 references, Lux-9B reaches 84.17% on explicit decisions and 91.25% on inference with a weighted overall score of 77.22%. Jev 1.13.0 still leads overall and on composition, reading and transfer, and is better calibrated (ECE 3.35% against 5.56%); the authors also point to gaps in composition, transfer and probability calibration.
 ---
-### Related model / method · 69
+### Related model / method · 70
 
 <a id="paper-2612-04177"></a>
 #### [JeVLM: System 1.5 Made Easy for VLMs](https://arxiv.org/abs/2612.04177v1) · [PDF](https://arxiv.org/pdf/2612.04177v1) · [Code](https://github.com/SuhZhang/JeVLM)
@@ -317,6 +317,14 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🏢 Affiliations**: Chuzhou University
 - **🎯 Problem**: How can frozen Jev-style decision models receive external visual representations, and what do they actually use?
 - **💡 Contribution**: Visual-JEV transfers external visual representations into frozen decision models: a trainable interface maps encoder features into the image slots of an Open-Jev receiver (public Open-Jev 27B/9B releases, backbone, LoRA and candidate-scoring head untouched), separating spatial resampling from channel adaptation. Across four encoders on multiple VQA benchmarks it gains an average 40.31% relative accuracy over the source models' own outputs and an 11.61x mean end-to-end speedup over explicit rationale generation. Fixed-weight spatial interventions, validation-controlled probes and label-changing image pairs audit what the frozen receiver actually uses - spatial correspondence preservation improves transfer, and successful decisions depend on how the receiver consumes the transferred features. Hosted Jev is not called; the receivers are open Open-Jev releases.
+---
+<a id="paper-2612-04416"></a>
+#### [Objev: A Unified Object-Centric Decision Model](https://arxiv.org/abs/2612.04416v1) · [PDF](https://arxiv.org/pdf/2612.04416v1) · [Code](https://github.com/FudanCVL/Objev)
+- **📅 Published**: 2026-12-01 (v1)
+- **👥 Authors**: Kaining Ying; Henghui Ding
+- **🏢 Affiliations**: Fudan University
+- **🎯 Problem**: Can one candidate-selection model make object-level decisions across referring, reasoning segmentation, tracking and association?
+- **💡 Contribution**: Proposes Objev, a unified object-centric decision model: given an image or video, a question, and candidate masks, boxes or tracks from an external generator, it outputs a probability for every candidate in one forward pass, selecting one, several or no instances. Each candidate enters the vision-language model as a hybrid instance - a token pooled from the model's own visual features followed by its box as text - and a Yes/No readout scores all candidates without generating an answer; one checkpoint per scale (0.8B, 4B, 9B, starting from Qwen3.5) is trained on all tasks. Also introduces Objev-Bench, question groups whose answers must stay fixed when options are reordered or added and change when the question, referenced instance or target changes. Objev-4B reaches 64.6% exact-set accuracy on Objev-Bench test against at most 18.2% for released decision models (zero-shot Imajev-4B, d1-3B, Visual Jev-4B) and 77.8 gIoU on gRefCOCO val versus 68.9 for RAS-13B on the same candidates - with the gRefCOCO lead attributed mostly to backbone and data. Hosted Jev is not called; released open Jev-family checkpoints serve as zero-shot baselines.
 ---
 <a id="paper-2612-02014"></a>
 #### [Beyond Reweighting: Architectural Post-Training for Reasoning LLMs](https://arxiv.org/abs/2612.02014v1) · [PDF](https://arxiv.org/pdf/2612.02014v1)
@@ -845,8 +853,24 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 63
+### Direct Jev · 65
 
+<a id="paper-2612-05872"></a>
+#### [MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine](https://arxiv.org/abs/2612.05872v1) · [PDF](https://arxiv.org/pdf/2612.05872v1) · [Code](https://github.com/byhwhite/MedDM-Bench)
+- **📅 Published**: 2026-12-03 (v1)
+- **👥 Authors**: Yunhao Bai; Zhongwei Qiu; Guangyu Guo et al. (9 authors)
+- **🏢 Affiliations**: DAMO Academy, Alibaba Group; Hupan Lab; Zhejiang University; East China Normal University
+- **🎯 Problem**: Do single-pass decision models sustain calibrated probabilities across linked clinical encounters, and how does visual evidence propagate to risk estimates?
+- **💡 Contribution**: Introduces MedDM-Bench, which links chest radiographs and clinical records within explicit time windows across 7,515 emergency and inpatient encounters (10,021 records) and 14 finding, risk and visit-attribute tasks, then audits three decision models - JEV-1.14, JEV-1.13 and Microsoft-Decision-1 - against six general and medical generative VLMs. Key insights: under official APIs JEV-1.14 averages 0.53 s per query (6-13x lower latency, 10x on direct queries), highest AUROC point estimates on 6/8 radiographic findings and lower raw Brier error on all four balanced risk cohorts, while the top generative VLM attains higher risk AUROC and lower Brier error after patient-grouped calibration; in text-mediated pipelines, downstream model choice dominates probability variance in clinical risk prediction; and behavior is fragile under missing visual content and report conflict - blank gray images trigger opposite certainty shifts between JEV-1.14 and GPT-6.1-sol, unmarked conflicting reports invert non-device finding AUROC below 0.50, and answer confidence halves JEV-1.14 mortality review error (21.8% vs 43.0%) where stated sufficiency fails.
+---
+<a id="paper-2612-04322"></a>
+#### [What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA](https://arxiv.org/abs/2612.04322v1) · [PDF](https://arxiv.org/pdf/2612.04322v1)
+- **📅 Published**: 2026-12-02 (v1)
+- **👥 Authors**: Jekaterina Novikova; Lovedeep Gondara; Sagarika Suresh et al. (5 authors)
+- **🏢 Affiliations**: The Vanguard Group, Inc.
+- **🎯 Problem**: What do LLM-judge signals actually measure when used as cheap substitutes for answer keys?
+- **💡 Contribution**: Studies judge validity on 19,269 financial QA items whose reference answers can be verified by executing their calculations, plus constructed wrong answers. Five LLM judges score answer support and question determinacy - the main judge is hosted Jev (jev-1.14.0), a commercial typed decision model, with open-weight judges alongside. What the judge sees changes the construct measured: when the stated answer is visible, a determinacy question also discriminates correct from wrong answers (normalized wrong-answer discrimination reaches 94-99% of the support question's for the larger judges); hiding the answer eliminates pairwise discrimination while preserving determinacy-score variation. On unanimous model-reference disagreements, each of four judges - including the generating model judging itself - separates correct from disagreeing items better when scoring the verified reference answer (AUROC 0.64-0.75; 0.80-0.86 on FinQA) than the model's answer (0.49-0.62), and Jev's scores are highly stable (single-item intraclass correlation high). Repeatability alone does not establish measurement validity: the judge's information set is part of the protocol.
+---
 <a id="paper-2612-01275"></a>
 #### [MobSys1-Bench: Benchmarking Decision Models for Next-Location Prediction](https://arxiv.org/abs/2612.01275v1) · [PDF](https://arxiv.org/pdf/2612.01275v1) · [Code](https://github.com/ssai-trento/mobsys1-bench)
 - **📅 Published**: 2026-12-01 (v1)
@@ -1554,8 +1578,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 
 [Back to category index](#category-index)
 
-### Direct Jev · 21
+### Direct Jev · 22
 
+<a id="paper-2612-06384"></a>
+#### [From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades](https://arxiv.org/abs/2612.06384v1) · [PDF](https://arxiv.org/pdf/2612.06384v1) · [Code](https://github.com/Liuyiquan461/JASCO)
+- **📅 Published**: 2026-12-03 (v1)
+- **👥 Authors**: Yiquan Liu; Sheng Chang; Webo Gao et al. (5 authors)
+- **🏢 Affiliations**: University of Science and Technology of China; The Hong Kong Polytechnic University; Nanyang Technological University
+- **🎯 Problem**: How can LLM-judge error rates be controlled online, without pre-deployment calibration data?
+- **💡 Contribution**: Proposes JASCO (Judging with Adaptive Selective Cascades Online), a closed-loop framework for error-controlled online LLM judging built on a JEV cascade: rubrics are sent to JEV as Choice questions (A/B criteria, returned probabilities aggregated over swapped orders; the API's separate native confidence field is deliberately not used as the calibration score), and the framework adds online confidence calibration, adaptive two-threshold cascading under a shared error budget, and selective gold-label human feedback - so error control works without pre-deployment calibration data, addressing the gap between selective judging (guarantees but needs calibration data) and fixed JEV cascading (native confidence but no explicit error control). Establishes a conditional asymptotic error bound for the cascade; on PPE, RM-Bench and RewardBench 2, JASCO keeps error rates below the 5% target at 83.5%-94.2% coverage, beating fixed-threshold cascading and matching offline-calibrated baselines. Extends the JEV-as-a-Judge escalation line (Li et al. 2026) with online guarantees.
+---
 <a id="paper-2612-01182"></a>
 #### [Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection](https://arxiv.org/abs/2612.01182v1) · [PDF](https://arxiv.org/pdf/2612.01182v1)
 - **📅 Published**: 2026-12-01 (v1)
@@ -2385,8 +2417,16 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Can a System One layer coordinate an agent's memory operations efficiently?
 - **💡 Contribution**: Introduces a System-One-controlled memory architecture to coordinate efficient agent memory operations.
 ---
-### Related model / method · 29
+### Related model / method · 30
 
+<a id="paper-2612-04935"></a>
+#### [PingParty: Real-Time Coordination of Embodied Agent Teams](https://arxiv.org/abs/2612.04935v1) · [PDF](https://arxiv.org/pdf/2612.04935v1)
+- **📅 Published**: 2026-12-03 (v1)
+- **👥 Authors**: Yunwei Jiang; Fanrui Zhang; Kang He et al. (9 authors)
+- **🏢 Affiliations**: Shanghai Jiao Tong University; University of Science and Technology of China; Wuhan University; Nankai University; Shanda Group
+- **🎯 Problem**: How does decision latency break multi-agent collaboration when the world keeps running while agents think?
+- **💡 Contribution**: Introduces PingParty, a benchmark testing collaborative behavior when the world keeps running while multiple agents decide - actions land on expired world states because of decision latency. Two worlds: a 120 Hz 2-4 player puzzle Platformer and a 1 Hz role-specialized World of Warcraft (AzerothCore) with 10- and 25-player Raids; each agent runs in two modes on shared weights - LLM (generative chat) versus Jev-LLM, a Jev-style non-generative interface that scores candidate actions and fixed-vocabulary tokens over an HTTP scoring endpoint (SGLang) without text decoding. Across seven open-weight models, 12,555 Platformer episodes and 665 Raid encounters: rates hold under a fixed decision-action delay but drop sharply in real time as slow decisions miss physical windows; LLM modes win when the world waits, while the compact Jev stack stays within the 3 s staleness gate and overtakes live chat in loosely coupled real-time 10-player Raids, halving real-time loss; all modes collapse in tightly coupled real-time Platformer and 25-player Raids. Decision latency in a continuously running world is a major obstacle to real-time agent collaboration. Hosted Jev is not called; Jev names the interface paradigm on the authors' own models.
+---
 <a id="paper-2611-35786"></a>
 #### [GUI-JEV: Grounded Action Selection for Fast GUI Automation](https://arxiv.org/abs/2611.35786v1) · [PDF](https://arxiv.org/pdf/2611.35786v1) · [Code](https://github.com/XD111ds/GUI-JEV-REPO)
 - **📅 Published**: 2026-11-26 (v1)
@@ -3909,8 +3949,32 @@ Each paper has one primary category; 4 foundations are listed separately. Catego
 - **🎯 Problem**: Can a low-latency decision model replace LLMs in edge service orchestration?
 - **💡 Contribution**: Integrates Jev into edge service orchestration and measures verified requests, admission behavior and execution outcomes.
 ---
-### Related model / method · 68
+### Related model / method · 71
 
+<a id="paper-2612-06747"></a>
+#### [DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation](https://arxiv.org/abs/2612.06747v1) · [PDF](https://arxiv.org/pdf/2612.06747v1)
+- **📅 Published**: 2026-12-04 (v1)
+- **👥 Authors**: Haoyue Zhang; Xuanzhi Feng; Hanyong Wang et al. (10 authors)
+- **🏢 Affiliations**: The Hong Kong University of Science and Technology; The Hong Kong Polytechnic University
+- **🎯 Problem**: How can long-horizon robots retrieve past evidence at the right granularity without repeatedly invoking a costly VLM planner?
+- **💡 Contribution**: Proposes DrillMem, a decision-model-based progressive retrieval framework that decouples memory inspection from high-level planning for long-horizon robotic manipulation. Interaction history is kept in an event-aligned hierarchy (L1 event summaries, L2 object/action records with keyframes, L3 full videos); guided by unresolved information needs in working memory, a lightweight Memory Driller - the open-source OmniJev-4B (v1.1) decision model, fine-tuned from Qwen3.5-4B - locates relevant events and drills into finer-grained evidence only when necessary, stopping when judged sufficient; the compact evidence packet then goes to the VLM planner in a single call to direct a frozen VLA policy. On RoboMemArena (five seeds) DrillMem achieves the highest task and cumulative success rates, +5.4-11.6 points over full-context and direct-search baselines while cutting total planning latency by 41.2%-59.6% and 21.7%-64.5%. Hosted Jev is not called; the driller is the open OmniJev-4B checkpoint (the OmniJev project itself remains GitHub/HF-only, no arXiv report).
+---
+<a id="paper-2612-05874"></a>
+#### [Cutivis: Multimodal Decision Making for Dermatological Disease Recognition and Diagnostic Support](https://arxiv.org/abs/2612.05874v1) · [PDF](https://arxiv.org/pdf/2612.05874v1)
+- **📅 Published**: 2026-12-03 (v1)
+- **👥 Authors**: Shuming Jiang; Hao Xie; Xiandong Li et al. (12 authors)
+- **🏢 Affiliations**: Baidu
+- **🎯 Problem**: Can a decision model triage user-submitted dermatological photographs with calibrated confidence?
+- **💡 Contribution**: Presents Cutivis, the first decision model specialized for dermatology, obtained by further post-training JEV-27B-VL - the AutoTrust open decision model built on the Qwen3.8-27B backbone (AutoTrust AI 2026; cited as a second-generation integrated System 1 + System 2 open model). Cutivis inherits JEV-27B-VL's verbalizer decision readout (LoRA continuation on attention/MLP projections plus a 24-dim slot bias trained with a decision loss) and computes a probability distribution over candidate answers in a single causal forward pass, each answer carrying a confidence. Evaluated on six question types built from Derm1M (three multiple-choice, three yes/no): highest overall accuracy in both formats and best calibration across all reported metrics (vs zero-shot JEV-27B, Intern-Decision-4B and other open decision models). Under an answer-or-defer rule, answering only the 50% most-confident multiple-choice questions yields 98.96% accuracy, with the remainder referred to clinical consultation - confidence-guided deferral as dermatological triage. Hosted Jev is not called; the base is the open JEV-27B-VL release.
+---
+<a id="paper-2612-05833"></a>
+#### [ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833v1) · [PDF](https://arxiv.org/pdf/2612.05833v1)
+- **📅 Published**: 2026-12-03 (v1)
+- **👥 Authors**: Wontaek Kim; Daesol Cho; Jeongeun Park et al. (7 authors)
+- **🏢 Affiliations**: Georgia Institute of Technology; Neuromeka Co., Ltd.
+- **🎯 Problem**: When should a humanoid robot keep silently adjusting its motion, and when must it stop and ask for a re-think?
+- **💡 Contribution**: Presents ADLIB, a humanoid loco-manipulation system with on-demand reasoning that splits decisions by speed: a language agent (LA) decides what by choosing a motion from a library; a fast decision model (DM) decides how and when. The DM is non-generative - its vision-language model, accessed via OpenAI's Decisions API, returns a probability for each of a few explicit options (edit, re-edit, halt): it edits the chosen motion to fit the scene, silently re-edits as the scene changes, and raises a rethink event only when no option remains confident. Onboard RGB-D perception only, no task-specific training; on 15 simulated tasks with moving targets, multi-step strategies and fast dynamics ADLIB succeeds in 80.7% of episodes versus at most 36.7% for two recent agentic policies, with silent re-editing accounting for most of the advantage; on a real humanoid it snatches a banana off a swinging string, crawls under a table to fetch a toy, and sets a bottle on a held-out plate. Hosted Jev is not called; the typed option-scoring interface runs on a commercial decision-model API.
+---
 <a id="paper-2612-03130"></a>
 #### [Jev Digital Twin: Accurate, Cheap Twins of Individuals for Millions, via Theory of Mind Learned from Choices](https://arxiv.org/abs/2612.03130v1) · [PDF](https://arxiv.org/pdf/2612.03130v1)
 - **📅 Published**: 2026-12-02 (v1)
@@ -4498,7 +4562,7 @@ Earlier work on calibration, rejection, cascades, and generalist classification.
 | --- | --- |
 | Download and cite | [JSON](data/papers.json) · [BibTeX](references.bib) |
 | Check inclusion evidence | [Evidence ledger](docs/EVIDENCE.md) · [Selection rules](docs/METHODOLOGY.md) |
-| Understand search coverage | [Search log](docs/SEARCH_LOG.md) · [X and CN-platform search (12-04)](docs/SOCIAL_SEARCH_2026-12-04.md) · [arXiv search (12-04)](docs/ARXIV_SEARCH_2026-12-04.md) |
+| Understand search coverage | [Search log](docs/SEARCH_LOG.md) · [X and CN-platform search (12-07)](docs/SOCIAL_SEARCH_2026-12-07.md) · [arXiv search (12-07)](docs/ARXIV_SEARCH_2026-12-07.md) |
 | Inspect screening | [Screening ledger](data/screening.json) · [Pending](docs/PENDING.md) |
 | Contribute | [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) |
 

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-04",
+  "updated_on": "2026-12-07",
   "window": {
     "start": "2025-10-16",
-    "end": "2026-12-02",
+    "end": "2026-12-04",
     "basis": "first submission; reviewed version and verification date recorded per paper"
   },
   "categories": {
@@ -49,6 +49,579 @@
     "2610.04345"
   ],
   "papers": [
+    {
+      "arxiv_id": "2612.06747",
+      "title": "DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation",
+      "authors": [
+        "Haoyue Zhang",
+        "Xuanzhi Feng",
+        "Hanyong Wang",
+        "Ruolan Jiao",
+        "Weiheng Gao",
+        "Yongjiang Liu",
+        "Xiaoyi Pang",
+        "Jingcai Guo",
+        "Jie Zhang",
+        "Song Guo"
+      ],
+      "affiliations": [
+        "The Hong Kong University of Science and Technology",
+        "The Hong Kong Polytechnic University"
+      ],
+      "first_submitted": "2026-12-04",
+      "updated": "2026-12-04",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.06747",
+      "reviewed_url": "https://arxiv.org/abs/2612.06747v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06747v1",
+      "arxiv_categories": [
+        "cs.RO"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "related",
+      "tags": [
+        "robotics",
+        "memory",
+        "embodied",
+        "retrieval",
+        "open-models"
+      ],
+      "summary": {
+        "en": "Proposes DrillMem, a decision-model-based progressive retrieval framework that decouples memory inspection from high-level planning for long-horizon robotic manipulation. Interaction history is kept in an event-aligned hierarchy (L1 event summaries, L2 object/action records with keyframes, L3 full videos); guided by unresolved information needs in working memory, a lightweight Memory Driller - the open-source OmniJev-4B (v1.1) decision model, fine-tuned from Qwen3.5-4B - locates relevant events and drills into finer-grained evidence only when necessary, stopping when judged sufficient; the compact evidence packet then goes to the VLM planner in a single call to direct a frozen VLA policy. On RoboMemArena (five seeds) DrillMem achieves the highest task and cumulative success rates, +5.4-11.6 points over full-context and direct-search baselines while cutting total planning latency by 41.2%-59.6% and 21.7%-64.5%. Hosted Jev is not called; the driller is the open OmniJev-4B checkpoint (the OmniJev project itself remains GitHub/HF-only, no arXiv report).",
+        "zh": "提出 DrillMem:为长时序机器人操作把记忆检查与高层规划解耦的决策模型渐进检索框架。交互历史按事件对齐分层保存(L1 事件摘要、L2 带关键帧的物体/动作记录、L3 完整视频);由工作记忆中未解决的信息需求引导,轻量 Memory Driller——开源 OmniJev-4B(v1.1)决策模型,基于 Qwen3.5-4B 微调——定位相关事件并仅在需要时下钻更细粒度证据,判断充分即停;紧凑证据包一次调用交给 VLM 规划器,驱动冻结的 VLA 策略。在 RoboMemArena(五种子)上任务与累计成功率最高,较全上下文与直接检索基线 +5.4–11.6 个百分点,总规划时延分别降低 41.2%–59.6% 与 21.7%–64.5%。全文不调用托管 Jev;driller 为开源 OmniJev-4B 检查点(OmniJev 项目本身仍仅有 GitHub/HF,无 arXiv 报告)。"
+      },
+      "problem": {
+        "en": "How can long-horizon robots retrieve past evidence at the right granularity without repeatedly invoking a costly VLM planner?",
+        "zh": "长时序机器人如何在不反复调用昂贵 VLM 规划器的前提下,按恰当粒度检索过去的证据?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "a framework for decision model-based progressive retrieval",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.06747v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "the open-source OmniJev-4B (v1.1) decision model",
+          "location": "paper full text (§Memory Driller, implementation)",
+          "source_url": "https://arxiv.org/html/2612.06747v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-07",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.06747v1",
+      "source_abstract_sha256": "377fc3a87be6ea84699902147c4a8ecca998c6425f896ff1ca56a822eb4dbf53"
+    },
+    {
+      "arxiv_id": "2612.06384",
+      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+      "authors": [
+        "Yiquan Liu",
+        "Sheng Chang",
+        "Webo Gao",
+        "Zirui Hu",
+        "Zheng Zhang"
+      ],
+      "affiliations": [
+        "University of Science and Technology of China",
+        "The Hong Kong Polytechnic University",
+        "Nanyang Technological University"
+      ],
+      "first_submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.06384",
+      "reviewed_url": "https://arxiv.org/abs/2612.06384v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06384v1",
+      "arxiv_categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "calibration",
+      "relation_level": "direct",
+      "tags": [
+        "judging",
+        "calibration",
+        "cascades",
+        "error-control",
+        "selective-prediction"
+      ],
+      "summary": {
+        "en": "Proposes JASCO (Judging with Adaptive Selective Cascades Online), a closed-loop framework for error-controlled online LLM judging built on a JEV cascade: rubrics are sent to JEV as Choice questions (A/B criteria, returned probabilities aggregated over swapped orders; the API's separate native confidence field is deliberately not used as the calibration score), and the framework adds online confidence calibration, adaptive two-threshold cascading under a shared error budget, and selective gold-label human feedback - so error control works without pre-deployment calibration data, addressing the gap between selective judging (guarantees but needs calibration data) and fixed JEV cascading (native confidence but no explicit error control). Establishes a conditional asymptotic error bound for the cascade; on PPE, RM-Bench and RewardBench 2, JASCO keeps error rates below the 5% target at 83.5%-94.2% coverage, beating fixed-threshold cascading and matching offline-calibrated baselines. Extends the JEV-as-a-Judge escalation line (Li et al. 2026) with online guarantees.",
+        "zh": "提出 JASCO(在线自适应选择性级联裁判):在 JEV 级联上构建闭环错误控制——把评分细则作为 Choice 问题发给 JEV(A/B 判据、返回概率经交换顺序聚合;API 单独的原生置信度字段刻意不用作校准分),再叠加在线置信度校准、共享错误预算下的自适应双阈值级联与选择性金标人工反馈,从而无需预部署校准数据即可在线控错——弥补了选择性裁判(有保证但需校准数据)与固定 JEV 级联(有原生置信度但无显式错误控制)之间的空档。理论上给出级联的条件渐近误差界;在 PPE、RM-Bench 与 RewardBench 2 上错误率守住 5% 目标、覆盖 83.5%–94.2%,优于固定阈值级联并可匹敌离线校准基线。该工作把 JEV-as-a-Judge 升级线(Li 等 2026)推进到在线保证。"
+      },
+      "problem": {
+        "en": "How can LLM-judge error rates be controlled online, without pre-deployment calibration data?",
+        "zh": "在没有预部署校准数据的在线场景中,如何控制 LLM 裁判的错误率?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "JEV, a lightweight decision model that directly outputs verdict probabilities",
+          "location": "paper full text (§2 Related Work, judging background)",
+          "source_url": "https://arxiv.org/html/2612.06384v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "a closed-loop framework that integrates online confidence calibration",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.06384v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-07",
+      "code": [
+        {
+          "url": "https://github.com/Liuyiquan461/JASCO",
+          "source_url": "https://arxiv.org/abs/2612.06384v1",
+          "source_location": "paper full text (§1 footnote, \"Code is available at\")",
+          "verified_on": "2026-12-07",
+          "verification": "Author-linked repository; GitHub API confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2612.06384v1",
+      "source_abstract_sha256": "e3b01258efb50b52254eee8b3d1216a188e6e67c40957a275095b07a9e631850"
+    },
+    {
+      "arxiv_id": "2612.05874",
+      "title": "Cutivis: Multimodal Decision Making for Dermatological Disease Recognition and Diagnostic Support",
+      "authors": [
+        "Shuming Jiang",
+        "Hao Xie",
+        "Xiandong Li",
+        "Zheng Zhang",
+        "Yiyi Yao",
+        "Feng Tang",
+        "Siyu Chen",
+        "Yujin Wang",
+        "Luning Wang",
+        "Shiao Xie",
+        "Jin Bu",
+        "Bo Yuan"
+      ],
+      "affiliations": [
+        "Baidu"
+      ],
+      "first_submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05874",
+      "reviewed_url": "https://arxiv.org/abs/2612.05874v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05874v1",
+      "arxiv_categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "related",
+      "tags": [
+        "applications",
+        "medicine",
+        "dermatology",
+        "calibration",
+        "multimodal"
+      ],
+      "summary": {
+        "en": "Presents Cutivis, the first decision model specialized for dermatology, obtained by further post-training JEV-27B-VL - the AutoTrust open decision model built on the Qwen3.8-27B backbone (AutoTrust AI 2026; cited as a second-generation integrated System 1 + System 2 open model). Cutivis inherits JEV-27B-VL's verbalizer decision readout (LoRA continuation on attention/MLP projections plus a 24-dim slot bias trained with a decision loss) and computes a probability distribution over candidate answers in a single causal forward pass, each answer carrying a confidence. Evaluated on six question types built from Derm1M (three multiple-choice, three yes/no): highest overall accuracy in both formats and best calibration across all reported metrics (vs zero-shot JEV-27B, Intern-Decision-4B and other open decision models). Under an answer-or-defer rule, answering only the 50% most-confident multiple-choice questions yields 98.96% accuracy, with the remainder referred to clinical consultation - confidence-guided deferral as dermatological triage. Hosted Jev is not called; the base is the open JEV-27B-VL release.",
+        "zh": "提出首个皮肤科专用决策模型 Cutivis:在开源 JEV-27B-VL(AutoTrust 基于 Qwen3.8-27B 的开放决策模型,被引为第二代 System 1 + System 2 集成开源模型)上继续后训练——继承其 verbalizer 决策读出,LoRA 续训注意力/MLP 投影并训练 24 维槽位偏置(决策损失),单次因果前向即输出候选答案的概率分布,每题附带置信度。在 Derm1M 构建的六种题型(三选择题、三是非题)上:两种格式总准确率最高,且所有上报校准指标最佳(对比零样本 JEV-27B、Intern-Decision-4B 等开放决策模型)。在「作答或转介」规则下,只答置信度最高的 50% 选择题可达 98.96% 准确率,其余建议临床就诊——置信度引导的延迟作答即为皮肤科分诊。全文不调用托管 Jev;底座为开源 JEV-27B-VL。"
+      },
+      "problem": {
+        "en": "Can a decision model triage user-submitted dermatological photographs with calibrated confidence?",
+        "zh": "决策模型能否以校准的置信度对用户自拍的皮肤病灶照片做分诊?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "the first decision model specialized for dermatology",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.05874v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "further post-training JEV-27B-VL",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.05874v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-07",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.05874v1",
+      "source_abstract_sha256": "77da5294c15a3dc24e3117e7dc84f6fef6d357ea65cb28649c634b597bf244e4"
+    },
+    {
+      "arxiv_id": "2612.05872",
+      "title": "MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine",
+      "authors": [
+        "Yunhao Bai",
+        "Zhongwei Qiu",
+        "Guangyu Guo",
+        "Wenqi Zhong",
+        "Juntao Jiang",
+        "Qinji Yu",
+        "Tony C. W. Mok",
+        "Ling Zhang",
+        "Yan Wang"
+      ],
+      "affiliations": [
+        "DAMO Academy, Alibaba Group",
+        "Hupan Lab",
+        "Zhejiang University",
+        "East China Normal University"
+      ],
+      "first_submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05872",
+      "reviewed_url": "https://arxiv.org/abs/2612.05872v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05872v1",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "evaluation",
+      "relation_level": "direct",
+      "tags": [
+        "evaluation",
+        "benchmark",
+        "medicine",
+        "multimodal",
+        "calibration"
+      ],
+      "summary": {
+        "en": "Introduces MedDM-Bench, which links chest radiographs and clinical records within explicit time windows across 7,515 emergency and inpatient encounters (10,021 records) and 14 finding, risk and visit-attribute tasks, then audits three decision models - JEV-1.14, JEV-1.13 and Microsoft-Decision-1 - against six general and medical generative VLMs. Key insights: under official APIs JEV-1.14 averages 0.53 s per query (6-13x lower latency, 10x on direct queries), highest AUROC point estimates on 6/8 radiographic findings and lower raw Brier error on all four balanced risk cohorts, while the top generative VLM attains higher risk AUROC and lower Brier error after patient-grouped calibration; in text-mediated pipelines, downstream model choice dominates probability variance in clinical risk prediction; and behavior is fragile under missing visual content and report conflict - blank gray images trigger opposite certainty shifts between JEV-1.14 and GPT-6.1-sol, unmarked conflicting reports invert non-device finding AUROC below 0.50, and answer confidence halves JEV-1.14 mortality review error (21.8% vs 43.0%) where stated sufficiency fails.",
+        "zh": "发布 MedDM-Bench:以明确时间窗把胸片与临床记录关联,覆盖 7,515 次急诊/住院就诊(10,021 份记录)与 14 项发现/风险/就诊属性任务,并审计三个决策模型——JEV-1.14、JEV-1.13 与 Microsoft-Decision-1——对照六个通用与医学生成式 VLM。核心发现:官方 API 下 JEV-1.14 平均 0.53 秒/查询(时延低 6–13 倍,直接查询低 10 倍),在 8 项影像发现中的 6 项取得最高 AUROC 点估计,且在全部 4 个平衡风险队列上原始 Brier 误差更低;而经患者分组校准后,最强生成式 VLM 的风险 AUROC 与 Brier 反超;文本中介流水线中,下游模型选择主导临床风险预测的概率方差;缺失视觉内容与报告冲突下行为脆弱——空白灰图使 JEV-1.14 与 GPT-6.1-sol 的确定性偏移方向相反,未标注的冲突报告使非器械发现的 AUROC 跌破 0.50,而答案置信度能把 JEV-1.14 死亡率复核错误减半(21.8% 对 43.0%),声明的充分性则做不到。"
+      },
+      "problem": {
+        "en": "Do single-pass decision models sustain calibrated probabilities across linked clinical encounters, and how does visual evidence propagate to risk estimates?",
+        "zh": "单遍决策模型在关联临床就诊之间能否保持校准概率,视觉证据又如何传导至风险估计?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "three decision models—JEV-1.14, JEV-1.13",
+          "location": "paper full text (§Introduction/abstract restatement, audited models)",
+          "source_url": "https://arxiv.org/html/2612.05872v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "linking chest radiographs and clinical records within explicit time windows",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.05872v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-07",
+      "code": [
+        {
+          "url": "https://github.com/byhwhite/MedDM-Bench",
+          "source_url": "https://arxiv.org/abs/2612.05872v1",
+          "source_location": "arXiv comment (\"Code: https://github.com/byhwhite/MedDM-Bench\")",
+          "verified_on": "2026-12-07",
+          "verification": "Author-linked repository; GitHub API confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2612.05872v1",
+      "source_abstract_sha256": "44f2a0a7729145413df7e1985194c48fd0a04b1b604f2d2bc1b1c69031b5baaa"
+    },
+    {
+      "arxiv_id": "2612.05833",
+      "title": "ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors",
+      "authors": [
+        "Wontaek Kim",
+        "Daesol Cho",
+        "Jeongeun Park",
+        "Minjung Kim",
+        "Chan Lee",
+        "Jennifer G. Kim",
+        "Sehoon Ha"
+      ],
+      "affiliations": [
+        "Georgia Institute of Technology",
+        "Neuromeka Co., Ltd."
+      ],
+      "first_submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.05833",
+      "reviewed_url": "https://arxiv.org/abs/2612.05833v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05833v1",
+      "arxiv_categories": [
+        "cs.RO",
+        "eess.SY"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "related",
+      "tags": [
+        "robotics",
+        "embodied",
+        "adaptive-reasoning",
+        "humanoid",
+        "system-one"
+      ],
+      "summary": {
+        "en": "Presents ADLIB, a humanoid loco-manipulation system with on-demand reasoning that splits decisions by speed: a language agent (LA) decides what by choosing a motion from a library; a fast decision model (DM) decides how and when. The DM is non-generative - its vision-language model, accessed via OpenAI's Decisions API, returns a probability for each of a few explicit options (edit, re-edit, halt): it edits the chosen motion to fit the scene, silently re-edits as the scene changes, and raises a rethink event only when no option remains confident. Onboard RGB-D perception only, no task-specific training; on 15 simulated tasks with moving targets, multi-step strategies and fast dynamics ADLIB succeeds in 80.7% of episodes versus at most 36.7% for two recent agentic policies, with silent re-editing accounting for most of the advantage; on a real humanoid it snatches a banana off a swinging string, crawls under a table to fetch a toy, and sets a bottle on a held-out plate. Hosted Jev is not called; the typed option-scoring interface runs on a commercial decision-model API.",
+        "zh": "提出带按需推理的人形 loco-manipulation 系统 ADLIB,按速度拆分决策:语言智能体(LA)决定「做什么」(从动作库中选动作),快速决策模型(DM)决定「怎么做、何时想」。DM 为非生成式——其视觉语言模型经 OpenAI Decisions API 调用,对少数显式选项(编辑、再编辑、停止)各返回一个概率:它把选定动作编辑到贴合场景,随场景变化静默再编辑,仅当再无有把握的选项时才触发 rethink 事件请 LA 重新思考。仅用机载 RGB-D 感知、无需任务专项训练;在 15 个含移动目标、多步策略与快动态的仿真任务上成功率 80.7%,而两个近期待理体策略至多 36.7%,消融显示静默再编辑贡献了大部分优势;真机上完成摆动绳上抓香蕉、钻桌取玩具、把瓶子放到人手持的盘子上。全文不调用托管 Jev;类型化选项打分接口运行在商用决策模型 API 上。"
+      },
+      "problem": {
+        "en": "When should a humanoid robot keep silently adjusting its motion, and when must it stop and ask for a re-think?",
+        "zh": "人形机器人何时该静默地持续微调动作,何时必须停下请求重新思考?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "A fast decision model (DM), a non-generative vision-language model",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.05833v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "a humanoid loco-manipulation system with on-demand reasoning",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.05833v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-07",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.05833v1",
+      "source_abstract_sha256": "c2c4dbf126aed669cc173bc2123bc4012d0ff13a20c6e338e883b15594a454b1"
+    },
+    {
+      "arxiv_id": "2612.04935",
+      "title": "PingParty: Real-Time Coordination of Embodied Agent Teams",
+      "authors": [
+        "Yunwei Jiang",
+        "Fanrui Zhang",
+        "Kang He",
+        "Zizhen Li",
+        "Jianwen Sun",
+        "Yukang Feng",
+        "Yufei Zheng",
+        "Hongyi Xin",
+        "Kaipeng Zhang"
+      ],
+      "affiliations": [
+        "Shanghai Jiao Tong University",
+        "University of Science and Technology of China",
+        "Wuhan University",
+        "Nankai University",
+        "Shanda Group"
+      ],
+      "first_submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.04935",
+      "reviewed_url": "https://arxiv.org/abs/2612.04935v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04935v1",
+      "arxiv_categories": [
+        "cs.AI"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "agents",
+      "relation_level": "related",
+      "tags": [
+        "agents",
+        "evaluation",
+        "embodied",
+        "real-time",
+        "multi-agent"
+      ],
+      "summary": {
+        "en": "Introduces PingParty, a benchmark testing collaborative behavior when the world keeps running while multiple agents decide - actions land on expired world states because of decision latency. Two worlds: a 120 Hz 2-4 player puzzle Platformer and a 1 Hz role-specialized World of Warcraft (AzerothCore) with 10- and 25-player Raids; each agent runs in two modes on shared weights - LLM (generative chat) versus Jev-LLM, a Jev-style non-generative interface that scores candidate actions and fixed-vocabulary tokens over an HTTP scoring endpoint (SGLang) without text decoding. Across seven open-weight models, 12,555 Platformer episodes and 665 Raid encounters: rates hold under a fixed decision-action delay but drop sharply in real time as slow decisions miss physical windows; LLM modes win when the world waits, while the compact Jev stack stays within the 3 s staleness gate and overtakes live chat in loosely coupled real-time 10-player Raids, halving real-time loss; all modes collapse in tightly coupled real-time Platformer and 25-player Raids. Decision latency in a continuously running world is a major obstacle to real-time agent collaboration. Hosted Jev is not called; Jev names the interface paradigm on the authors' own models.",
+        "zh": "发布 PingParty 基准:世界在多个智能体决策时持续运转,动作因决策时延而落在过期的世界状态上。两个世界:120 Hz 的 2–4 人解谜 Platformer 与 1 Hz 的角色分工魔兽世界(AzerothCore)10/25 人团队副本;每个智能体在共享权重上以两种模式运行——LLM(生成式对话)对比 Jev-LLM,即 Jev 式非生成接口,经 HTTP 打分端点(SGLang)对候选动作与固定词表词元打分,不做文本解码。覆盖七个开权重模型、12,555 局 Platformer 与 665 次团队副本:固定「决策-动作」延迟下通关/击杀率尚可,实时模式下随慢决策错过物理窗口而骤降;世界等待时 LLM 模式更强,而紧凑 Jev 控制栈在 3 秒过期门限内于松耦合实时 10 人副本反超对话模式、实时损失减半;紧耦合的实时 Platformer 与 25 人副本中所有模式均崩溃。持续运转世界中的决策时延是实时智能体协作的主要障碍。全文不调用托管 Jev;Jev 指作者自有模型上的接口范式。"
+      },
+      "problem": {
+        "en": "How does decision latency break multi-agent collaboration when the world keeps running while agents think?",
+        "zh": "当世界在智能体思考时持续运转,决策时延如何破坏多智能体协作?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "Jev, a non-generative interface scoring candidate actions",
+          "location": "paper full text (§Introduction, speed levers)",
+          "source_url": "https://arxiv.org/html/2612.04935v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "Jev-LLM (candidate scoring, no reasoning) modes on shared weights",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.04935v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-07",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.04935v1",
+      "source_abstract_sha256": "164635c648f92365c0711905e5cf742f56d1cea8674c1d784ed1bd44dcde7b42"
+    },
+    {
+      "arxiv_id": "2612.04322",
+      "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
+      "authors": [
+        "Jekaterina Novikova",
+        "Lovedeep Gondara",
+        "Sagarika Suresh",
+        "Jack Ji",
+        "Jithin Pradeep"
+      ],
+      "affiliations": [
+        "The Vanguard Group, Inc."
+      ],
+      "first_submitted": "2026-12-02",
+      "updated": "2026-12-02",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.04322",
+      "reviewed_url": "https://arxiv.org/abs/2612.04322v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04322v1",
+      "arxiv_categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "evaluation",
+      "relation_level": "direct",
+      "tags": [
+        "judging",
+        "calibration",
+        "data-quality",
+        "finance",
+        "evaluation"
+      ],
+      "summary": {
+        "en": "Studies judge validity on 19,269 financial QA items whose reference answers can be verified by executing their calculations, plus constructed wrong answers. Five LLM judges score answer support and question determinacy - the main judge is hosted Jev (jev-1.14.0), a commercial typed decision model, with open-weight judges alongside. What the judge sees changes the construct measured: when the stated answer is visible, a determinacy question also discriminates correct from wrong answers (normalized wrong-answer discrimination reaches 94-99% of the support question's for the larger judges); hiding the answer eliminates pairwise discrimination while preserving determinacy-score variation. On unanimous model-reference disagreements, each of four judges - including the generating model judging itself - separates correct from disagreeing items better when scoring the verified reference answer (AUROC 0.64-0.75; 0.80-0.86 on FinQA) than the model's answer (0.49-0.62), and Jev's scores are highly stable (single-item intraclass correlation high). Repeatability alone does not establish measurement validity: the judge's information set is part of the protocol.",
+        "zh": "在 19,269 道可通过执行计算验证参考答案的金融问答(含构造的错误答案)上研究裁判效度:五个 LLM 裁判为「答案支持度」与「问题确定性」打分,主裁判为托管 Jev(jev-1.14.0,商用类型化决策模型),另有开权重裁判对照。核心发现是「裁判看到什么会改变它测量的构念」:当陈述答案可见时,本应只测量上下文是否唯一确定答案的确定性问题也能区分对错(较大裁判的归一化错答区分度达到支持度问题的 94–99%);隐藏答案则按构造消除成对区分,同时保留确定性分数的变异。在模型与参考答案一致分歧的题目上,四个裁判(含生成模型自评)在为已验证参考答案打分时区分对错更好(AUROC 0.64–0.75;FinQA 上 0.80–0.86)而非为模型答案打分(0.49–0.62),且 Jev 的分数高度稳定(单项组内相关高)。可重复性本身不能确立测量效度:裁判的信息集是测量协议的一部分。"
+      },
+      "problem": {
+        "en": "What do LLM-judge signals actually measure when used as cheap substitutes for answer keys?",
+        "zh": "把 LLM 裁判信号当作答案键的廉价替代时,它们究竟在测量什么?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "The main judge is Jev (jev-1.14.0), a commercial typed decision model",
+          "location": "paper full text (§Judges, judge configuration)",
+          "source_url": "https://arxiv.org/html/2612.04322v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "what a judge sees can change the construct it measures",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.04322v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-07",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.04322v1",
+      "source_abstract_sha256": "55575a469f3e36b02bdeff7233a615874211142b1dcc90ac65a852e5f8275d51"
+    },
     {
       "arxiv_id": "2612.04177",
       "title": "JeVLM: System 1.5 Made Easy for VLMs",
@@ -555,6 +1128,85 @@
       "code": [],
       "metadata_source": "https://arxiv.org/abs/2612.02918v1",
       "source_abstract_sha256": "6b8f96cbe53db45fea4a887ba35b480a1a3678d8af0fbf7101158e7f7eead915"
+    },
+    {
+      "arxiv_id": "2612.04416",
+      "title": "Objev: A Unified Object-Centric Decision Model",
+      "authors": [
+        "Kaining Ying",
+        "Henghui Ding"
+      ],
+      "affiliations": [
+        "Fudan University"
+      ],
+      "first_submitted": "2026-12-01",
+      "updated": "2026-12-01",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.04416",
+      "reviewed_url": "https://arxiv.org/abs/2612.04416v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04416v1",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "architecture",
+      "relation_level": "related",
+      "tags": [
+        "architecture",
+        "vision",
+        "multimodal",
+        "open-models",
+        "benchmark"
+      ],
+      "summary": {
+        "en": "Proposes Objev, a unified object-centric decision model: given an image or video, a question, and candidate masks, boxes or tracks from an external generator, it outputs a probability for every candidate in one forward pass, selecting one, several or no instances. Each candidate enters the vision-language model as a hybrid instance - a token pooled from the model's own visual features followed by its box as text - and a Yes/No readout scores all candidates without generating an answer; one checkpoint per scale (0.8B, 4B, 9B, starting from Qwen3.5) is trained on all tasks. Also introduces Objev-Bench, question groups whose answers must stay fixed when options are reordered or added and change when the question, referenced instance or target changes. Objev-4B reaches 64.6% exact-set accuracy on Objev-Bench test against at most 18.2% for released decision models (zero-shot Imajev-4B, d1-3B, Visual Jev-4B) and 77.8 gIoU on gRefCOCO val versus 68.9 for RAS-13B on the same candidates - with the gRefCOCO lead attributed mostly to backbone and data. Hosted Jev is not called; released open Jev-family checkpoints serve as zero-shot baselines.",
+        "zh": "提出统一物体中心决策模型 Objev:给定图像/视频、一个问题与外部生成器给出的候选掩码/框/轨道,单次前向即输出每个候选的概率,以选择一个、多个或不选。每个候选以「混合实例」进入视觉语言模型——由模型自身视觉特征池化出的词元后接文本形式的框——再由 Yes/No 读出在不生成答案的前提下为全部候选打分;每个规模(0.8B、4B、9B,从 Qwen3.5 出发)只训一个检查点,覆盖全部任务。同时发布 Objev-Bench:问题组要求选项重排/增删时答案保持不变,而问题、被指实例或目标改变时答案随之改变。Objev-4B 在 Objev-Bench 测试集达 64.6% 精确集合准确率,而已发布决策模型(零样本 Imajev-4B、d1-3B、Visual Jev-4B)至多 18.2%;gRefCOCO 验证集 77.8 gIoU,同候选下 RAS-13B 为 68.9(该领先主要归因于底座与数据)。全文不调用托管 Jev;开源 Jev 家族检查点作为零样本基线。"
+      },
+      "problem": {
+        "en": "Can one candidate-selection model make object-level decisions across referring, reasoning segmentation, tracking and association?",
+        "zh": "单一候选选择模型能否统一完成指代、推理分割、跟踪与关联等物体级视觉决策?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "outputs a probability for every candidate in one forward pass",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.04416v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "One checkpoint per scale (0.8B, 4B, and 9B) is trained on all tasks",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.04416v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-07",
+      "code": [
+        {
+          "url": "https://github.com/FudanCVL/Objev",
+          "source_url": "https://arxiv.org/abs/2612.04416v1",
+          "source_location": "paper title-page GitHub link (LaTeX \\metadata[GitHub], also project page fudancvl.github.io/robotics/objev)",
+          "verified_on": "2026-12-07",
+          "verification": "Author-linked repository; GitHub API confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2612.04416v1",
+      "source_abstract_sha256": "af22c20da34ce7e01f558abb4915fd5961225759a53b10cf16612238360036f0"
     },
     {
       "arxiv_id": "2612.02014",

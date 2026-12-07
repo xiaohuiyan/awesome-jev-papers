@@ -3,6 +3,104 @@
 
 Short excerpts support relevance decisions, not paper quality or reproducibility. Scores measure topic fit and substantive contribution only. Abstract-level review is the default; targeted full-text checks are marked. 引文用于核实相关性，不是论文质量或模型性能评分。
 
+<a id="evidence-2612-06747"></a>
+## 2612.06747 — DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-07
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “a framework for decision model-based progressive retrieval” — [Abstract](https://arxiv.org/abs/2612.06747v1)
+- **contribution**: “the open-source OmniJev-4B (v1.1) decision model” — [paper full text (§Memory Driller, implementation)](https://arxiv.org/html/2612.06747v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.06747v1); first submitted 2026-12-04; updated 2026-12-04. Full authors: Haoyue Zhang; Xuanzhi Feng; Hanyong Wang; Ruolan Jiao; Weiheng Gao; Yongjiang Liu; Xiaoyi Pang; Jingcai Guo; Jie Zhang; Song Guo.
+
+<a id="evidence-2612-06384"></a>
+## 2612.06384 — From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-07
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “JEV, a lightweight decision model that directly outputs verdict probabilities” — [paper full text (§2 Related Work, judging background)](https://arxiv.org/html/2612.06384v1)
+- **contribution**: “a closed-loop framework that integrates online confidence calibration” — [Abstract](https://arxiv.org/abs/2612.06384v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.06384v1); first submitted 2026-12-03; updated 2026-12-03. Full authors: Yiquan Liu; Sheng Chang; Webo Gao; Zirui Hu; Zheng Zhang.
+
+<a id="evidence-2612-05874"></a>
+## 2612.05874 — Cutivis: Multimodal Decision Making for Dermatological Disease Recognition and Diagnostic Support
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-07
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “the first decision model specialized for dermatology” — [Abstract](https://arxiv.org/abs/2612.05874v1)
+- **contribution**: “further post-training JEV-27B-VL” — [Abstract](https://arxiv.org/abs/2612.05874v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.05874v1); first submitted 2026-12-03; updated 2026-12-03. Full authors: Shuming Jiang; Hao Xie; Xiandong Li; Zheng Zhang; Yiyi Yao; Feng Tang; Siyu Chen; Yujin Wang; Luning Wang; Shiao Xie; Jin Bu; Bo Yuan.
+
+<a id="evidence-2612-05872"></a>
+## 2612.05872 — MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-07
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “three decision models—JEV-1.14, JEV-1.13” — [paper full text (§Introduction/abstract restatement, audited models)](https://arxiv.org/html/2612.05872v1)
+- **contribution**: “linking chest radiographs and clinical records within explicit time windows” — [Abstract](https://arxiv.org/abs/2612.05872v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.05872v1); first submitted 2026-12-03; updated 2026-12-03. Full authors: Yunhao Bai; Zhongwei Qiu; Guangyu Guo; Wenqi Zhong; Juntao Jiang; Qinji Yu; Tony C. W. Mok; Ling Zhang; Yan Wang.
+
+<a id="evidence-2612-05833"></a>
+## 2612.05833 — ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-07
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “A fast decision model (DM), a non-generative vision-language model” — [Abstract](https://arxiv.org/abs/2612.05833v1)
+- **contribution**: “a humanoid loco-manipulation system with on-demand reasoning” — [Abstract](https://arxiv.org/abs/2612.05833v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.05833v1); first submitted 2026-12-03; updated 2026-12-03. Full authors: Wontaek Kim; Daesol Cho; Jeongeun Park; Minjung Kim; Chan Lee; Jennifer G. Kim; Sehoon Ha.
+
+<a id="evidence-2612-04935"></a>
+## 2612.04935 — PingParty: Real-Time Coordination of Embodied Agent Teams
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-07
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “Jev, a non-generative interface scoring candidate actions” — [paper full text (§Introduction, speed levers)](https://arxiv.org/html/2612.04935v1)
+- **contribution**: “Jev-LLM (candidate scoring, no reasoning) modes on shared weights” — [Abstract](https://arxiv.org/abs/2612.04935v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.04935v1); first submitted 2026-12-03; updated 2026-12-03. Full authors: Yunwei Jiang; Fanrui Zhang; Kang He; Zizhen Li; Jianwen Sun; Yukang Feng; Yufei Zheng; Hongyi Xin; Kaipeng Zhang.
+
+<a id="evidence-2612-04322"></a>
+## 2612.04322 — What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA
+
+**direct** · Relevance 1.00 · abstract + targeted full text · Verified 2026-12-07
+
+Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.
+
+在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。
+
+- **topic**: “The main judge is Jev (jev-1.14.0), a commercial typed decision model” — [paper full text (§Judges, judge configuration)](https://arxiv.org/html/2612.04322v1)
+- **contribution**: “what a judge sees can change the construct it measures” — [Abstract](https://arxiv.org/abs/2612.04322v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.04322v1); first submitted 2026-12-02; updated 2026-12-02. Full authors: Jekaterina Novikova; Lovedeep Gondara; Sagarika Suresh; Jack Ji; Jithin Pradeep.
+
 <a id="evidence-2612-04177"></a>
 ## 2612.04177 — JeVLM: System 1.5 Made Easy for VLMs
 
@@ -86,6 +184,20 @@ Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipelin
 - **contribution**: “UniBays achieves the lowest latency on all 21 SemBench queries” — [Abstract](https://arxiv.org/abs/2612.02918v1)
 
 Metadata: [reviewed v1](https://arxiv.org/abs/2612.02918v1); first submitted 2026-12-02; updated 2026-12-02. Full authors: Zhengle Wang; Hanxu Yan; Weizheng Wang; Kyoungmin Kim; Fuheng Zhao; Chunwei Liu.
+
+<a id="evidence-2612-04416"></a>
+## 2612.04416 — Objev: A Unified Object-Centric Decision Model
+
+**related** · Relevance 0.85 · abstract + targeted full text · Verified 2026-12-07
+
+A closely related decision model or method; no claim of reproducing proprietary Jev internals.
+
+紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。
+
+- **topic**: “outputs a probability for every candidate in one forward pass” — [Abstract](https://arxiv.org/abs/2612.04416v1)
+- **contribution**: “One checkpoint per scale (0.8B, 4B, and 9B) is trained on all tasks” — [Abstract](https://arxiv.org/abs/2612.04416v1)
+
+Metadata: [reviewed v1](https://arxiv.org/abs/2612.04416v1); first submitted 2026-12-01; updated 2026-12-01. Full authors: Kaining Ying; Henghui Ding.
 
 <a id="evidence-2612-02014"></a>
 ## 2612.02014 — Beyond Reweighting: Architectural Post-Training for Reasoning LLMs

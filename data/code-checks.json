@@ -2165,5 +2165,38 @@
     "canonical_url": "https://github.com/staryzj/jev_visual",
     "description": "Beyond Decodability: Visual-JEV for Auditing Frozen Multimodal Decisions.",
     "private": false
+  },
+  {
+    "arxiv_id": "2612.05872",
+    "url": "https://github.com/byhwhite/MedDM-Bench",
+    "source_url": "https://arxiv.org/abs/2612.05872v1",
+    "source_location": "arXiv comment (\"Code: https://github.com/byhwhite/MedDM-Bench\")",
+    "checked_on": "2026-12-07",
+    "status": "verified",
+    "canonical_url": "https://github.com/byhwhite/MedDM-Bench",
+    "description": "MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2612.04416",
+    "url": "https://github.com/FudanCVL/Objev",
+    "source_url": "https://arxiv.org/abs/2612.04416v1",
+    "source_location": "paper title-page GitHub link (LaTeX \\metadata[GitHub], also project page fudancvl.github.io/robotics/objev)",
+    "checked_on": "2026-12-07",
+    "status": "verified",
+    "canonical_url": "https://github.com/FudanCVL/Objev",
+    "description": "Objev: A Unified Object-Centric Decision Model.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2612.06384",
+    "url": "https://github.com/Liuyiquan461/JASCO",
+    "source_url": "https://arxiv.org/abs/2612.06384v1",
+    "source_location": "paper full text (§1 footnote, \"Code is available at\")",
+    "checked_on": "2026-12-07",
+    "status": "verified",
+    "canonical_url": "https://github.com/Liuyiquan461/JASCO",
+    "description": "JASCO: error-controlled online LLM judging with adaptive JEV cascades.",
+    "private": false
   }
 ]

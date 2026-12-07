@@ -2571,6 +2571,101 @@
       "round": 29,
       "query": "external awesome-list diff against eight active lists (Promethe-us, andyrewlee, AnotiaWang, Sarim-MBZUAI, Eurekaleo, yibie, wh000wh000, cobanov) — 280 unique IDs, 54 outside catalogue+ledger all pre-window, 1 in-window (2612.04027 Optio-Audio-Jev, same-batch as the API sweep); plus two newly surfaced GitHub trackers checked (Eliot5566/JEV-Paper-Radar: 0 IDs; limafang/agent-arxiv-daily: 5,151 IDs, general agent tracker, Jev-line check yields pre-window history and Milivojevic surname FP only); web arXiv cross-check caught 2611.30989 (WorldLeague, body-only hosted-Jev system benchmark, 11-23 straggler) and 2612.01514 (Mighty Models, body-only typesafe/jev-1.14 judge usage)",
       "count": 280
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 30,
+      "query": "all:\"language model\" AND submittedDate:[202612010000 TO 202612072359] (sanity probe at 2026-12-07T01:43 UTC via export.arxiv.org Atom API; index healthy, published dates present through 2026-12-03 - the Sunday 20:00 ET announcement window had just opened)",
+      "count": 592
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 30,
+      "query": "fresh window, four standing queries plus eight token variants AND submittedDate:[202612010000 TO 202612072359] (68 hits, 31 unique pool records; 11 outside catalogue+ledger, first submissions 12-01..12-03)",
+      "count": 68
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 30,
+      "query": "all:\"Jev\" AND submittedDate:[202609150000 TO 202612072359] (uncapped whole-window re-run, max_results=700; 295 at round-29 close -> 298 as the 12-01..12-03 batch lands)",
+      "count": 298
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 30,
+      "query": "all:\"System One\" AND submittedDate:[202609150000 TO 202612072359] (uncapped whole-window re-run; 140 -> 141)",
+      "count": 141
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 30,
+      "query": "all:\"typed decision\" AND submittedDate:[202609150000 TO 202612072359] (uncapped whole-window re-run)",
+      "count": 99
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 30,
+      "query": "all:\"decision model\" AND submittedDate:[202609150000 TO 202612072359] (uncapped whole-window re-run; 354 -> 361)",
+      "count": 361
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 30,
+      "query": "all:\"decision models\" AND submittedDate:[202609150000 TO 202612072359] (uncapped whole-window re-run; 355 -> 362)",
+      "count": 362
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 30,
+      "query": "all:\"System-One\" AND submittedDate:[202609150000 TO 202612072359] (uncapped whole-window re-run; 140 -> 141)",
+      "count": 141
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 30,
+      "query": "all:\"System 1\" AND submittedDate:[202609150000 TO 202612072359] (uncapped whole-window re-run; 86 -> 88)",
+      "count": 88
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 30,
+      "query": "all:MedJev AND submittedDate:[202609150000 TO 202612072359] (whole-window re-run)",
+      "count": 2
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 30,
+      "query": "all:JevBench AND submittedDate:[202609150000 TO 202612072359] (whole-window re-run)",
+      "count": 12
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 30,
+      "query": "all:\"decision encoder\" AND submittedDate:[202609150000 TO 202612072359] (whole-window re-run)",
+      "count": 9
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 30,
+      "query": "all:\"decision head\" + all:\"decision heads\" AND submittedDate:[202609150000 TO 202612072359] (whole-window re-run)",
+      "count": 17
+    },
+    {
+      "engine": "arxiv-listing-net",
+      "round": 30,
+      "query": "37-category /list/<cat>/recent pages (show=2000, five announced days 11-30..12-04, 7,077 records parsed, 0 empty titles), title/author grep — 47 hits: 36 catalogued, 1 ledger, 3 same-batch as API sweep (InSync/Objev/MedDM-Bench), 7 *-jevic/Jevardat surname FPs (recurring Spasojevic 2611.36039, Djidjev 2611.36630, Jevardat 2612.03624, Kaljevic 2612.04273, Jevdjic 2612.06012; new Josifljevic 2612.05239, Vasiljevic 2612.05381 - id_list-verified zero relevance, logged not ledgered)",
+      "count": 7077
+    },
+    {
+      "engine": "web-diff",
+      "round": 30,
+      "query": "external awesome-list diff against eight active lists (Promethe-us, andyrewlee, AnotiaWang, Sarim-MBZUAI, Eurekaleo, yibie, wh000wh000, cobanov) — 287 unique IDs, 56 outside catalogue+ledger, 3 in-window: 2612.04416 Objev (fused title, first surfaced by this diff; also fresh all:\"decision model\"), 2612.05872 MedDM-Bench (same batch as sweep), 2612.06122 Drift Monitor (zero ecosystem tokens in full text -> excluded, ledgered)",
+      "count": 3
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 30,
+      "query": "pre-push closing re-run in a fresh cache at 2026-12-07T02:17 UTC (12 queries fresh 12-01..12-07 + uncapped whole window): pool 625, whole-window counts moved in-session (Jev 298->299, decision model 361->363, decision models 362->364) - 4th consecutive round of ~2h index movement; 3 outside handled: 2612.06384 JASCO (direct, JEV Choice API cascade), 2612.06747 DrillMem (related, open OmniJev-4B Memory Driller; first 12-04 first-submission seen), 2612.06564 BRYCE (excluded, classical Bayesian decision models)"
     }
   ],
   "web_discovery_queries": [
@@ -3547,10 +3642,10 @@
       "purpose": "Early Jev corpus and four foundational methods"
     }
   ],
-  "unique_candidates": 759,
+  "unique_candidates": 775,
   "outcomes": {
-    "included": 549,
-    "excluded": 208,
+    "included": 557,
+    "excluded": 216,
     "pending": 2
   },
   "limitations": [
@@ -3561,7 +3656,7 @@
     "Broad discovery ends on 2026-10-16. Later targeted additions are logged separately and do not imply a fresh search or re-verification of the entire corpus.",
     "2026-10-27 round: Zhihu and Weibo returned no usable public search results (403 or ignored site filters); WeChat coverage relied on the Sogou public index."
   ],
-  "updated_on": "2026-12-04",
+  "updated_on": "2026-12-07",
   "targeted_additions": [
     {
       "reviewed_on": "2026-10-17",
@@ -3929,6 +4024,22 @@
       ],
       "added_papers": 6,
       "note": "Web arXiv cross-check caught two abstract-blind-spot direct papers for the third consecutive round: 2611.30989 (WorldLeague - Jev-1.14.0 evaluated as one of 13 acting systems, zero title/abstract tokens, first submitted 11-23 and missed by eight prior rounds covering its window; surfaced via the SO-Arena citation chain) and 2612.01514 (Mighty Models, Terrible Teammates - typesafe/jev-1.14 via OpenRouter Decisions API in follow-up experiments); JeVLM 2612.04177 (fused title token) was also seen on the web before the index served it. Four social platforms themselves: no un-catalogued papers. Eight-list diff's single in-window ID (2612.04027) was same-batch as the sweep; new trackers Eliot5566/JEV-Paper-Radar and limafang/agent-arxiv-daily yielded nothing. New watch lead: Vev (Xiaooolong/vev, GitHub-only Jev-like model family, base of Jev Digital Twin). Jev Daily 12-03 ecosystem-only."
+    },
+    {
+      "searched_on": "2026-12-07",
+      "record": "data/social-search-2026-12-07.json",
+      "report": "docs/SOCIAL_SEARCH_2026-12-07.md",
+      "platforms": [
+        "WeChat 公众号",
+        "Zhihu",
+        "Sina Weibo",
+        "X / Twitter (cross-check)",
+        "Web / arXiv cross-check",
+        "Jev Daily (aggregator)",
+        "GitHub awesome lists (eight-list diff)"
+      ],
+      "added_papers": 6,
+      "note": "Web cross-check caught the round's key abstract-blind-spot direct paper for the fourth consecutive round (2612.04322 - 'Five LLM judges' abstract hides that the main judge is hosted jev-1.14.0). The eight-list diff contributed the fused-title Objev 2612.04416 (also caught by fresh all:\"decision model\") and the zero-token Drift Monitor 2612.06122 (excluded after full-text grep showed no ecosystem tokens anywhere). Four social platforms: no un-catalogued papers. Two new watch leads: LingDT-Decision-1.0 (Ant Group) and Bailian stable decision-model (HiRoute integration). Jev Daily 12-04 ecosystem-only; 12-05..07 unpublished."
     }
   ],
   "targeted_rechecks": [
