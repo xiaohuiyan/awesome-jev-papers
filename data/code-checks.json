@@ -2198,5 +2198,16 @@
     "canonical_url": "https://github.com/Liuyiquan461/JASCO",
     "description": "JASCO: error-controlled online LLM judging with adaptive JEV cascades.",
     "private": false
+  },
+  {
+    "arxiv_id": "2612.08325",
+    "url": "https://github.com/IBM/prompt2adapter",
+    "source_url": "https://arxiv.org/abs/2612.08325v1",
+    "source_location": "arXiv comment (\"Code and screencast at https://github.com/IBM/prompt2adapter\")",
+    "checked_on": "2026-12-08",
+    "status": "verified",
+    "canonical_url": "https://github.com/IBM/prompt2adapter",
+    "description": "prompt2adapter: From a Task Description to a System 1.5 Adapter.",
+    "private": false
   }
 ]

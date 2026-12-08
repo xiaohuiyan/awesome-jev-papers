@@ -1,5 +1,5 @@
 {
-  "screened_on": "2026-12-07",
+  "screened_on": "2026-12-08",
   "candidates": [
     {
       "arxiv_id": "2610.22276",
@@ -6200,6 +6200,102 @@
       "status": "included",
       "reason": "",
       "screened_on": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.07138",
+      "title": "SHARP: A Self-Improving Hyperspectral Agent for Restoration and Planning",
+      "source_url": "https://arxiv.org/abs/2612.07138v1",
+      "status": "excluded",
+      "reason": "Matched all:\"decision model\" via \"we build a shared decision model that performs pre-execution planning and post-execution assessment\" in the abstract; self-improving hyperspectral restoration agent whose 'decision model' is a trained gain/risk predictor over restoration tools - zero Jev, System One or typed-decision tokens in title, abstract or full text (internal-module precedent 2611.16655).",
+      "screened_on": "2026-12-08"
+    },
+    {
+      "arxiv_id": "2612.07552",
+      "title": "When Can You Trust a Jev Probability? Typed Decision Models as Measurements",
+      "source_url": "https://arxiv.org/abs/2612.07552v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-08"
+    },
+    {
+      "arxiv_id": "2612.07479",
+      "title": "Jev-Medical: Evaluating a System-One Model on Medical Multiple-Choice Questions",
+      "source_url": "https://arxiv.org/abs/2612.07479v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-08"
+    },
+    {
+      "arxiv_id": "2612.07408",
+      "title": "Evaluating Jev for LLM Moderation and Cascaded Guardrails",
+      "source_url": "https://arxiv.org/abs/2612.07408v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-08"
+    },
+    {
+      "arxiv_id": "2612.06544",
+      "title": "AI agents in the wild spontaneously develop shared vocabularies",
+      "source_url": "https://arxiv.org/abs/2612.06544v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-08"
+    },
+    {
+      "arxiv_id": "2612.07612",
+      "title": "BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance",
+      "source_url": "https://arxiv.org/abs/2612.07612v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-08"
+    },
+    {
+      "arxiv_id": "2612.07124",
+      "title": "ReMind: Selective Memory Access for Streaming Video Understanding",
+      "source_url": "https://arxiv.org/abs/2612.07124v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-08"
+    },
+    {
+      "arxiv_id": "2612.07148",
+      "title": "FinJev: A System One Model for Multi-Task Financial Risk Scoring",
+      "source_url": "https://arxiv.org/abs/2612.07148v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-08"
+    },
+    {
+      "arxiv_id": "2612.07061",
+      "title": "Cost-Gated Semantic Query Plan Arbitration and Calibrated Dynamic Decision Models for Property-Graph Databases",
+      "source_url": "https://arxiv.org/abs/2612.07061v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-08"
+    },
+    {
+      "arxiv_id": "2612.08595",
+      "title": "Mixed-Initiative Hierarchical Robot Control with Procedural Memory",
+      "source_url": "https://arxiv.org/abs/2612.08595v1",
+      "status": "excluded",
+      "reason": "Matched all:\"System 1\" via genuine dual-system robotics naming (System 1 VLA jointly predicting actions and subgoal progress, System 2 VLM planner with procedural memory); hierarchical robot control with no Jev, System One model or typed-decision interface anywhere in abstract or inspected body (embodied fast/slow precedent 2612.04415; first 12-05 first-submission seen in the index).",
+      "screened_on": "2026-12-08"
+    },
+    {
+      "arxiv_id": "2612.08250",
+      "title": "Many Decisions, One Interface: Evaluating and Adapting Multimodal Decision Models for Industrial Classification",
+      "source_url": "https://arxiv.org/abs/2612.08250v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-08"
+    },
+    {
+      "arxiv_id": "2612.08325",
+      "title": "prompt2adapter: From a Task Description to a System 1.5 Adapter",
+      "source_url": "https://arxiv.org/abs/2612.08325v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-08"
     }
   ]
 }

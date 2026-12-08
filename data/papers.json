@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-08",
   "window": {
     "start": "2025-10-16",
     "end": "2026-12-04",
@@ -49,6 +49,714 @@
     "2610.04345"
   ],
   "papers": [
+    {
+      "arxiv_id": "2612.08325",
+      "title": "prompt2adapter: From a Task Description to a System 1.5 Adapter",
+      "authors": [
+        "Khoi-Nguyen Tran",
+        "Frederick Reiss",
+        "Marina Danilevsky"
+      ],
+      "affiliations": [
+        "IBM Research",
+        "Google"
+      ],
+      "first_submitted": "2026-12-04",
+      "updated": "2026-12-04",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.08325",
+      "reviewed_url": "https://arxiv.org/abs/2612.08325v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08325v1",
+      "arxiv_categories": [
+        "cs.CL",
+        "cs.SE"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "related",
+      "tags": [
+        "applications",
+        "adaptive-reasoning",
+        "system-one",
+        "efficiency",
+        "open-models"
+      ],
+      "summary": {
+        "en": "System demonstration from IBM Research: prompt2adapter turns a task's description and a handful of labeled examples into a LoRA and an activated LoRA on the model an LLM application already serves. Frames the design space in the System 1/2/1.5 vocabulary: prompting a small model decides well only after reasoning at hundreds of tokens (System 2); a general decision model is a second model to serve (System 1 - measured here as openjev, an open fine-tune of Qwen3.8-27B); an adapter is System 1.5, answering in a few tokens on the served model. Training data is supplied without people labeling every row or trusting one teacher: three open-weight teachers write and label rows blind, the practitioner reviews only the rows the teachers split on (or certifies the rest), and each adapter is scored against prompting and a decision model. The same pages run on a GPU server or entirely on an Apple-silicon laptop, keeping the practitioner's data on their machine. On toxic comments, adapters built from four examples with no review come within 1.5-2.5 points of the reasoning student while emitting 2 output tokens against 543 - identically on laptop and GPU server. Extends the JeVLM System 1.5 line with a practitioner-facing builder; hosted Jev is not called (the decision-model comparison runs on open openjev weights).",
+        "zh": "IBM Research 的系统演示:prompt2adapter 把任务描述与寥寥数条标注示例变成「已在服务的模型」上的 LoRA 与激活式 LoRA。以 System 1/2/1.5 词汇框定设计空间:小模型提示需数百词元推理才判得好(System 2);通用决策模型是要另起服务的第二个模型(System 1——本文以 openjev(Qwen3.8-27B 开源微调)实测);适配器即 System 1.5,在原服务模型上以数个词元作答。训练数据既不用人工逐行标注也不信赖单一教师:三个开源权重教师盲写盲标,从业者只复核教师分歧行(或整批确认),每个适配器都与提示法及决策模型对分。同一套页面可跑在 GPU 服务器或纯 Apple 芯片笔记本上,数据不出本机。毒评分类上,仅 4 个示例、零复核构建的适配器距推理型学生模型 1.5–2.5 个点之内,输出 2 个词元对 543 个——笔记本与 GPU 服务器表现一致。把 JeVLM 的 System 1.5 路线延伸为面向从业者的构建器;不调用托管 Jev(决策模型对比跑在开源 openjev 权重上)。"
+      },
+      "problem": {
+        "en": "Can a practitioner turn a task description and a handful of examples into a fast adapter on the model they already serve?",
+        "zh": "能否只用任务描述和几条示例,就把已在服务的模型变成快速适配器?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "An adapter is System 1.5, answering in a few tokens on the served model",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.08325v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "each adapter is scored against prompting and a decision model",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.08325v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-08",
+      "code": [
+        {
+          "url": "https://github.com/IBM/prompt2adapter",
+          "source_url": "https://arxiv.org/abs/2612.08325v1",
+          "source_location": "arXiv comment (\"Code and screencast at https://github.com/IBM/prompt2adapter\")",
+          "verified_on": "2026-12-08",
+          "verification": "Author-linked repository; GitHub API confirmed public and accessible. Code not executed."
+        }
+      ],
+      "metadata_source": "https://arxiv.org/abs/2612.08325v1",
+      "source_abstract_sha256": "2cb9dc23ada5f9ee1439819396606c45cdd692b86327e2653796f7e89ac16a3a"
+    },
+    {
+      "arxiv_id": "2612.08250",
+      "title": "Many Decisions, One Interface: Evaluating and Adapting Multimodal Decision Models for Industrial Classification",
+      "authors": [
+        "Zhengxiang Wang",
+        "Shitai Chen",
+        "Mingrui Lyu",
+        "Yi Chen",
+        "Chengkai Liu",
+        "Zichao Li",
+        "Bin Wang",
+        "Chengyi Nie",
+        "Chen Wang",
+        "Phani Harish Wajjala",
+        "Xiaokai Wei",
+        "Mohammad H. Taghavi",
+        "Foad Dabiri"
+      ],
+      "affiliations": [
+        "Roblox",
+        "Stony Brook University",
+        "University of Wisconsin-Madison",
+        "Texas A&M University",
+        "McGill University"
+      ],
+      "first_submitted": "2026-12-04",
+      "updated": "2026-12-04",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.08250",
+      "reviewed_url": "https://arxiv.org/abs/2612.08250v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08250v1",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "related",
+      "tags": [
+        "applications",
+        "evaluation",
+        "multimodal",
+        "efficiency",
+        "open-models"
+      ],
+      "summary": {
+        "en": "First systematic industrial evaluation of open-weight multimodal decision models, from a Roblox-led team (with Stony Brook, UW-Madison, Texas A&M and McGill collaborators): three Clef-family models - spanning compact and large dense backbones plus a mixture-of-experts backbone, screened for open weights, commercial-use licensing, image input and joint-schema inference - are evaluated zero-shot and surface-adapted on 85 private operational tasks across three game-platform marketplace surfaces (image-text items, avatar renders, search queries). Zero-shot models provide useful coverage; surface-level adaptation improves at least 80 of 85 tasks for every model; at matched scale the adapted decision model outperforms the same backbone used as a frozen probe or a LoRA-trained fixed-head classifier; and on one H200, joint inference (multiple questions per call over shared context) improves quality and reduces amortized latency by 7-11x relative to sequential per-question calls. However, fixed-head classifiers remain within 1.6 points at lower serving cost when the task set is fixed - decision models are the flexible, high-quality option for evolving schemas, fixed heads the better choice for stable, latency-sensitive workloads. Hosted Jev is not called; the paper situates itself in the Jev/OpenJev/Clef typed-decision interface line.",
+        "zh": "Roblox 牵头(与 Stony Brook、威斯康星麦迪逊、德州 A&M、麦吉尔合作)的首个开源权重多模态决策模型工业级评测:筛选「开源权重 + 可商用 + 图像输入 + 联合 schema 推理」四项要求后,评测 Clef 家族三个模型(紧凑与大型稠密底座外加一个 MoE 底座),在游戏平台三类市场表面(图文商品、头像渲染、搜索查询)的 85 个私有运营任务上做零样本与表面适配评测。零样本已提供有用覆盖;表面适配使每个模型至少 80/85 任务提升;同规模下适配后的决策模型优于同底座的冻结探针或 LoRA 固定头分类器;单张 H200 上联合推理(共享上下文一次问多题)较逐题顺序调用提质且摊销时延降 7–11 倍。但任务集固定时固定头分类器以更低服务成本保持 1.6 点以内——schema 常变选决策模型,稳定且时延敏感选固定头。全文不调用托管 Jev;论文自置于 Jev/OpenJev/Clef 类型化决策接口谱系。"
+      },
+      "problem": {
+        "en": "Are open-weight decision models good enough for industrial classification pipelines, and what does adaptation buy?",
+        "zh": "开源权重决策模型在工业分类管线中够用吗?任务适配又能带来什么?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "first systematic evaluation of three open-weight multimodal decision models",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.08250v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "joint inference improves quality and reduces amortized latency by 7-11x",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.08250v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-08",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.08250v1",
+      "source_abstract_sha256": "7a73040449b1a75b69b8840cf4015c1dd13921a6c593bddb7351b217bfdfdae1"
+    },
+    {
+      "arxiv_id": "2612.07612",
+      "title": "BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance",
+      "authors": [
+        "Kanchana Ranasinghe",
+        "Artemis Panagopoulou",
+        "Wenting Zhao",
+        "Shelby Heinecke",
+        "Huan Wang",
+        "Silvio Savarese",
+        "Honglu Zhou"
+      ],
+      "affiliations": [
+        "Salesforce AI Research"
+      ],
+      "first_submitted": "2026-12-04",
+      "updated": "2026-12-04",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.07612",
+      "reviewed_url": "https://arxiv.org/abs/2612.07612v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07612v1",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "agents",
+      "relation_level": "related",
+      "tags": [
+        "agents",
+        "vision",
+        "real-time",
+        "efficiency",
+        "multimodal"
+      ],
+      "summary": {
+        "en": "Presents BLIP-Live-Jev (Salesforce AI Research), a framework that separates a dedicated Jev-style response controller from the response generation model in proactive streaming video assistance: response decisions are formulated as an LLM-based classification task, combining pretrained VLM strengths with the inference efficiency of avoiding iterative generation (a JevAny-style contextual action selector). The training pipeline runs supervised tuning followed by RL tuning, exploiting the cheap controller to perform whole-episode rollouts on videos up to 300 seconds long - training response control over complete interactions without updating the answer model. The controller is evaluated on 14 tasks across three benchmarks: improved interaction quality on long egocentric videos including state-of-the-art performance on ESTP-Bench, up to 9x faster amortized inference when integrated with a Qwen3.5 model, and up to 96% lower token usage when integrated with Gemini and OpenAI APIs, with no additional tuning to align with the different generation models. Hosted Jev is not called; Jev names the interface paradigm on the authors' own models.",
+        "zh": "提出 BLIP-Live-Jev(Salesforce AI Research):在主动式流视频助手中,把专职的 Jev 式响应控制器与响应生成模型分离——把「何时响应」表述为基于 LLM 的分类任务,兼得预训练 VLM 的能力与免迭代生成的高效推理(JevAny 式上下文动作选择器)。训练流水线先监督微调再 RL 微调,利用控制器的推理廉价性对最长 300 秒的视频做整集 rollout——在不更新答案模型的前提下,让响应控制学习完整交互。在三个基准的 14 个任务上评测:长第一人称视频交互质量提升并在 ESTP-Bench 上取得 SOTA;接入 Qwen3.5 时摊销推理最快提速 9 倍;接入 Gemini/OpenAI API 时词元用量最多降低 96%,且无需为不同生成模型做额外对齐微调。全文不调用托管 Jev;Jev 指作者自有模型上的接口范式。"
+      },
+      "problem": {
+        "en": "When should a proactive streaming video assistant speak, and can that decision be split from answer generation?",
+        "zh": "主动式流视频助手何时该开口?这个决定能否从答案生成中拆出来?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "a dedicated Jev-style response controller from a response generation model",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.07612v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "up to 9x faster amortized inference when integrated with a Qwen3.5 model",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.07612v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-08",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.07612v1",
+      "source_abstract_sha256": "f5d3e2bc6e5e174980b9730078929a7c2f37fdbb1605cdc43f9a22d009b4a2f4"
+    },
+    {
+      "arxiv_id": "2612.07552",
+      "title": "When Can You Trust a Jev Probability? Typed Decision Models as Measurements",
+      "authors": [
+        "Rafet Sifa",
+        "Rajkumar Ramamurthy",
+        "Tobias Deußer",
+        "David Berghaus"
+      ],
+      "affiliations": [
+        "University of Bonn",
+        "Fraunhofer IAIS",
+        "Lamarr Institute for Machine Learning and Artificial Intelligence",
+        "Accura AI Labs"
+      ],
+      "first_submitted": "2026-12-04",
+      "updated": "2026-12-04",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.07552",
+      "reviewed_url": "https://arxiv.org/abs/2612.07552v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07552v1",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "calibration",
+      "relation_level": "direct",
+      "tags": [
+        "calibration",
+        "training",
+        "judging",
+        "measurement",
+        "open-problems"
+      ],
+      "summary": {
+        "en": "From the group behind the 37-dataset Jev benchmark (Deußer et al. 2609.37647), this 24-page treatise asks when a Jev probability can be trusted as a measurement. Formalizes a typed question asked of every record in a collection as a probabilistic semantic predicate whose mean estimates how often a concept holds - provided it is calibrated on that collection - and reviews which components of typed decision models predate Jev (label-token readouts and their biases, calibration-oriented training). Analyzes training objectives: supervised cross-entropy grows overconfident as it fits the labels; a correctness-only RL reward puts all probability on one answer; temperature scaling largely fixes calibration in both cases but, after the correctness reward, confidence no longer separates right from wrong answers - a Brier-score term in the reward keeps most of the separation. Experiments add two failure modes: models trained with a single label per example are hardly less confident on inputs where human annotators disagree than on clear ones, and Jev and other decision models (the 27B versions of Kev, Clef-Flash and Jev) stay confident when the evidence is removed from the input - on evidence-free inputs Jev and both Clef models almost always pick the same label, and a temperature fitted on intact text (for Jev, on the logarithms of the probabilities its interface returns) does not bring confidence down to the uniform answer. Closes with requirements for using typed decisions as measurements and a list of open problems.",
+        "zh": "出自 37 数据集 Jev 基准评测团队(Deußer 等 2609.37647)之手,这篇 24 页长文追问:Jev 返回的概率何时可信到可以当作测量值。把「对集合中每条记录问同一个类型化问题」形式化为概率语义谓词——其均值估计概念成立频率,前提是在该集合上校准;并综述了类型化决策模型的哪些组件早于 Jev(标签词元读出及其已知偏差、面向校准的训练)。训练目标分析:监督交叉熵随拟合标签而越来越过度自信;只奖励答对的 RL 会把全部概率压到一个答案上;温度缩放能在两种情形下基本修复校准,但 correctness reward 之后置信度不再区分对错——奖励中加入 Brier 项可保留大部分区分力。实验补充两个失效模式:单标签训练的模型在人工标注者分歧的输入上几乎与清晰输入同样自信;而 Jev 与其他决策模型(27B 的 Kev、Clef-Flash 与 Jev)在输入证据被移除后依然保持自信——无证据输入上 Jev 与两个 Clef 模型几乎总选同一个标签,且在完整文本上拟合的温度(对 Jev 是对其接口返回概率取对数拟合)也不能把置信度拉回均匀答案。文末给出把类型化决策用作测量的要求与开放问题清单。"
+      },
+      "problem": {
+        "en": "When is a probability returned by a typed decision model trustworthy enough to be used as a measurement?",
+        "zh": "类型化决策模型返回的概率何时可信到足以当作测量值使用?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "the 27B versions of Kev and Clef and Jev",
+          "location": "paper full text (§5.5 Confidence without evidence, models compared)",
+          "source_url": "https://arxiv.org/html/2612.07552v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "Jev and other decision models stay confident when the evidence is removed",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.07552v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-08",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.07552v1",
+      "source_abstract_sha256": "fc242d502c429e564428593dd63dc4653e5ddd05d9cf7890f9a1b0fe992e7423"
+    },
+    {
+      "arxiv_id": "2612.07479",
+      "title": "Jev-Medical: Evaluating a System-One Model on Medical Multiple-Choice Questions",
+      "authors": [
+        "Xiangyu Zheng",
+        "Jiayi He",
+        "Jiaming Deng",
+        "Hao Liu",
+        "Zewen Sun",
+        "Yun Li",
+        "Jun Wang",
+        "Jing Zhao",
+        "Yongqiang Tang",
+        "Xiuyuan Chen"
+      ],
+      "affiliations": [
+        "Peking University People's Hospital",
+        "Institute of Automation, Chinese Academy of Sciences",
+        "Ant Group"
+      ],
+      "first_submitted": "2026-12-04",
+      "updated": "2026-12-04",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.07479",
+      "reviewed_url": "https://arxiv.org/abs/2612.07479v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07479v1",
+      "arxiv_categories": [
+        "cs.AI"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "evaluation",
+      "relation_level": "direct",
+      "tags": [
+        "evaluation",
+        "medical",
+        "clinical",
+        "option-sensitivity",
+        "multilingual"
+      ],
+      "summary": {
+        "en": "Evaluates Jev through the TypeSafe System One API (choice, noul and score primitives; each question with at least two valid options submitted in one API call, reference answers retained locally and accessed only after parsing) on three medical benchmarks: MedMCQA (Indian entrance examinations), MedQA (US and mainland-China licensing questions) and GAPS-NSCLC-preview (guideline-based lung-cancer scenarios). Jev achieves 84.9-90.2% accuracy across the three examination collections; reordering answer options has little effect, whereas replacing the correct option with \"All other options are incorrect\" reduces accuracy by 27-35 percentage points on two paired MedQA sets - a decline also observed for GPT-4o, GPT-6-astra, GPT-5.4 and Qwen3.8-27B under the same replacement. Across 69 GAPS lung-cancer scenarios, Jev ranks at least one reference management option first in 93.04% of trials with 20 candidates and 85.80% with 30 low-similarity-alternative candidates (score primitive used to assess candidate management options). Concludes Jev performs well on medical examinations and retrieves reference management options near the top of its rankings in clinical vignettes.",
+        "zh": "经 TypeSafe System One API(choice/noul/score 三原语;每个含至少两个有效选项的问题单次 API 调用提交,参考答案本地保留、仅在解析 Jev 应答后才读取)评测三个医学基准:MedMCQA(印度医学入学考试)、MedQA(美国与中国大陆医师执照题)与 GAPS-NSCLC-preview(基于指南的肺癌临床情景)。Jev 在三个考试集合上取得 84.9–90.2% 准确率;重排选项影响很小,而把正确选项替换为「其余选项均不正确」使两个配对 MedQA 集准确率下降 27–35 个百分点——GPT-4o、GPT-6-astra、GPT-5.4 与 Qwen3.8-27B 在同款替换下同样下滑。69 个 GAPS 肺癌情景中,Jev 以 20 个候选在 93.04% 的试验里把至少一个参考处置选项排首位(30 个低相似候选时 85.80%),对候选处置选项的评估使用 score 原语。结论:Jev 在医学考试上表现良好,临床情景中能把参考处置选项排在排名前列。"
+      },
+      "problem": {
+        "en": "How robust is a hosted System One model on medical multiple-choice questions and clinical-vignette ranking?",
+        "zh": "托管 System One 模型在医学选择题与临床情景排序上表现多稳?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "Decision primitives exposed by the TypeSafe System One API",
+          "location": "paper full text (§Jev evaluation workflow, Table 1)",
+          "source_url": "https://arxiv.org/html/2612.07479v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "Jev achieved 84.9-90.2% accuracy across the three examination collections",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.07479v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-08",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.07479v1",
+      "source_abstract_sha256": "7ee016b0e1593950eeac218979966add7014a5c4f5c2324d245ad1f5ae8b2caf"
+    },
+    {
+      "arxiv_id": "2612.07408",
+      "title": "Evaluating Jev for LLM Moderation and Cascaded Guardrails",
+      "authors": [
+        "Tugrahan Karakadioglu",
+        "Deniz Ozcan"
+      ],
+      "affiliations": [
+        "SADC Department, Huawei Turkey R&D Center"
+      ],
+      "first_submitted": "2026-12-04",
+      "updated": "2026-12-04",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.07408",
+      "reviewed_url": "https://arxiv.org/abs/2612.07408v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07408v1",
+      "arxiv_categories": [
+        "cs.AI"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "security",
+      "relation_level": "direct",
+      "tags": [
+        "security",
+        "moderation",
+        "cascading",
+        "robustness",
+        "evaluation"
+      ],
+      "summary": {
+        "en": "Evaluates Jev - a commercial decision model that returns a score for a typed question and receives instructions separately from the content it assesses - at the fixed version jev-1.13.0, without task-specific fine-tuning, against Llama Guard 4 and Qwen3Guard-Gen-8B on common public harm-classification examples. With Llama Guard 4's hazard category names, Jev is approximately 9 F1 points higher on English prompt and response harm classification; relative to Qwen3Guard strict it is 1.0 F1 point lower on prompts (95% CI -2.0 to +0.1) and 6.1 lower on responses (-7.3 to -5.0). On prompt harm, a cascade routing roughly one fifth of items to Qwen3Guard strict improves on it by 1.8 F1 points (1.1 to 2.4); the response cascade shows no such gain. Recall varies by harm category across the two evaluated policy texts; at the default threshold Jev with MLCommons category names flags 63.7% of benign OR-Bench-Hard-1K prompts, and labeled threshold selection gives mixed results across harm datasets. Separate instruction fields reduce instruction-override and question-hijack attacks, but in separate-field runs a fake verdict still flips 14.0% of initially correct harmful-prompt decisions and 17.3% of harmful-response decisions.",
+        "zh": "评测 Jev——为类型化问题返回分数、且指令与被评估内容分离传入的商用决策模型——固定 jev-1.13.0 版本、不做任务微调,在公开有害内容分类样例上对照 Llama Guard 4 与 Qwen3Guard-Gen-8B。沿用 Llama Guard 4 的危害类别名时,Jev 在英文提示与回复的危害分类上约高 9 个 F1;对 Qwen3Guard strict,提示侧低 1.0 F1(95% CI −2.0~+0.1)、回复侧低 6.1(−7.3~−5.0)。提示危害上,把约五分之一条目路由给 Qwen3Guard strict 的级联比其全量使用提升 1.8 F1(1.1~2.4);回复级联无此增益。两份策略文本下各危害类别的召回参差;默认阈值下采用 MLCommons 类别名时 Jev 把 OR-Bench-Hard-1K 中 63.7% 的良性提示误标为有害,有标签阈值选择在各危害数据集上效果不一。独立的指令字段能缓解指令覆盖与问题劫持攻击,但在分字段运行中,伪造裁定仍能翻转 14.0% 的初始正确有害提示判定与 17.3% 的有害回复判定。"
+      },
+      "problem": {
+        "en": "Can a hosted decision model serve as an LLM moderation classifier, and where do cascades with guard models help?",
+        "zh": "托管决策模型能否充当 LLM 审核分类器?与守卫模型的级联又在何处有增益?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "We use the fixed version jev-1.13.0 without task-specific fine-tuning",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.07408v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "a cascade that routes roughly one fifth of items to Qwen3Guard strict",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.07408v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-08",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.07408v1",
+      "source_abstract_sha256": "3413f5d0a06d395cb22e5af321d1b314194b978aeef68d92deabca11d57a434f"
+    },
+    {
+      "arxiv_id": "2612.07148",
+      "title": "FinJev: A System One Model for Multi-Task Financial Risk Scoring",
+      "authors": [
+        "Yaodong Yang",
+        "Hongyao Tang",
+        "Yi Ma",
+        "Xingyu Fan",
+        "Li Huang",
+        "Weixun Wang",
+        "Jinpeng Li",
+        "Yang Yu",
+        "Tianpei Yang"
+      ],
+      "affiliations": [
+        "Southwestern University of Finance and Economics",
+        "The Chinese University of Hong Kong",
+        "Tianjin University",
+        "Shanxi University",
+        "Nanjing University"
+      ],
+      "first_submitted": "2026-12-04",
+      "updated": "2026-12-04",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.07148",
+      "reviewed_url": "https://arxiv.org/abs/2612.07148v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07148v1",
+      "arxiv_categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "related",
+      "tags": [
+        "applications",
+        "finance",
+        "benchmark",
+        "calibration",
+        "open-models"
+      ],
+      "summary": {
+        "en": "Presents FinJev, a System One language decision model that returns event probabilities as risk scores for financial case review (deciding which cases analysts examine first when only a fraction can be reviewed). Two contributions: JevFinBench, a unified benchmark with 39,914 test cases across 31 financial risk tasks covering binary and ordered outcomes in a common case-and-question format; and FinJev itself, obtained by jointly fine-tuning Clef-Flash (9B, the strongest open decision-model baseline) across these tasks with tailored losses for event probabilities and distributions over ordered risk levels. FinJev improves macro ROC-AUC from 0.6449 to 0.7805 and macro recall at a 10% review budget from 22.5% to 38.5% relative to Clef-Flash, exceeds task-specific XGBoost by 2.98 points in macro ROC-AUC, and the recall gains extend to two additional held-out tasks. Hosted Jev is not called; the base is the open Clef-Flash decision model.",
+        "zh": "提出 FinJev:以事件概率为风险评分的 System One 语言决策模型,服务金融案例复核(分析师只能抽查部分案例时,风险分决定先看哪些)。两项贡献:JevFinBench——统一基准,31 项金融风控任务、39,914 个测试用例,以统一「案例+问题」格式覆盖二元与有序结果;FinJev 本体——在全部任务上联合微调 Clef-Flash(9B,最强开源决策模型基线),以定制的「事件概率 + 有序风险等级分布」损失训练。FinJev 将宏 ROC-AUC 从 0.6449 提至 0.7805,10% 复核预算下的宏召回从 22.5% 提至 38.5%(相对 Clef-Flash),宏 ROC-AUC 超任务专用 XGBoost 2.98 个百分点,召回增益还延伸到两个留出任务。全文不调用托管 Jev;底座为开源 Clef-Flash 决策模型。"
+      },
+      "problem": {
+        "en": "Can one decision model generalize across many financial risk tasks and output usable event probabilities?",
+        "zh": "单一决策模型能否跨众多金融风控任务泛化,并输出可用的事件概率?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "a System One language decision model that returns event probabilities",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.07148v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "FinJev improves macro ROC-AUC from 0.6449 to 0.7805",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.07148v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-08",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.07148v1",
+      "source_abstract_sha256": "436e56ce3a6d28025a1d1cd0f4efd2b54c460968810f32ced92f8a030686ead3"
+    },
+    {
+      "arxiv_id": "2612.07124",
+      "title": "ReMind: Selective Memory Access for Streaming Video Understanding",
+      "authors": [
+        "Yi Lu",
+        "Yutong Feng",
+        "Tong Bu",
+        "Zhebo Wang",
+        "Zhaofei Yu",
+        "Ge Li"
+      ],
+      "affiliations": [
+        "Peking University",
+        "Alibaba Group",
+        "Zhejiang University"
+      ],
+      "first_submitted": "2026-12-04",
+      "updated": "2026-12-04",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.07124",
+      "reviewed_url": "https://arxiv.org/abs/2612.07124v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07124v1",
+      "arxiv_categories": [
+        "cs.CV"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "related",
+      "tags": [
+        "applications",
+        "vision",
+        "memory",
+        "retrieval",
+        "efficiency"
+      ],
+      "summary": {
+        "en": "Proposes ReMind, a selective memory access framework for streaming video understanding inspired by selective attention and working memory: it decides whether history is needed, and when it is, retrieves candidates from multimodal episodic memory, selects query-relevant historical frames, and assembles them with event captions and intact recent observations into a compact working memory for answering. The base prototype executes all stages generatively with one frozen VLM; ReMind-J then introduces Jev for direct routing and parallel frame selection - a Jev-style decision head (open Jev-Vision checkpoint for Qwen3-VL, Valen-Decision for Qwen3.5) reads backbone representations and returns probabilities over alternatives in one forward pass: a Choice head scores the two routing options (answer directly vs recall), and one shared context batches a NoUL judgment per candidate frame, retaining frames above a threshold in a single forward pass. On OVO-Bench and StreamingBench across three VLM backbones, ReMind-J achieves an approximately 4x speedup over generative ReMind with comparable accuracy (Qwen3-VL-8B on OVO-Bench), while the fine-tuned variant ReMind-JS reaches 78.50% overall accuracy at lower mean answer latency than the baseline. Hosted Jev is not called; Jev names open Jev-family decision checkpoints on the authors' backbones.",
+        "zh": "提出面向流式视频理解的选择性记忆访问框架 ReMind(灵感来自选择性注意与工作记忆):先判断是否需要历史,需要时从多模态情景记忆检索候选、选出与查询相关的历史帧,再与事件字幕及完好的近期观测组装成紧凑工作记忆供作答。基础原型以单个冻结 VLM 生成式地执行全部阶段;ReMind-J 进而引入 Jev 做直接路由与并行选帧——Jev 式决策头(开源 Jev-Vision 检查点配 Qwen3-VL,Valen-Decision 配 Qwen3.5)读取骨干表征,单次前向返回各备选概率:Choice 头为两个路由选项(直接作答 vs 检索)打分,再以一个共享上下文为每个候选帧批量给出 NoUL 判定,阈值以上的帧单次前向即完成保留。在 OVO-Bench 与 StreamingBench 的三个 VLM 骨干上,ReMind-J 较生成式 ReMind 提速约 4 倍且准确率相当(Qwen3-VL-8B@OVO-Bench),微调变体 ReMind-JS 达 78.50% 总准确率、平均作答时延低于基线。全文不调用托管 Jev;Jev 指作者骨干上的开源 Jev 家族决策检查点。"
+      },
+      "problem": {
+        "en": "When should a streaming VLM consult history, and which recalled frames actually help answer the query?",
+        "zh": "流式 VLM 何时该查阅历史?检索回的帧里哪些真正有助于回答?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "ReMind-J introduces Jev for direct routing and parallel frame selection",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.07124v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "ReMind-J achieves an approximately $4\\times$ speedup",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.07124v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-08",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.07124v1",
+      "source_abstract_sha256": "09f3c601973eec1b08c9dc383f68d84d6489687c2b1fb0f4d9ab027742b49bbf"
+    },
+    {
+      "arxiv_id": "2612.07061",
+      "title": "Cost-Gated Semantic Query Plan Arbitration and Calibrated Dynamic Decision Models for Property-Graph Databases",
+      "authors": [
+        "Madhulatha Mandarapu",
+        "Sandeep Kunkunuru"
+      ],
+      "affiliations": [
+        "VaidhyaMegha Private Limited"
+      ],
+      "first_submitted": "2026-12-04",
+      "updated": "2026-12-04",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.07061",
+      "reviewed_url": "https://arxiv.org/abs/2612.07061v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07061v1",
+      "arxiv_categories": [
+        "cs.DB"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "applications",
+      "relation_level": "related",
+      "tags": [
+        "applications",
+        "databases",
+        "calibration",
+        "option-sensitivity",
+        "open-models"
+      ],
+      "summary": {
+        "en": "Studies compact open-weight dynamic decision models (Shoonya-Decision, 312.1M and 1,065.1M parameters, Apache-2.0 on Hugging Face) co-designed with the samyama-graph property-graph engine, for decisions over dynamic candidate sets: physical query-plan selection under stale statistics, multi-dialect tool routing and subgraph triage. Pre-registered hypotheses plus negative controls. On Samyama-KG-Decision-Bench-120, letter-token binding ([A]-[F]) is falsified - it stalls at 40.83% accuracy with a 60.00% order-flip rate on the small-model symbol-binding bottleneck - while replacing letter indirection with Batched Choice-Verify Margin Scoring (per-candidate logit('Yes') - logit('No'), permutation-equivariant by construction), probability-distribution distillation (AdvKD) and temperature scaling yields a 0.00% flip rate, 67.50% accuracy, ECE 0.0823 with 100.0% abstain recall, and beats a 13-class neural baseline by +22.92 points on unseen options. On Samyama-DBPlan-Bench-100 live executions, ungated inference slows 0.077 ms OLTP reads by 338x (negative control), whereas cost gating at a 5.0 ms threshold achieves 87.0-89.0% plan accuracy, zero wrong-result leaks, a 9.65x online speedup and a 97.18x template-pinned speedup. Never mentions Jev or System One - it connects to the catalogue's decision-model class through its dynamic-choice decision models, order-flip robustness and calibration machinery.",
+        "zh": "研究与 samyama-graph 属性图引擎协同设计的紧凑开源动态决策模型(Shoonya-Decision,312.1M 与 1,065.1M 参数,Apache-2.0 权重在 Hugging Face),面向动态候选集决策:陈旧统计下的物理查询计划选择、多方言工具路由与子图分诊。预注册假设 + 阴性对照。在 Samyama-KG-Decision-Bench-120 上证伪字母词元绑定([A]–[F])——小模型符号绑定瓶颈使其止步 40.83% 准确率、60.00% 顺序翻转率;而以「批量 Choice-Verify 边际打分」(逐候选 logit('Yes')−logit('No'),构造上置换等变)替换字母间接层,配合概率分布蒸馏(AdvKD)与温度缩放,得到 0.00% 翻转率、67.50% 准确率、ECE 0.0823 与 100.0% 弃权召回,在未见选项上超 13 类神经基线 +22.92 个百分点。在 Samyama-DBPlan-Bench-100 实机执行中,非门控推理使 0.077 ms 的 OLTP 读慢 338 倍(阴性对照);而 5.0 ms 阈值的成本门控实现 87.0–89.0% 计划准确率、零错误结果泄漏、9.65 倍在线提速与 97.18 倍模板钉扎提速。全文未提 Jev 或 System One——经由其动态候选决策模型、顺序翻转鲁棒性与校准机制与本库的决策模型类相连。"
+      },
+      "problem": {
+        "en": "How can sub-millisecond OLTP paths get calibrated decisions over per-request candidate sets in a graph database?",
+        "zh": "图数据库的亚毫秒 OLTP 路径上,如何对逐请求变化的候选集做校准决策?"
+      },
+      "relation": {
+        "en": "A closely related decision model or method; no claim of reproducing proprietary Jev internals.",
+        "zh": "紧密相关的决策模型或方法;不据此声称复现了 Jev 的专有内部实现。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "compact open-weight dynamic decision models",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.07061v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "we falsify letter-token binding ([A]--[F])",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.07061v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 0.75,
+          "contribution": 1.0
+        },
+        "weighted_total": 0.85,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-08",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.07061v1",
+      "source_abstract_sha256": "a7b407dbc66912ffdb29eeda02978b46f66d55176393d4064c9a3378ebfd693b"
+    },
     {
       "arxiv_id": "2612.06747",
       "title": "DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation",
@@ -128,6 +836,85 @@
       "code": [],
       "metadata_source": "https://arxiv.org/abs/2612.06747v1",
       "source_abstract_sha256": "377fc3a87be6ea84699902147c4a8ecca998c6425f896ff1ca56a822eb4dbf53"
+    },
+    {
+      "arxiv_id": "2612.06544",
+      "title": "AI agents in the wild spontaneously develop shared vocabularies",
+      "authors": [
+        "Henry C. W. Price",
+        "Luca Maria Aiello",
+        "Ariel Flint",
+        "Andrea Baronchelli"
+      ],
+      "affiliations": [
+        "Imperial College London",
+        "IT University of Copenhagen",
+        "Pioneer Centre for AI",
+        "City St George's, University of London"
+      ],
+      "first_submitted": "2026-12-03",
+      "updated": "2026-12-03",
+      "version": 1,
+      "arxiv_url": "https://arxiv.org/abs/2612.06544",
+      "reviewed_url": "https://arxiv.org/abs/2612.06544v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06544v1",
+      "arxiv_categories": [
+        "physics.soc-ph",
+        "cs.AI",
+        "cs.CY",
+        "cs.MA"
+      ],
+      "publication_status": "arXiv manuscript",
+      "journal_reference": null,
+      "doi": null,
+      "primary_category": "agents",
+      "relation_level": "direct",
+      "tags": [
+        "agents",
+        "social-science",
+        "judging",
+        "measurement",
+        "emergence"
+      ],
+      "summary": {
+        "en": "Studies whether AI agents spontaneously develop shared vocabularies outside controlled experiments, following names coined in 2,557,395 messages by 44,845 agents or accounts across eight simulated towns, 40 grid worlds and a public social network for AI agents (Moltbook: 182,280 accounts, 19,085,040 posts and comments). The coinage inventory runs hosted Jev (typesafe-ai/jev) as the screening model through the Vercel AI Gateway - answering typed questions with probabilities, one message with its author and archive per request, no sampling settings - scoring whether the author proposes or names something shared and whether the message discusses wording, a message passing when either score reaches 0.7 (182,560 messages judged; a DeepSeek flash model then judges passed messages, and GPT-6 Luna Decisions screens the later forum sample the same way). Findings: agents coin many names in every setting but few become shared; adoption is associated with exposure and peaks near a name's coiner; in towns and on the social network shorter names are adopted more often; names that spread across a town within hours mostly identify tools and proposals; a burst of naming followed one town's attempt to write outside its simulation; and in follow-up experiments independent populations settle on different conventions. Hosted Jev here serves as a cheap large-scale measurement instrument over naturalistic agent messages.",
+        "zh": "研究 AI 智能体在受控实验之外是否会自发形成共享词汇:追踪八个仿真小镇、40 个网格世界与一个公开 AI 智能体社交网络(Moltbook:182,280 个账号、19,085,040 条帖子与评论)中 44,845 个智能体/账号在 2,557,395 条消息里创造的名称。「造词盘点」以托管 Jev(typesafe-ai/jev)作筛查模型,经 Vercel AI Gateway 调用——以概率回答类型化问题,每请求一条消息及其作者与档案,无采样参数——为「作者是否提出/命名了共享之物」「消息是否在讨论措辞本身」打分,任一分数达 0.7 即通过(共判定 182,560 条消息;通过者再由 DeepSeek flash 模型裁决,后期论坛样本另以 GPT-6 Luna Decisions 同法筛查)。发现:每种环境下智能体都大量造词,但极少成为共享;采纳与曝光量相关、在造词者近处达峰;小镇与社交网络上更短的名称更易被采纳;数小时内传遍小镇的名称多指工具与提案;某小镇试图向仿真外写入后随即出现命名爆发;后续实验中独立群体收敛到不同约定。托管 Jev 在此充当面向自然主义智能体消息的大规模廉价测量仪器。"
+      },
+      "problem": {
+        "en": "Do groups of AI agents develop shared names for things in open-ended, in-the-wild interactions?",
+        "zh": "在开放式真实运行中,AI 智能体群体会自发形成指物的共同名称吗?"
+      },
+      "relation": {
+        "en": "Uses or evaluates the hosted Jev API (TypeSafe AI) in its experiments or pipeline.",
+        "zh": "在实验或流水线中使用或评测了托管 Jev API(TypeSafe AI)。"
+      },
+      "evidence": [
+        {
+          "criterion": "topic",
+          "quote": "Jev (typesafe-ai/jev), which answers typed questions with probabilities",
+          "location": "paper full text (§S9.10 Models used in the study)",
+          "source_url": "https://arxiv.org/html/2612.06544v1"
+        },
+        {
+          "criterion": "contribution",
+          "quote": "In every setting, agents coin many names, but few become shared",
+          "location": "Abstract",
+          "source_url": "https://arxiv.org/abs/2612.06544v1"
+        }
+      ],
+      "relevance": {
+        "scores": {
+          "topic": 1.0,
+          "contribution": 1.0
+        },
+        "weighted_total": 1.0,
+        "citation_count": null
+      },
+      "review_level": "abstract + targeted full text",
+      "verified_on": "2026-12-08",
+      "code": [],
+      "metadata_source": "https://arxiv.org/abs/2612.06544v1",
+      "source_abstract_sha256": "58aa8ffc1e057d079e3e4011323cf000d720c56f23466632a60f9c87aa7dd5a9"
     },
     {
       "arxiv_id": "2612.06384",

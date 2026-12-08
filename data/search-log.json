@@ -2666,6 +2666,106 @@
       "engine": "arxiv-api",
       "round": 30,
       "query": "pre-push closing re-run in a fresh cache at 2026-12-07T02:17 UTC (12 queries fresh 12-01..12-07 + uncapped whole window): pool 625, whole-window counts moved in-session (Jev 298->299, decision model 361->363, decision models 362->364) - 4th consecutive round of ~2h index movement; 3 outside handled: 2612.06384 JASCO (direct, JEV Choice API cascade), 2612.06747 DrillMem (related, open OmniJev-4B Memory Driller; first 12-04 first-submission seen), 2612.06564 BRYCE (excluded, classical Bayesian decision models)"
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 31,
+      "query": "2026-12-08 sweep (01:45 UTC): fresh 12-01..12-08 (12 queries, index at 12-04) + uncapped whole window (pool 633, counts moved vs round-30 close: Jev 299->304, System One 141->143, System 1 88->88, decision model 363->368, decision models 364->369, typed decision 99->100); 8 outside handled: 2612.07552 Trust-a-Jev-Probability (direct), 2612.07479 Jev-Medical (direct), 2612.07408 Moderation-Guardrails (direct, jev-1.13.0), 2612.07612 BLIP-Live-Jev (related), 2612.07124 ReMind (related), 2612.07148 FinJev (related), 2612.07061 Shoonya-Decision (related, zero-token decision-model class), 2612.07138 SHARP (excluded)"
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 31,
+      "query": "all:\"language model\" AND submittedDate:[202612010000 TO 202612082359] (sanity probe at 2026-12-08T01:45 UTC via export.arxiv.org Atom API; index healthy, published dates present through 2026-12-04 - the whole Friday batch had landed)",
+      "count": 762
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 31,
+      "query": "fresh window, four standing queries plus eight token variants AND submittedDate:[202612010000 TO 202612082359] (93 hits, 42 unique pool records; 8 outside catalogue+ledger, all first submitted 12-04)",
+      "count": 93
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 31,
+      "query": "all:\"Jev\" AND submittedDate:[202609150000 TO 202612082359] (uncapped whole-window re-run, max_results=700; 299 at round-30 close -> 304 as the 12-04 batch lands)",
+      "count": 304
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 31,
+      "query": "all:\"System One\" AND submittedDate:[202609150000 TO 202612082359] (uncapped whole-window re-run; 141 -> 143)",
+      "count": 143
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 31,
+      "query": "all:\"typed decision\" AND submittedDate:[202609150000 TO 202612082359] (uncapped whole-window re-run; 99 -> 100)",
+      "count": 100
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 31,
+      "query": "all:\"decision model\" AND submittedDate:[202609150000 TO 202612082359] (uncapped whole-window re-run; 363 -> 368)",
+      "count": 368
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 31,
+      "query": "all:\"decision models\" AND submittedDate:[202609150000 TO 202612082359] (uncapped whole-window re-run; 364 -> 369)",
+      "count": 369
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 31,
+      "query": "all:\"System-One\" AND submittedDate:[202609150000 TO 202612082359] (uncapped whole-window re-run; 141 -> 143)",
+      "count": 143
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 31,
+      "query": "all:\"System 1\" AND submittedDate:[202609150000 TO 202612082359] (uncapped whole-window re-run; 88 -> 88)",
+      "count": 88
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 31,
+      "query": "all:MedJev AND submittedDate:[202609150000 TO 202612082359] (whole-window re-run)",
+      "count": 2
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 31,
+      "query": "all:JevBench AND submittedDate:[202609150000 TO 202612082359] (whole-window re-run)",
+      "count": 12
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 31,
+      "query": "all:\\\"decision encoder\\\" AND submittedDate:[202609150000 TO 202612082359] (whole-window re-run)",
+      "count": 9
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 31,
+      "query": "all:\"decision head\" + all:\"decision heads\" AND submittedDate:[202609150000 TO 202612082359] (whole-window re-run)",
+      "count": 17
+    },
+    {
+      "engine": "arxiv-listing-net",
+      "round": 31,
+      "query": "37-category /list/<cat>/recent pages (show=2000, five announced days 12-01..12-04 + 12-07, 6,308 records parsed, 0 empty titles), title/author grep — 43 hits: 29 catalogued, 2 ledger, 3 same-batch as API sweep (BLIP-Live-Jev/FinJev/Shoonya), 6 *-jevic/Jevardat/Matijevic surname FPs (recurring Jevardat 2612.03624, Kaljevic 2612.04273, Josifljevic 2612.05239, Vasiljevic 2612.05381, Jevdjic 2612.06012; new Matijevic 2612.07312 - id_list-verified open-vocabulary scene-graph work, zero relevance, logged not ledgered)",
+      "count": 6308
+    },
+    {
+      "engine": "web-diff",
+      "round": 31,
+      "query": "external awesome-list diff against eight active lists (Promethe-us, andyrewlee, AnotiaWang, Sarim-MBZUAI, Eurekaleo, yibie, wh000wh000, cobanov) — 287 unique IDs, 53 outside catalogue+ledger, 0 in-window (>=2609): first zero-in-window round since the diff became a standing channel",
+      "count": 0
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 31,
+      "query": "pre-push closing re-run in a fresh cache at 2026-12-08T02:10 UTC (12 queries fresh 12-01..12-08 + uncapped whole window): pool 633 -> 636, whole-window counts moved in-session (System 1 88->90, decision models 369->371) - 5th consecutive round of ~2h index movement; 3 outside handled: 2612.08250 Roblox industrial decision models (related, three Clef-family open-weight models on 85 private tasks), 2612.08325 IBM prompt2adapter (related, System 1.5 adapter vs openjev; +1 verified repo IBM/prompt2adapter), 2612.08595 MIRA (excluded, dual-system robotics; first 12-05 first-submission seen)"
     }
   ],
   "web_discovery_queries": [
@@ -3642,10 +3742,10 @@
       "purpose": "Early Jev corpus and four foundational methods"
     }
   ],
-  "unique_candidates": 775,
+  "unique_candidates": 787,
   "outcomes": {
-    "included": 557,
-    "excluded": 216,
+    "included": 567,
+    "excluded": 218,
     "pending": 2
   },
   "limitations": [
@@ -3656,7 +3756,7 @@
     "Broad discovery ends on 2026-10-16. Later targeted additions are logged separately and do not imply a fresh search or re-verification of the entire corpus.",
     "2026-10-27 round: Zhihu and Weibo returned no usable public search results (403 or ignored site filters); WeChat coverage relied on the Sogou public index."
   ],
-  "updated_on": "2026-12-07",
+  "updated_on": "2026-12-08",
   "targeted_additions": [
     {
       "reviewed_on": "2026-10-17",
@@ -4040,6 +4140,22 @@
       ],
       "added_papers": 6,
       "note": "Web cross-check caught the round's key abstract-blind-spot direct paper for the fourth consecutive round (2612.04322 - 'Five LLM judges' abstract hides that the main judge is hosted jev-1.14.0). The eight-list diff contributed the fused-title Objev 2612.04416 (also caught by fresh all:\"decision model\") and the zero-token Drift Monitor 2612.06122 (excluded after full-text grep showed no ecosystem tokens anywhere). Four social platforms: no un-catalogued papers. Two new watch leads: LingDT-Decision-1.0 (Ant Group) and Bailian stable decision-model (HiRoute integration). Jev Daily 12-04 ecosystem-only; 12-05..07 unpublished."
+    },
+    {
+      "searched_on": "2026-12-08",
+      "record": "data/social-search-2026-12-08.json",
+      "report": "docs/SOCIAL_SEARCH_2026-12-08.md",
+      "platforms": [
+        "WeChat 公众号",
+        "Zhihu",
+        "Sina Weibo",
+        "X / Twitter (cross-check)",
+        "Web / arXiv cross-check",
+        "Jev Daily (aggregator)",
+        "GitHub awesome lists (eight-list diff)"
+      ],
+      "added_papers": 8,
+      "note": "Web cross-check caught the round's key abstract-blind-spot direct paper for the fifth consecutive round (2612.06544 - a physics.soc-ph social-simulation paper whose abstract hides that hosted typesafe-ai/jev screens 182,560 agent messages via the Vercel AI Gateway), and surfaced 2612.07552 ahead of the sweep (same 12-04 batch). The eight-list diff contributed zero in-window records for the first time since it became a standing channel (287 unique IDs, 53 outside, 0 in-window). Four social platforms: no un-catalogued papers. Two new watch leads: Qwen-Audio-Jev (Qwen voice team, ModelScope release) and the unverified HKU YN decision-model story (content-farm coverage only). Jev Daily 12-05/12-07 unpublished."
     }
   ],
   "targeted_rechecks": [

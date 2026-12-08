@@ -12,9 +12,9 @@
 
 | 收录论文 | Jev 直接相关 | 同类模型与方法 | 基础背景 | 含已核实代码 |
 | ---: | ---: | ---: | ---: | ---: |
-| **557** | 308 | 245 | 4 | 199 |
+| **567** | 312 | 251 | 4 | 200 |
 
-更新于 **2026-12-07** · 主要收录窗口 **2025-10-16—2026-12-04**（首次提交日期）
+更新于 **2026-12-08** · 主要收录窗口 **2025-10-16—2026-12-04**（首次提交日期）
 
 [十篇入门](#recommended-reading) · [按问题选文](#category-index) · [基础背景](#foundations) · [数据与维护](#reuse-and-updates)
 
@@ -51,11 +51,11 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 | 你想了解什么？ | 主题 | 直接 / 相关 | 合计 |
 | --- | --- | ---: | ---: |
 | 怎样训练一个专门做选择的模型？ | [模型架构与训练方法](#architecture) | 28 / 70 | 98 |
-| 快决策在哪些任务上够用？ | [基准测试与比较评估](#evaluation) | 65 / 25 | 90 |
-| 模型说有把握，真的可靠吗？ | [概率校准、可靠性与选择性决策](#calibration) | 22 / 26 | 48 |
-| 何时搜索、调用工具或交给更强的模型？ | [搜索、记忆、工具与智能体决策](#agents) | 56 / 30 | 86 |
-| 换个问法或选项顺序，会不会改变判断？ | [安全、鲁棒性与决策偏置](#security) | 57 / 23 | 80 |
-| 放进真实工作流，质量与速度如何取舍？ | [领域应用与部署效率](#applications) | 80 / 71 | 151 |
+| 快决策在哪些任务上够用？ | [基准测试与比较评估](#evaluation) | 66 / 25 | 91 |
+| 模型说有把握，真的可靠吗？ | [概率校准、可靠性与选择性决策](#calibration) | 23 / 26 | 49 |
+| 何时搜索、调用工具或交给更强的模型？ | [搜索、记忆、工具与智能体决策](#agents) | 57 / 31 | 88 |
+| 换个问法或选项顺序，会不会改变判断？ | [安全、鲁棒性与决策偏置](#security) | 58 / 23 | 81 |
+| 放进真实工作流，质量与速度如何取舍？ | [领域应用与部署效率](#applications) | 80 / 76 | 156 |
 
 每篇只计入一个主分类；另有 4 篇基础背景。每类先列 Jev 直接相关，再列同类方法；组内按首次提交日期倒序排列。条目保留发表时间、作者、单位、解决问题与核心贡献；单位取自论文原文（HTML 全文或 PDF 首页），31 篇未署名单位的论文不展示该项。完整作者名单、标签与核实记录见[证据台账](docs/EVIDENCE.md)与 [BibTeX](references.bib)。
 
@@ -853,8 +853,16 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 
 [返回分类导航](#category-index)
 
-### Jev 直接相关 · 65
+### Jev 直接相关 · 66
 
+<a id="paper-2612-07479"></a>
+#### [Jev-Medical: Evaluating a System-One Model on Medical Multiple-Choice Questions](https://arxiv.org/abs/2612.07479v1) · [PDF](https://arxiv.org/pdf/2612.07479v1)
+- **📅 发表时间**：2026-12-04（v1）
+- **👥 作者**：Xiangyu Zheng；Jiayi He；Jiaming Deng 等（共 10 位）
+- **🏢 单位**：Peking University People's Hospital；Institute of Automation, Chinese Academy of Sciences；Ant Group
+- **🎯 解决问题**：托管 System One 模型在医学选择题与临床情景排序上表现多稳?
+- **💡 核心贡献**：经 TypeSafe System One API(choice/noul/score 三原语;每个含至少两个有效选项的问题单次 API 调用提交,参考答案本地保留、仅在解析 Jev 应答后才读取)评测三个医学基准:MedMCQA(印度医学入学考试)、MedQA(美国与中国大陆医师执照题)与 GAPS-NSCLC-preview(基于指南的肺癌临床情景)。Jev 在三个考试集合上取得 84.9–90.2% 准确率;重排选项影响很小,而把正确选项替换为「其余选项均不正确」使两个配对 MedQA 集准确率下降 27–35 个百分点——GPT-4o、GPT-6-astra、GPT-5.4 与 Qwen3.8-27B 在同款替换下同样下滑。69 个 GAPS 肺癌情景中,Jev 以 20 个候选在 93.04% 的试验里把至少一个参考处置选项排首位(30 个低相似候选时 85.80%),对候选处置选项的评估使用 score 原语。结论:Jev 在医学考试上表现良好,临床情景中能把参考处置选项排在排名前列。
+---
 <a id="paper-2612-05872"></a>
 #### [MedDM-Bench: Multimodal Evaluation of Decision Models in Medicine](https://arxiv.org/abs/2612.05872v1) · [PDF](https://arxiv.org/pdf/2612.05872v1) · [代码](https://github.com/byhwhite/MedDM-Bench)
 - **📅 发表时间**：2026-12-03（v1）
@@ -1578,8 +1586,16 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 
 [返回分类导航](#category-index)
 
-### Jev 直接相关 · 22
+### Jev 直接相关 · 23
 
+<a id="paper-2612-07552"></a>
+#### [When Can You Trust a Jev Probability? Typed Decision Models as Measurements](https://arxiv.org/abs/2612.07552v1) · [PDF](https://arxiv.org/pdf/2612.07552v1)
+- **📅 发表时间**：2026-12-04（v1）
+- **👥 作者**：Rafet Sifa；Rajkumar Ramamurthy；Tobias Deußer；David Berghaus
+- **🏢 单位**：University of Bonn；Fraunhofer IAIS；Lamarr Institute for Machine Learning and Artificial Intelligence；Accura AI Labs
+- **🎯 解决问题**：类型化决策模型返回的概率何时可信到足以当作测量值使用?
+- **💡 核心贡献**：出自 37 数据集 Jev 基准评测团队(Deußer 等 2609.37647)之手,这篇 24 页长文追问:Jev 返回的概率何时可信到可以当作测量值。把「对集合中每条记录问同一个类型化问题」形式化为概率语义谓词——其均值估计概念成立频率,前提是在该集合上校准;并综述了类型化决策模型的哪些组件早于 Jev(标签词元读出及其已知偏差、面向校准的训练)。训练目标分析:监督交叉熵随拟合标签而越来越过度自信;只奖励答对的 RL 会把全部概率压到一个答案上;温度缩放能在两种情形下基本修复校准,但 correctness reward 之后置信度不再区分对错——奖励中加入 Brier 项可保留大部分区分力。实验补充两个失效模式:单标签训练的模型在人工标注者分歧的输入上几乎与清晰输入同样自信;而 Jev 与其他决策模型(27B 的 Kev、Clef-Flash 与 Jev)在输入证据被移除后依然保持自信——无证据输入上 Jev 与两个 Clef 模型几乎总选同一个标签,且在完整文本上拟合的温度(对 Jev 是对其接口返回概率取对数拟合)也不能把置信度拉回均匀答案。文末给出把类型化决策用作测量的要求与开放问题清单。
+---
 <a id="paper-2612-06384"></a>
 #### [From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades](https://arxiv.org/abs/2612.06384v1) · [PDF](https://arxiv.org/pdf/2612.06384v1) · [代码](https://github.com/Liuyiquan461/JASCO)
 - **📅 发表时间**：2026-12-03（v1）
@@ -1968,8 +1984,16 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 
 [返回分类导航](#category-index)
 
-### Jev 直接相关 · 56
+### Jev 直接相关 · 57
 
+<a id="paper-2612-06544"></a>
+#### [AI agents in the wild spontaneously develop shared vocabularies](https://arxiv.org/abs/2612.06544v1) · [PDF](https://arxiv.org/pdf/2612.06544v1)
+- **📅 发表时间**：2026-12-03（v1）
+- **👥 作者**：Henry C. W. Price；Luca Maria Aiello；Ariel Flint；Andrea Baronchelli
+- **🏢 单位**：Imperial College London；IT University of Copenhagen；Pioneer Centre for AI；City St George's, University of London
+- **🎯 解决问题**：在开放式真实运行中,AI 智能体群体会自发形成指物的共同名称吗?
+- **💡 核心贡献**：研究 AI 智能体在受控实验之外是否会自发形成共享词汇:追踪八个仿真小镇、40 个网格世界与一个公开 AI 智能体社交网络(Moltbook:182,280 个账号、19,085,040 条帖子与评论)中 44,845 个智能体/账号在 2,557,395 条消息里创造的名称。「造词盘点」以托管 Jev(typesafe-ai/jev)作筛查模型,经 Vercel AI Gateway 调用——以概率回答类型化问题,每请求一条消息及其作者与档案,无采样参数——为「作者是否提出/命名了共享之物」「消息是否在讨论措辞本身」打分,任一分数达 0.7 即通过(共判定 182,560 条消息;通过者再由 DeepSeek flash 模型裁决,后期论坛样本另以 GPT-6 Luna Decisions 同法筛查)。发现:每种环境下智能体都大量造词,但极少成为共享;采纳与曝光量相关、在造词者近处达峰;小镇与社交网络上更短的名称更易被采纳;数小时内传遍小镇的名称多指工具与提案;某小镇试图向仿真外写入后随即出现命名爆发;后续实验中独立群体收敛到不同约定。托管 Jev 在此充当面向自然主义智能体消息的大规模廉价测量仪器。
+---
 <a id="paper-2612-02952"></a>
 #### [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952v1) · [PDF](https://arxiv.org/pdf/2612.02952v1)
 - **📅 发表时间**：2026-12-02（v1）
@@ -2417,8 +2441,16 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 - **🎯 解决问题**：智能体的记忆操作能否交给快速决策层协调，以提升效率？
 - **💡 核心贡献**：提出由 System One 控制的记忆架构，以协调高效的智能体记忆操作。
 ---
-### 同类模型与方法 · 30
+### 同类模型与方法 · 31
 
+<a id="paper-2612-07612"></a>
+#### [BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance](https://arxiv.org/abs/2612.07612v1) · [PDF](https://arxiv.org/pdf/2612.07612v1)
+- **📅 发表时间**：2026-12-04（v1）
+- **👥 作者**：Kanchana Ranasinghe；Artemis Panagopoulou；Wenting Zhao 等（共 7 位）
+- **🏢 单位**：Salesforce AI Research
+- **🎯 解决问题**：主动式流视频助手何时该开口?这个决定能否从答案生成中拆出来?
+- **💡 核心贡献**：提出 BLIP-Live-Jev(Salesforce AI Research):在主动式流视频助手中,把专职的 Jev 式响应控制器与响应生成模型分离——把「何时响应」表述为基于 LLM 的分类任务,兼得预训练 VLM 的能力与免迭代生成的高效推理(JevAny 式上下文动作选择器)。训练流水线先监督微调再 RL 微调,利用控制器的推理廉价性对最长 300 秒的视频做整集 rollout——在不更新答案模型的前提下,让响应控制学习完整交互。在三个基准的 14 个任务上评测:长第一人称视频交互质量提升并在 ESTP-Bench 上取得 SOTA;接入 Qwen3.5 时摊销推理最快提速 9 倍;接入 Gemini/OpenAI API 时词元用量最多降低 96%,且无需为不同生成模型做额外对齐微调。全文不调用托管 Jev;Jev 指作者自有模型上的接口范式。
+---
 <a id="paper-2612-04935"></a>
 #### [PingParty: Real-Time Coordination of Embodied Agent Teams](https://arxiv.org/abs/2612.04935v1) · [PDF](https://arxiv.org/pdf/2612.04935v1)
 - **📅 发表时间**：2026-12-03（v1）
@@ -2662,8 +2694,16 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 
 [返回分类导航](#category-index)
 
-### Jev 直接相关 · 57
+### Jev 直接相关 · 58
 
+<a id="paper-2612-07408"></a>
+#### [Evaluating Jev for LLM Moderation and Cascaded Guardrails](https://arxiv.org/abs/2612.07408v1) · [PDF](https://arxiv.org/pdf/2612.07408v1)
+- **📅 发表时间**：2026-12-04（v1）
+- **👥 作者**：Tugrahan Karakadioglu；Deniz Ozcan
+- **🏢 单位**：SADC Department, Huawei Turkey R&D Center
+- **🎯 解决问题**：托管决策模型能否充当 LLM 审核分类器?与守卫模型的级联又在何处有增益?
+- **💡 核心贡献**：评测 Jev——为类型化问题返回分数、且指令与被评估内容分离传入的商用决策模型——固定 jev-1.13.0 版本、不做任务微调,在公开有害内容分类样例上对照 Llama Guard 4 与 Qwen3Guard-Gen-8B。沿用 Llama Guard 4 的危害类别名时,Jev 在英文提示与回复的危害分类上约高 9 个 F1;对 Qwen3Guard strict,提示侧低 1.0 F1(95% CI −2.0~+0.1)、回复侧低 6.1(−7.3~−5.0)。提示危害上,把约五分之一条目路由给 Qwen3Guard strict 的级联比其全量使用提升 1.8 F1(1.1~2.4);回复级联无此增益。两份策略文本下各危害类别的召回参差;默认阈值下采用 MLCommons 类别名时 Jev 把 OR-Bench-Hard-1K 中 63.7% 的良性提示误标为有害,有标签阈值选择在各危害数据集上效果不一。独立的指令字段能缓解指令覆盖与问题劫持攻击,但在分字段运行中,伪造裁定仍能翻转 14.0% 的初始正确有害提示判定与 17.3% 的有害回复判定。
+---
 <a id="paper-2612-00802"></a>
 #### [World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents](https://arxiv.org/abs/2612.00802v1) · [PDF](https://arxiv.org/pdf/2612.00802v1)
 - **📅 发表时间**：2026-12-01（v1）
@@ -3949,8 +3989,48 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 - **🎯 解决问题**：边缘服务编排能否用低延迟决策模型替代 LLM？
 - **💡 核心贡献**：将 Jev 接入边缘服务编排，测量经核验请求、准入行为和执行结果。
 ---
-### 同类模型与方法 · 71
+### 同类模型与方法 · 76
 
+<a id="paper-2612-08325"></a>
+#### [prompt2adapter: From a Task Description to a System 1.5 Adapter](https://arxiv.org/abs/2612.08325v1) · [PDF](https://arxiv.org/pdf/2612.08325v1) · [代码](https://github.com/IBM/prompt2adapter)
+- **📅 发表时间**：2026-12-04（v1）
+- **👥 作者**：Khoi-Nguyen Tran；Frederick Reiss；Marina Danilevsky
+- **🏢 单位**：IBM Research；Google
+- **🎯 解决问题**：能否只用任务描述和几条示例,就把已在服务的模型变成快速适配器?
+- **💡 核心贡献**：IBM Research 的系统演示:prompt2adapter 把任务描述与寥寥数条标注示例变成「已在服务的模型」上的 LoRA 与激活式 LoRA。以 System 1/2/1.5 词汇框定设计空间:小模型提示需数百词元推理才判得好(System 2);通用决策模型是要另起服务的第二个模型(System 1——本文以 openjev(Qwen3.8-27B 开源微调)实测);适配器即 System 1.5,在原服务模型上以数个词元作答。训练数据既不用人工逐行标注也不信赖单一教师:三个开源权重教师盲写盲标,从业者只复核教师分歧行(或整批确认),每个适配器都与提示法及决策模型对分。同一套页面可跑在 GPU 服务器或纯 Apple 芯片笔记本上,数据不出本机。毒评分类上,仅 4 个示例、零复核构建的适配器距推理型学生模型 1.5–2.5 个点之内,输出 2 个词元对 543 个——笔记本与 GPU 服务器表现一致。把 JeVLM 的 System 1.5 路线延伸为面向从业者的构建器;不调用托管 Jev(决策模型对比跑在开源 openjev 权重上)。
+---
+<a id="paper-2612-08250"></a>
+#### [Many Decisions, One Interface: Evaluating and Adapting Multimodal Decision Models for Industrial Classification](https://arxiv.org/abs/2612.08250v1) · [PDF](https://arxiv.org/pdf/2612.08250v1)
+- **📅 发表时间**：2026-12-04（v1）
+- **👥 作者**：Zhengxiang Wang；Shitai Chen；Mingrui Lyu 等（共 13 位）
+- **🏢 单位**：Roblox；Stony Brook University；University of Wisconsin-Madison；Texas A&M University；McGill University
+- **🎯 解决问题**：开源权重决策模型在工业分类管线中够用吗?任务适配又能带来什么?
+- **💡 核心贡献**：Roblox 牵头(与 Stony Brook、威斯康星麦迪逊、德州 A&M、麦吉尔合作)的首个开源权重多模态决策模型工业级评测:筛选「开源权重 + 可商用 + 图像输入 + 联合 schema 推理」四项要求后,评测 Clef 家族三个模型(紧凑与大型稠密底座外加一个 MoE 底座),在游戏平台三类市场表面(图文商品、头像渲染、搜索查询)的 85 个私有运营任务上做零样本与表面适配评测。零样本已提供有用覆盖;表面适配使每个模型至少 80/85 任务提升;同规模下适配后的决策模型优于同底座的冻结探针或 LoRA 固定头分类器;单张 H200 上联合推理(共享上下文一次问多题)较逐题顺序调用提质且摊销时延降 7–11 倍。但任务集固定时固定头分类器以更低服务成本保持 1.6 点以内——schema 常变选决策模型,稳定且时延敏感选固定头。全文不调用托管 Jev;论文自置于 Jev/OpenJev/Clef 类型化决策接口谱系。
+---
+<a id="paper-2612-07148"></a>
+#### [FinJev: A System One Model for Multi-Task Financial Risk Scoring](https://arxiv.org/abs/2612.07148v1) · [PDF](https://arxiv.org/pdf/2612.07148v1)
+- **📅 发表时间**：2026-12-04（v1）
+- **👥 作者**：Yaodong Yang；Hongyao Tang；Yi Ma 等（共 9 位）
+- **🏢 单位**：Southwestern University of Finance and Economics；The Chinese University of Hong Kong；Tianjin University；Shanxi University；Nanjing University
+- **🎯 解决问题**：单一决策模型能否跨众多金融风控任务泛化,并输出可用的事件概率?
+- **💡 核心贡献**：提出 FinJev:以事件概率为风险评分的 System One 语言决策模型,服务金融案例复核(分析师只能抽查部分案例时,风险分决定先看哪些)。两项贡献:JevFinBench——统一基准,31 项金融风控任务、39,914 个测试用例,以统一「案例+问题」格式覆盖二元与有序结果;FinJev 本体——在全部任务上联合微调 Clef-Flash(9B,最强开源决策模型基线),以定制的「事件概率 + 有序风险等级分布」损失训练。FinJev 将宏 ROC-AUC 从 0.6449 提至 0.7805,10% 复核预算下的宏召回从 22.5% 提至 38.5%(相对 Clef-Flash),宏 ROC-AUC 超任务专用 XGBoost 2.98 个百分点,召回增益还延伸到两个留出任务。全文不调用托管 Jev;底座为开源 Clef-Flash 决策模型。
+---
+<a id="paper-2612-07124"></a>
+#### [ReMind: Selective Memory Access for Streaming Video Understanding](https://arxiv.org/abs/2612.07124v1) · [PDF](https://arxiv.org/pdf/2612.07124v1)
+- **📅 发表时间**：2026-12-04（v1）
+- **👥 作者**：Yi Lu；Yutong Feng；Tong Bu 等（共 6 位）
+- **🏢 单位**：Peking University；Alibaba Group；Zhejiang University
+- **🎯 解决问题**：流式 VLM 何时该查阅历史?检索回的帧里哪些真正有助于回答?
+- **💡 核心贡献**：提出面向流式视频理解的选择性记忆访问框架 ReMind(灵感来自选择性注意与工作记忆):先判断是否需要历史,需要时从多模态情景记忆检索候选、选出与查询相关的历史帧,再与事件字幕及完好的近期观测组装成紧凑工作记忆供作答。基础原型以单个冻结 VLM 生成式地执行全部阶段;ReMind-J 进而引入 Jev 做直接路由与并行选帧——Jev 式决策头(开源 Jev-Vision 检查点配 Qwen3-VL,Valen-Decision 配 Qwen3.5)读取骨干表征,单次前向返回各备选概率:Choice 头为两个路由选项(直接作答 vs 检索)打分,再以一个共享上下文为每个候选帧批量给出 NoUL 判定,阈值以上的帧单次前向即完成保留。在 OVO-Bench 与 StreamingBench 的三个 VLM 骨干上,ReMind-J 较生成式 ReMind 提速约 4 倍且准确率相当(Qwen3-VL-8B@OVO-Bench),微调变体 ReMind-JS 达 78.50% 总准确率、平均作答时延低于基线。全文不调用托管 Jev;Jev 指作者骨干上的开源 Jev 家族决策检查点。
+---
+<a id="paper-2612-07061"></a>
+#### [Cost-Gated Semantic Query Plan Arbitration and Calibrated Dynamic Decision Models for Property-Graph Databases](https://arxiv.org/abs/2612.07061v1) · [PDF](https://arxiv.org/pdf/2612.07061v1)
+- **📅 发表时间**：2026-12-04（v1）
+- **👥 作者**：Madhulatha Mandarapu；Sandeep Kunkunuru
+- **🏢 单位**：VaidhyaMegha Private Limited
+- **🎯 解决问题**：图数据库的亚毫秒 OLTP 路径上,如何对逐请求变化的候选集做校准决策?
+- **💡 核心贡献**：研究与 samyama-graph 属性图引擎协同设计的紧凑开源动态决策模型(Shoonya-Decision,312.1M 与 1,065.1M 参数,Apache-2.0 权重在 Hugging Face),面向动态候选集决策:陈旧统计下的物理查询计划选择、多方言工具路由与子图分诊。预注册假设 + 阴性对照。在 Samyama-KG-Decision-Bench-120 上证伪字母词元绑定([A]–[F])——小模型符号绑定瓶颈使其止步 40.83% 准确率、60.00% 顺序翻转率;而以「批量 Choice-Verify 边际打分」(逐候选 logit('Yes')−logit('No'),构造上置换等变)替换字母间接层,配合概率分布蒸馏(AdvKD)与温度缩放,得到 0.00% 翻转率、67.50% 准确率、ECE 0.0823 与 100.0% 弃权召回,在未见选项上超 13 类神经基线 +22.92 个百分点。在 Samyama-DBPlan-Bench-100 实机执行中,非门控推理使 0.077 ms 的 OLTP 读慢 338 倍(阴性对照);而 5.0 ms 阈值的成本门控实现 87.0–89.0% 计划准确率、零错误结果泄漏、9.65 倍在线提速与 97.18 倍模板钉扎提速。全文未提 Jev 或 System One——经由其动态候选决策模型、顺序翻转鲁棒性与校准机制与本库的决策模型类相连。
+---
 <a id="paper-2612-06747"></a>
 #### [DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation](https://arxiv.org/abs/2612.06747v1) · [PDF](https://arxiv.org/pdf/2612.06747v1)
 - **📅 发表时间**：2026-12-04（v1）
@@ -4562,7 +4642,7 @@ Jev 指 TypeSafe 的托管模型。同类模型采用相近接口，不代表复
 | --- | --- |
 | 下载与引用 | [结构化 JSON](data/papers.json) · [BibTeX](references.bib) |
 | 核实收录依据 | [证据台账](docs/EVIDENCE.md) · [收录规则](docs/METHODOLOGY.md) |
-| 了解检索覆盖 | [检索记录](docs/SEARCH_LOG.md) · [X 与中文平台检索（12-07）](docs/SOCIAL_SEARCH_2026-12-07.md) · [arXiv 检索（12-07）](docs/ARXIV_SEARCH_2026-12-07.md) |
+| 了解检索覆盖 | [检索记录](docs/SEARCH_LOG.md) · [X 与中文平台检索（12-08）](docs/SOCIAL_SEARCH_2026-12-08.md) · [arXiv 检索（12-08）](docs/ARXIV_SEARCH_2026-12-08.md) |
 | 查看筛选过程 | [筛选台账](data/screening.json) · [待核实](docs/PENDING.md) |
 | 参与维护 | [贡献指南](CONTRIBUTING.md) · [更新记录](CHANGELOG.md) |
 

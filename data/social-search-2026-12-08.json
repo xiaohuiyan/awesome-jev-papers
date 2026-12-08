@@ -1,0 +1,59 @@
+{
+  "searched_on": "2026-12-08",
+  "round": 31,
+  "window": {
+    "start": "2026-12-01",
+    "end": "2026-12-08"
+  },
+  "platforms": [
+    "WeChat 公众号",
+    "Zhihu",
+    "Sina Weibo",
+    "X / Twitter (cross-check)",
+    "Web / arXiv cross-check",
+    "Jev Daily (aggregator)",
+    "GitHub awesome lists (eight-list diff)"
+  ],
+  "paper_leads": [
+    {
+      "lead": "Web result: 'When Can You Trust a Jev Probability? Typed Decision Models as Measurements' (arXiv 2612.07552)",
+      "resolution": "surfaced via web search before the sweep confirmed it in the same 12-04 batch -> INCLUDED direct (calibration treatise from the 2609.37647 group; evaluates hosted Jev among 27B models)"
+    },
+    {
+      "lead": "Web result: 'AI agents in the wild spontaneously develop shared vocabularies' cites Jev (typesafe-ai/jev) via Vercel AI Gateway",
+      "resolution": "arXiv 2612.06544 - abstract blind spot (zero ecosystem tokens in title/abstract; physics.soc-ph social-simulation framing), full text confirms hosted Jev screens 182,560 messages (S9.10) -> INCLUDED direct (web cross-check catch, 5th consecutive round)"
+    },
+    {
+      "lead": "Web/opentrain results naming 2612.01182 / 2610.17205 / 2611.41084 (Jev-GR) / 2609.24965 / 2609.26550 / 2610.02076 / 2610.03935 / 2609.22753",
+      "resolution": "all already catalogued"
+    },
+    {
+      "lead": "Zhihu 'Light Society' retrospective (3.7万 token/s, 港大罗晔团队, YN decision models)",
+      "resolution": "resolves to arXiv 2506.12078 (first submitted 2025-06, pre-Jev, outside catalogue window start 2025-10-16) + content-farm YN-model stories with no arXiv report -> logged only; YN kept as watch lead (unverified)"
+    },
+    {
+      "lead": "Weibo 12-01 Qwen voice team open-sources Qwen-Audio-Jev (Tiny ~0.8B, 160ms streaming decisions)",
+      "resolution": "model release (ModelScope official post 439777, zhidx/iResearch coverage), no arXiv report -> NEW watch lead; distinct from catalogued Optio-Audio-Jev 2612.04027 (third-party unified-audio-decisions paper)"
+    }
+  ],
+  "non_paper_leads": [
+    {
+      "lead": "Qwen-Audio-Jev (千问语音团队; Base + Tiny ~0.8B with 160ms streaming decisions; choice/probability/score readouts; up to 82.38%)",
+      "resolution": "NEW watch lead - ModelScope official release, no arXiv report"
+    },
+    {
+      "lead": "港大 YN decision models (千万级家庭仿真, 3.7万 token/s, 14 GPUs / 4h; claims > Jev accuracy)",
+      "resolution": "NEW watch lead (unverified) - coverage only on Baidu-Cloud content-farm articles, no arXiv report found"
+    },
+    {
+      "lead": "LingDT-Decision-1.0 (蚂蚁数科) and Bailian stable decision-model (HiRoute)",
+      "resolution": "standing watch leads from round 30; still no arXiv reports"
+    },
+    {
+      "lead": "Jev Daily issues 2026-12-05/12-07",
+      "resolution": "not yet published (404); 12-04 issue ecosystem-only (known from round 30)"
+    }
+  ],
+  "added_papers": 10,
+  "note": "Web cross-check caught the round's key abstract-blind-spot direct paper for the fifth consecutive round (2612.06544 - a physics.soc-ph social-simulation paper whose abstract hides that hosted typesafe-ai/jev screens 182,560 agent messages via the Vercel AI Gateway), and surfaced 2612.07552 ahead of the sweep (same 12-04 batch). The eight-list diff contributed zero in-window records for the first time since it became a standing channel (287 unique IDs, 53 outside, 0 in-window). Four social platforms: no un-catalogued papers. Two new watch leads: Qwen-Audio-Jev (Qwen voice team, ModelScope release) and the unverified HKU YN decision-model story (content-farm coverage only). Jev Daily 12-05/12-07 unpublished. Pre-push closing re-run (02:10 UTC) caught 3 in-session stragglers (5th consecutive round of ~2h index movement): 2612.08250 Roblox industrial decision models (related - three Clef-family open-weight models, 85 private tasks, 7-11x joint-inference latency win), 2612.08325 IBM prompt2adapter (related - System 1.5 adapter scored against open openjev; +1 verified repo IBM/prompt2adapter), 2612.08595 MIRA (excluded - dual-system robotics, first 12-05 first-submission seen). Final round tally: 10 added (4 direct, 6 related), 2 excluded; catalogue 567."
+}
