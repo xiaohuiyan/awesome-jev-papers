@@ -1,0 +1,63 @@
+{
+  "searched_on": "2026-12-11",
+  "round": 32,
+  "window": {
+    "start": "2026-12-04",
+    "end": "2026-12-11"
+  },
+  "platforms": [
+    "WeChat 公众号",
+    "Zhihu",
+    "Sina Weibo",
+    "X / Twitter (cross-check)",
+    "Web / arXiv cross-check",
+    "Jev Daily (aggregator)",
+    "GitHub awesome lists (eight-list diff)"
+  ],
+  "paper_leads": [
+    {
+      "lead": "Web/arXiv results naming 2612.15110 (JevPTS) / 2612.09244 (System One judges) / 2612.11416 (VLX-Decide) / 2612.10068 (visual-relation authorization)",
+      "resolution": "all swept the same morning (index reached 12-09) and included: 2612.15110 related, 2612.09244/2612.11416/2612.10068 direct; JevPTS surfaced by web search at its 12-09 first submission before Sunday announcement"
+    },
+    {
+      "lead": "SSRN 'Jev at the Agent Authorization Boundary: Evaluating TypeSafe's...' (J. Williams, 2026; papers.ssrn.com abstract_id 7495638)",
+      "resolution": "NEW watch lead - non-arXiv platform, not catalogued; recheck for an arXiv version in later rounds"
+    },
+    {
+      "lead": "andyrewlee/awesome-system-one in-window IDs 2612.10543 / 2612.11370",
+      "resolution": "both swept same morning and included (gwskills direct, shared-backbone attacks related); diff channel back to in-window contributions after round 31's zero"
+    },
+    {
+      "lead": "Jev Daily issues 2026-12-08 / 12-09 / 12-10",
+      "resolution": "published; parsed raw pages carry zero arXiv-ID-shaped strings (ecosystem stories only: process-leakage spotting, Jev-as-linter, video-check costs)"
+    },
+    {
+      "lead": "Web results also naming 2611.41084 (Jev-GR) / 2609.23986 (Jev-Mem) / 2609.26550 (JEV-as-a-Judge) / 2610.17205 (Releasing the Inner Jev) / 2609.30216 / 2609.37647",
+      "resolution": "already catalogued"
+    }
+  ],
+  "non_paper_leads": [
+    {
+      "lead": "Qwen-Audio-Jev (千问语音团队; Tiny ~0.8B, 160ms streaming decisions)",
+      "resolution": "standing watch lead from round 31; recurring on Weibo, still no arXiv report"
+    },
+    {
+      "lead": "JEV-27B-VL (AutoTrust) and 书生·明决 (上海AI实验室) coverage",
+      "resolution": "standing watch leads; WeChat reposts only"
+    },
+    {
+      "lead": "Liquid AI d1.2 / d1.2-ultra full-modality decision models",
+      "resolution": "version bump of the known Liquid D1 line (round-29 note); ecosystem, no own arXiv report"
+    },
+    {
+      "lead": "Browser Use jev-ultrafast; vLLM Semantic Router Decision 3.0; 北京通研院 System 1 开源",
+      "resolution": "all previously logged ecosystem items (rounds 29-31); no new papers"
+    },
+    {
+      "lead": "Victor Dibia 'How Jev works' (victordibia.com/papers/jev.pdf); OpenRouter 'What is Jev'; Leonis newsletter analysis",
+      "resolution": "ecosystem explainers; no papers"
+    }
+  ],
+  "added_papers": 0,
+  "note": "Social platforms contributed no paper-level additions this round; the web cross-check pre-surfaced six swept IDs and added one non-arXiv SSRN watch lead. Catalogue moves 567 -> 593 via the arXiv sweep (docs/ARXIV_SEARCH_2026-12-11.md)."
+}

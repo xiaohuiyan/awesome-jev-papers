@@ -1,5 +1,5 @@
 {
-  "screened_on": "2026-12-08",
+  "screened_on": "2026-12-11",
   "candidates": [
     {
       "arxiv_id": "2610.22276",
@@ -6296,6 +6296,318 @@
       "status": "included",
       "reason": "",
       "screened_on": "2026-12-08"
+    },
+    {
+      "arxiv_id": "2610.07349",
+      "title": "RELACE: retrospective likelihood-based action credit estimation for long-horizon language agents",
+      "source_url": "https://arxiv.org/abs/2610.07349v2",
+      "status": "excluded",
+      "reason": "Whole-window straggler matched all:\"decision model\" via \"a simple binary-decision model\" in the theory section; RL credit-assignment framework (RELACE) whose \"decision model\" is the classical two-action analysis object - zero Jev, System One or typed-decision tokens in title, abstract or full text (theory-token precedent).",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2610.38318",
+      "title": "What Should a Navigator Remember? Spatiotemporal Memory for Zero-Shot Vision-Language Navigation",
+      "source_url": "https://arxiv.org/abs/2610.38318v3",
+      "status": "excluded",
+      "reason": "Whole-window straggler (v3 update) matched all:\"decision model\"; VLN memory architecture whose \"decision model\" is the paper's own instruction-conditioned navigation module - zero ecosystem tokens (internal-module precedent 2611.16655).",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.09562",
+      "title": "Uncertainty Is Not Always the Value of Computation: A Two-Stage Evidence Allocation Benchmark",
+      "source_url": "https://arxiv.org/abs/2612.09562v1",
+      "status": "excluded",
+      "reason": "Matched all:\"decision model\" via \"a two-stage binary Gaussian decision model\"; synthetic evidence-allocation theory that explicitly \"does not evaluate language models\" - classical decision-theory token, zero ecosystem tokens.",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.10228",
+      "title": "Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation",
+      "source_url": "https://arxiv.org/abs/2612.10228v1",
+      "status": "excluded",
+      "reason": "Matched all:\"System 1\" via \"adaptive System-1/System-2 reasoning\"; gamified embodiment alignment for robot manipulation - dual-process vocabulary FP, zero typed-decision content (robotics dual-system precedent).",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.11190",
+      "title": "Tabular-Language Predictor: Empowering LLMs with Tabular In-Context Learning",
+      "source_url": "https://arxiv.org/abs/2612.11190v1",
+      "status": "excluded",
+      "reason": "Matched all:\"decision model\" via \"its language/decision model components\" (the LLM/tabular baselines of TLP); multimodal tabular in-context-learning model - zero ecosystem tokens.",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.11203",
+      "title": "A Task-Level Analysis of Terminal-Bench-Science",
+      "source_url": "https://arxiv.org/abs/2612.11203v3",
+      "status": "excluded",
+      "reason": "Matched all:\"decision encoder\"; task-level analysis of Terminal-Bench-Science - and the comment records withdrawal by the authors following benchmark-contamination feedback; no ecosystem content.",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.11287",
+      "title": "Information-Exploration Duality Under Identification: Sharp Regret Constants, Probe-Variance Caps, and the Alignment Price of Confounding",
+      "source_url": "https://arxiv.org/abs/2612.11287v2",
+      "status": "excluded",
+      "reason": "Matched all:\"decision model\" via \"a scalar repeated-decision model\"; adaptive-control regret theory with Rocq-checked proofs - classical decision-theory token, zero ecosystem tokens.",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.11628",
+      "title": "SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation",
+      "source_url": "https://arxiv.org/abs/2612.11628v1",
+      "status": "excluded",
+      "reason": "Matched all:\"System 1\"; spatially enhanced VLA robotics (dual-system architecture vocabulary) - robotics dual-process FP, zero typed-decision content.",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.11826",
+      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+      "source_url": "https://arxiv.org/abs/2612.11826v1",
+      "status": "excluded",
+      "reason": "Matched all:\"System 1\" via \"System 1 Small Language Models with System 2 symbolic verification\"; YPipe neuro-symbolic platform preprint - dual-process vocabulary FP, no typed-decision interface.",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.11847",
+      "title": "Model underspecification contributes considerable uncertainty to explainable AI attributions of western U.S. water scarcity",
+      "source_url": "https://arxiv.org/abs/2612.11847v1",
+      "status": "excluded",
+      "reason": "Matched all:\"System One\" (fuzzy phrase hit, likely \"system\" + \"One often-hidden source\"); hydrology XAI underspecification study - zero ecosystem content.",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.13798",
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "source_url": "https://arxiv.org/abs/2612.13798v1",
+      "status": "excluded",
+      "reason": "Matched all:\"decision model\" in the title; decision-theoretic model of research-article comprehension with simulated readers, explicitly not implemented - classical decision-theory usage, zero ecosystem tokens.",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.14417",
+      "title": "Large Language Models Can Edit Robot Policies in Weight Space",
+      "source_url": "https://arxiv.org/abs/2612.14417v1",
+      "status": "excluded",
+      "reason": "Matched all:\"System 1\"; LLM weight-editing for locomotion policies where System 1/2 names the dual-system robot-stack layers - robotics dual-process FP.",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.14646",
+      "title": "RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs",
+      "source_url": "https://arxiv.org/abs/2612.14646v1",
+      "status": "excluded",
+      "reason": "Matched all:\"System 1\"; escape-room benchmark diagnosing dual-system VLAs (planner System 2 / executor System 1) - robotics dual-process FP.",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.09244",
+      "title": "System One Decision Models Match or Outperform Large Language Model Judges in Physician-Validated Rubric Grading at a Fraction of the Cost",
+      "source_url": "https://arxiv.org/abs/2612.09244v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.09765",
+      "title": "TableJEV: Evaluating and Adapting Typed-Decision Models for Tabular Classification",
+      "source_url": "https://arxiv.org/abs/2612.09765v2",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.10068",
+      "title": "Can Decision Models Authorize Actions Safely When Visual Relations Change?",
+      "source_url": "https://arxiv.org/abs/2612.10068v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.10543",
+      "title": "gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research",
+      "source_url": "https://arxiv.org/abs/2612.10543v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.11301",
+      "title": "Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G",
+      "source_url": "https://arxiv.org/abs/2612.11301v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.11416",
+      "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+      "source_url": "https://arxiv.org/abs/2612.11416v2",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.11711",
+      "title": "Action Decision Models for Computer Use",
+      "source_url": "https://arxiv.org/abs/2612.11711v2",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.11744",
+      "title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+      "source_url": "https://arxiv.org/abs/2612.11744v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.11745",
+      "title": "Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization",
+      "source_url": "https://arxiv.org/abs/2612.11745v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.12159",
+      "title": "Decision Models Are Fast but Lenient Judges",
+      "source_url": "https://arxiv.org/abs/2612.12159v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.12523",
+      "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents",
+      "source_url": "https://arxiv.org/abs/2612.12523v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.13112",
+      "title": "YoJo: Low-Cost Verification and Correction of Road Map Attributes from Driving Video",
+      "source_url": "https://arxiv.org/abs/2612.13112v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.14465",
+      "title": "VisualDecision: Stability of Visual Decision Models",
+      "source_url": "https://arxiv.org/abs/2612.14465v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.15075",
+      "title": "Graph-Based Evidence Retrieval and System 1 Decisions for Insurance Question Answering in Persian and English",
+      "source_url": "https://arxiv.org/abs/2612.15075v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.08977",
+      "title": "TRACE-J: Task-State Revision with Action-Conditioned Experience for Vision-and-Language Navigation",
+      "source_url": "https://arxiv.org/abs/2612.08977v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.09104",
+      "title": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
+      "source_url": "https://arxiv.org/abs/2612.09104v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.10683",
+      "title": "B-TreeWM: A Watermark for LLM-Based Structured Decision Models",
+      "source_url": "https://arxiv.org/abs/2612.10683v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.11173",
+      "title": "Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction",
+      "source_url": "https://arxiv.org/abs/2612.11173v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.11370",
+      "title": "Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models",
+      "source_url": "https://arxiv.org/abs/2612.11370v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.11604",
+      "title": "AnyContrast: Representing Anything with General-Purpose Contrastive Supervision",
+      "source_url": "https://arxiv.org/abs/2612.11604v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.11850",
+      "title": "Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent",
+      "source_url": "https://arxiv.org/abs/2612.11850v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.12067",
+      "title": "DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs",
+      "source_url": "https://arxiv.org/abs/2612.12067v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.12539",
+      "title": "Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens",
+      "source_url": "https://arxiv.org/abs/2612.12539v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.14239",
+      "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+      "source_url": "https://arxiv.org/abs/2612.14239v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.14949",
+      "title": "RFGPT-S1: Toward System-One Radio-Frequency Language Models",
+      "source_url": "https://arxiv.org/abs/2612.14949v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.15110",
+      "title": "JevPTS: Prefill Time Scaling for System-1 Decision Models",
+      "source_url": "https://arxiv.org/abs/2612.15110v1",
+      "status": "included",
+      "reason": "",
+      "screened_on": "2026-12-11"
     }
   ]
 }

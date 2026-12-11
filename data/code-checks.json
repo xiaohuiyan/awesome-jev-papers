@@ -2209,5 +2209,126 @@
     "canonical_url": "https://github.com/IBM/prompt2adapter",
     "description": "prompt2adapter: From a Task Description to a System 1.5 Adapter.",
     "private": false
+  },
+  {
+    "arxiv_id": "2612.09765",
+    "url": "https://github.com/CatherineHao/TableJEV",
+    "source_url": "https://arxiv.org/abs/2612.09765v2",
+    "source_location": "paper full text (repository release statement)",
+    "checked_on": "2026-12-11",
+    "status": "verified",
+    "canonical_url": "https://github.com/CatherineHao/TableJEV",
+    "description": "TableJEV: dataset, TableJEV-SFT checkpoint, code and configurations.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2612.10543",
+    "url": "https://github.com/tousifislam/gwSkills",
+    "source_url": "https://arxiv.org/abs/2612.10543v1",
+    "source_location": "arXiv comment (\"Skills will be public in: https://github.com/tousifislam/gwSkills/\")",
+    "checked_on": "2026-12-11",
+    "status": "verified",
+    "canonical_url": "https://github.com/tousifislam/gwSkills",
+    "description": "gwskills: curated skills and the full 112-skill library for gravitational-wave research.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2612.11416",
+    "url": "https://github.com/om-ai-lab/VLX-Decide",
+    "source_url": "https://arxiv.org/abs/2612.11416v2",
+    "source_location": "author block (project page URL)",
+    "checked_on": "2026-12-11",
+    "status": "verified",
+    "canonical_url": "https://github.com/om-ai-lab/VLX-Decide",
+    "description": "VLX-Decide: a System One model for multimodal agents (tech report project page).",
+    "private": false
+  },
+  {
+    "arxiv_id": "2612.11711",
+    "url": "https://github.com/RAIVNLab/action-decision-models",
+    "source_url": "https://arxiv.org/abs/2612.11711v2",
+    "source_location": "paper full text (links beneath the abstract)",
+    "checked_on": "2026-12-11",
+    "status": "verified",
+    "canonical_url": "https://github.com/RAIVNLab/action-decision-models",
+    "description": "Action Decision Models for Computer Use: code and model collection.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2612.11745",
+    "url": "https://github.com/ihpolash/system-one-testing-for-bengali",
+    "source_url": "https://arxiv.org/abs/2612.11745v1",
+    "source_location": "paper full text (availability statement)",
+    "checked_on": "2026-12-11",
+    "status": "verified",
+    "canonical_url": "https://github.com/ihpolash/system-one-testing-for-bengali",
+    "description": "system-one-testing-for-bengali: harness, analysis code and per-sentence predictions.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2612.12523",
+    "url": "https://github.com/hemanth/tool-prune",
+    "source_url": "https://arxiv.org/abs/2612.12523v1",
+    "source_location": "author block (affiliation URL: https://h3manth.com)",
+    "checked_on": "2026-12-11",
+    "status": "verified",
+    "canonical_url": "https://github.com/hemanth/tool-prune",
+    "description": "Tool-Prune v0.4.0: calibrated tool selection and schema pruning library.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2612.13112",
+    "url": "https://github.com/docilio/yojo",
+    "source_url": "https://arxiv.org/abs/2612.13112v1",
+    "source_location": "paper full text (reproducibility statement)",
+    "checked_on": "2026-12-11",
+    "status": "verified",
+    "canonical_url": "https://github.com/docilio/yojo",
+    "description": "YoJo: code (MIT) and OpenStreetMap data (ODbL); yojo_tables.py regenerates every number.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2612.14465",
+    "url": "https://github.com/Trilarflagz/VisualDecision",
+    "source_url": "https://arxiv.org/abs/2612.14465v1",
+    "source_location": "paper full text (code link beneath the abstract)",
+    "checked_on": "2026-12-11",
+    "status": "verified",
+    "canonical_url": "https://github.com/Trilarflagz/VisualDecision",
+    "description": "VisualDecision: stability benchmark code and variants.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2612.11173",
+    "url": "https://github.com/AI4QC/MatDecision",
+    "source_url": "https://arxiv.org/abs/2612.11173v1",
+    "source_location": "paper full text (data and code availability)",
+    "checked_on": "2026-12-11",
+    "status": "verified",
+    "canonical_url": "https://github.com/AI4QC/MatDecision",
+    "description": "MatDecision: open-weight decision models and GNN fusion for crystal property prediction.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2612.12539",
+    "url": "https://github.com/hemanth/nullspan",
+    "source_url": "https://arxiv.org/abs/2612.12539v1",
+    "source_location": "author block (affiliation URL: https://h3manth.com)",
+    "checked_on": "2026-12-11",
+    "status": "verified",
+    "canonical_url": "https://github.com/hemanth/nullspan",
+    "description": "Nullspan: open-weights single-pass extraction and typed-decision engines.",
+    "private": false
+  },
+  {
+    "arxiv_id": "2612.09244",
+    "url": "https://github.com/CRASH-Lab/indic-bench",
+    "source_url": "https://arxiv.org/abs/2612.09244v1",
+    "source_location": "paper full text (data availability statement)",
+    "checked_on": "2026-12-11",
+    "status": "verified",
+    "canonical_url": "https://github.com/CRASH-Lab/indic-bench",
+    "description": "indic-bench: transcript generation, judging code, prompts, reference labels and verdicts.",
+    "private": false
   }
 ]

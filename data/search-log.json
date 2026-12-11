@@ -2766,6 +2766,11 @@
       "engine": "arxiv-api",
       "round": 31,
       "query": "pre-push closing re-run in a fresh cache at 2026-12-08T02:10 UTC (12 queries fresh 12-01..12-08 + uncapped whole window): pool 633 -> 636, whole-window counts moved in-session (System 1 88->90, decision models 369->371) - 5th consecutive round of ~2h index movement; 3 outside handled: 2612.08250 Roblox industrial decision models (related, three Clef-family open-weight models on 85 private tasks), 2612.08325 IBM prompt2adapter (related, System 1.5 adapter vs openjev; +1 verified repo IBM/prompt2adapter), 2612.08595 MIRA (excluded, dual-system robotics; first 12-05 first-submission seen)"
+    },
+    {
+      "engine": "arxiv-api",
+      "round": 32,
+      "query": "2026-12-11 sweep (01:45 UTC): fresh 12-04..12-11 (12 queries; the Thursday 20:00 ET window had opened, index reached 12-09 first submissions) + uncapped whole window (pool 674, counts moved vs round-31 close: Jev 304->318, System One 143->149, System 1 90->98, decision model 368->395, decision models 371->396, typed decision 100->103) - the 12-05..12-09 announcement batches landed wholesale; 39 outside handled: 14 direct (2612.09244 rubric judges, 2612.09765 TableJEV, 2612.10068 visual-relation authorization, 2612.10543 gwskills, 2612.11301 6G rollbacks, 2612.11416 VLX-Decide, 2612.11711 ADM, 2612.11744 MedDecisionBench, 2612.11745 Bengali, 2612.12159 lenient judges, 2612.12523 Tool-Prune, 2612.13112 YoJo, 2612.14465 VisualDecision, 2612.15075 insurance QA), 12 related (2612.08977 TRACE-J, 2612.09104 JEV-WAM, 2612.10683 B-TreeWM, 2612.11173 MatDecision, 2612.11370 shared-backbone attacks, 2612.11604 AnyContrast, 2612.11850 puq code, 2612.12067 DeciderGraph, 2612.12539 Nullspan, 2612.14239 Knack, 2612.14949 RFGPT-S1, 2612.15110 JevPTS), 13 excluded; two October-dated December-ID records (2612.11744/2612.11745) id_list-verified; 8 listing-net surname FPs id_list-verified log-only (Josifljevic, Vasiljevic, Jevdjic, Matijevic recurring + new Jevita, Sladojevic x2, Gligorijevic)"
     }
   ],
   "web_discovery_queries": [
@@ -3742,10 +3747,10 @@
       "purpose": "Early Jev corpus and four foundational methods"
     }
   ],
-  "unique_candidates": 787,
+  "unique_candidates": 826,
   "outcomes": {
-    "included": 567,
-    "excluded": 218,
+    "included": 593,
+    "excluded": 231,
     "pending": 2
   },
   "limitations": [
